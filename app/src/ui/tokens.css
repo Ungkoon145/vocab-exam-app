@@ -10,12 +10,31 @@
   --divider: #DDD7C4;
   --action: #22281F;
   --on-action: #F7F4EC;
-  --tag-sat: #3C4F76;
-  --tag-toefl: #2E6F6E;
-  --tag-ielts: #7A4B6B;
-  --tag-tbat: #3F6B3E;
-  --tag-cuaat: #9C7A2E;
+  --tag-sat: #33476E;
+  --tag-toefl: #1F6E6C;
+  --tag-ielts: #7D3F6B;
+  --tag-tbat: #2E6B2C;
+  --tag-cuaat: #9C6A00;
   --warn: #B5584A;
+
+  /* "Stamped ink" accent — the one saturated color this palette spends its
+     boldness on (frontend-design: spend your boldness in one place). A
+     burnt-sienna specimen-tag ink, not the generic AI terracotta (#D97757):
+     darker, redder, more pigment than wash. */
+  --accent: #9A3B1E;
+  --accent-ink: #7A2D16;
+  --accent-tint: #F3DFD3;
+
+  /* Grading "stamp" colors — each review grade gets its own ink, like a
+     naturalist's specimen-approval stamps, instead of four identical boxes. */
+  --grade-again: #A23B2E;
+  --grade-again-tint: #F4DDD6;
+  --grade-hard: #9C6A00;
+  --grade-hard-tint: #F3E6C7;
+  --grade-good: #2E6B2C;
+  --grade-good-tint: #DDEAD6;
+  --grade-easy: #1F6E6C;
+  --grade-easy-tint: #D7E8E4;
 }
 
 [data-theme='dark'] {
@@ -27,12 +46,25 @@
   --divider: #3C362A;
   --action: #F2EDE0;
   --on-action: #211E17;
-  --tag-sat: #7C93BE;
-  --tag-toefl: #5FA6A0;
-  --tag-ielts: #B084A0;
-  --tag-tbat: #7FAD6E;
-  --tag-cuaat: #D4AD5C;
+  --tag-sat: #8CA3CE;
+  --tag-toefl: #6BBAB6;
+  --tag-ielts: #C090AE;
+  --tag-tbat: #8FBD7C;
+  --tag-cuaat: #E0B152;
   --warn: #D98B77;
+
+  --accent: #E08257;
+  --accent-ink: #F0A47F;
+  --accent-tint: #3A2A20;
+
+  --grade-again: #E0806A;
+  --grade-again-tint: #3C2620;
+  --grade-hard: #E0B152;
+  --grade-hard-tint: #3A311C;
+  --grade-good: #8FBD7C;
+  --grade-good-tint: #273223;
+  --grade-easy: #6BBAB6;
+  --grade-easy-tint: #1F312F;
 }
 
 :root {
@@ -53,6 +85,11 @@
   --radius-sharp: 2px;
   --radius-md: 10px;
   --radius-pill: 999px;
+
+  --ease-stamp: cubic-bezier(0.34, 1.56, 0.64, 1); /* slight overshoot — a stamp landing, not a UI ease */
+  --dur-press: 110ms;
+  --dur-reveal: 260ms;
+  --dur-stamp: 320ms;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -65,12 +102,25 @@
     --divider: #3C362A;
     --action: #F2EDE0;
     --on-action: #211E17;
-    --tag-sat: #7C93BE;
-    --tag-toefl: #5FA6A0;
-    --tag-ielts: #B084A0;
-    --tag-tbat: #7FAD6E;
-    --tag-cuaat: #D4AD5C;
+    --tag-sat: #8CA3CE;
+    --tag-toefl: #6BBAB6;
+    --tag-ielts: #C090AE;
+    --tag-tbat: #8FBD7C;
+    --tag-cuaat: #E0B152;
     --warn: #D98B77;
+
+    --accent: #E08257;
+    --accent-ink: #F0A47F;
+    --accent-tint: #3A2A20;
+
+    --grade-again: #E0806A;
+    --grade-again-tint: #3C2620;
+    --grade-hard: #E0B152;
+    --grade-hard-tint: #3A311C;
+    --grade-good: #8FBD7C;
+    --grade-good-tint: #273223;
+    --grade-easy: #6BBAB6;
+    --grade-easy-tint: #1F312F;
   }
 }
 

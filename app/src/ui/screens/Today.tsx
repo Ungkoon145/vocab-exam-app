@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { systemClock } from '../../domain/clock';
 import { getDueCards, getOrCreateCard } from '../../storage/reviews';
 import type { WordEntry } from '../../content/types';
+import { useCountUp } from '../useCountUp';
 
 export function Today({ words, onStart }: { words: WordEntry[]; onStart: (wordIds: string[]) => void }) {
   const [dueCount, setDueCount] = useState<number | null>(null);
@@ -25,6 +26,7 @@ export function Today({ words, onStart }: { words: WordEntry[]; onStart: (wordId
   }, [words]);
 
   const estMinutes = dueCount === null ? 0 : Math.max(1, Math.round(dueCount * 0.3));
+  const animatedDue = useCountUp(dueCount ?? 0, 600);
 
   return (
     <div className="app-main" style={{ maxWidth: 480, margin: '0 auto' }}>
@@ -37,7 +39,7 @@ export function Today({ words, onStart }: { words: WordEntry[]; onStart: (wordId
         </div>
       ) : (
         <div className="card-panel">
-          <p style={{ fontSize: 42, fontFamily: 'var(--font-display)', fontWeight: 700, margin: 0 }}>{dueCount}</p>
+          <p className="stat-number" style={{ fontSize: 42 }}>{animatedDue}</p>
           <p className="thai-body" lang="th" style={{ color: 'var(--ink-dim)', margin: '4px 0 0' }}>
             คำที่ต้องทบทวน ({newCount} คำใหม่) — ประมาณ {estMinutes} นาที
           </p>

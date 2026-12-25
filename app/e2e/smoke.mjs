@@ -37,13 +37,21 @@ await page.waitForTimeout(300);
 check('session screen reached', await page.getByText('แตะเพื่อดูความหมาย').isVisible().catch(() => false));
 
 // Answer every card as "good" until we land on the Summary screen.
+// A grade click now holds a brief colored "stamp" flash before the next
+// card mounts (~260ms, see Session.tsx) — wait for the reveal button or the
+// grade button to actually be there/enabled rather than a fixed sleep,
+// since the old fixed 150ms timeout raced that hold and the deliberately
+// disabled-mid-stamp button.
 for (let i = 0; i < 20; i++) {
   const onSummary = await page.getByText('สรุปเซสชัน').isVisible().catch(() => false);
   if (onSummary) break;
   const reveal = page.getByText('แตะเพื่อดูความหมาย');
+  await reveal.waitFor({ state: 'visible', timeout: 5000 }).catch(() => {});
   if (await reveal.isVisible().catch(() => false)) await reveal.click();
-  await page.getByText('จำได้', { exact: true }).click();
-  await page.waitForTimeout(150);
+  const gradeBtn = page.getByText('จำได้', { exact: true });
+  await gradeBtn.waitFor({ state: 'visible', timeout: 5000 });
+  await gradeBtn.click();
+  await page.waitForTimeout(400); // stamp hold (260ms) + settle margin
 }
 check('session reaches Summary screen', await page.getByText('สรุปเซสชัน').isVisible());
 

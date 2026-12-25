@@ -22,8 +22,11 @@ body {
   line-height: 1.7; /* master-prompt §7: ไทยต้อง line-height พอให้สระ/วรรณยุกต์ไม่ถูกตัด */
 }
 
-h1, h2, h3 { font-family: var(--font-display); margin: 0; }
+h1, h2, h3 { font-family: var(--font-display); margin: 0; letter-spacing: -0.01em; }
+h1 { font-weight: 700; }
 button, input, select { font-family: inherit; }
+
+em, .em-flourish { font-style: italic; }
 
 .app-shell {
   min-height: 100dvh;
@@ -65,6 +68,7 @@ button, input, select { font-family: inherit; }
   font-weight: 500;
   text-decoration: none;
   cursor: pointer;
+  transition: color var(--dur-press) ease;
 }
 
 .tab-bar [aria-current='page'] {
@@ -72,7 +76,7 @@ button, input, select { font-family: inherit; }
 }
 
 .tab-bar [aria-current='page'] .tab-pill {
-  background: var(--action);
+  background: var(--accent);
   color: var(--on-action);
   border-radius: var(--radius-pill);
 }
@@ -80,6 +84,16 @@ button, input, select { font-family: inherit; }
 .tab-pill {
   padding: 2px var(--space-3);
   border-radius: var(--radius-pill);
+  transition: background-color var(--dur-reveal) var(--ease-stamp), transform var(--dur-stamp) var(--ease-stamp);
+}
+
+.tab-bar [aria-current='page'] .tab-pill {
+  animation: tabLand var(--dur-stamp) var(--ease-stamp);
+}
+
+@keyframes tabLand {
+  0% { transform: scale(0.85); }
+  100% { transform: scale(1); }
 }
 
 .btn {
@@ -96,18 +110,68 @@ button, input, select { font-family: inherit; }
   cursor: pointer;
   background: transparent;
   color: var(--ink);
+  transition: transform var(--dur-press) ease, background-color var(--dur-press) ease, border-color var(--dur-press) ease, opacity var(--dur-press) ease;
+}
+
+.btn:active:not(:disabled) {
+  transform: scale(0.96);
 }
 
 .btn-primary {
-  background: var(--action);
+  background: var(--accent);
   color: var(--on-action);
-  border-color: var(--action);
+  border-color: var(--accent);
   width: 100%;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--accent-ink);
+  border-color: var(--accent-ink);
 }
 
 .btn-primary:disabled {
   opacity: 0.5;
   cursor: not-allowed;
+}
+
+/* Grading "stamps" — each verdict gets its own ink, not an identical box. */
+.grade-btn {
+  flex-direction: column;
+  gap: 2px;
+  background: var(--surface-100);
+}
+.grade-btn.grade-again { border-color: var(--grade-again); color: var(--grade-again); }
+.grade-btn.grade-hard  { border-color: var(--grade-hard);  color: var(--grade-hard); }
+.grade-btn.grade-good  { border-color: var(--grade-good);  color: var(--grade-good); }
+.grade-btn.grade-easy  { border-color: var(--grade-easy);  color: var(--grade-easy); }
+
+.grade-btn.grade-again:active:not(:disabled) { background: var(--grade-again-tint); }
+.grade-btn.grade-hard:active:not(:disabled)  { background: var(--grade-hard-tint); }
+.grade-btn.grade-good:active:not(:disabled)  { background: var(--grade-good-tint); }
+.grade-btn.grade-easy:active:not(:disabled)  { background: var(--grade-easy-tint); }
+
+/* A brief colored "stamp" flash on the card itself right after grading,
+   before the next word slides in — the tactile payoff of answering. */
+.specimen-label.stamped-again { animation: stampFlash var(--dur-stamp) var(--ease-stamp); --stamp-tint: var(--grade-again-tint); --stamp-ink: var(--grade-again); }
+.specimen-label.stamped-hard  { animation: stampFlash var(--dur-stamp) var(--ease-stamp); --stamp-tint: var(--grade-hard-tint);  --stamp-ink: var(--grade-hard); }
+.specimen-label.stamped-good  { animation: stampFlash var(--dur-stamp) var(--ease-stamp); --stamp-tint: var(--grade-good-tint);  --stamp-ink: var(--grade-good); }
+.specimen-label.stamped-easy  { animation: stampFlash var(--dur-stamp) var(--ease-stamp); --stamp-tint: var(--grade-easy-tint);  --stamp-ink: var(--grade-easy); }
+
+@keyframes stampFlash {
+  0% { background: var(--stamp-tint); border-color: var(--stamp-ink); transform: scale(1); }
+  12% { transform: scale(0.985); }
+  24% { transform: scale(1); }
+  70% { background: var(--stamp-tint); border-color: var(--stamp-ink); }
+  100% { background: transparent; border-color: var(--line); }
+}
+
+/* Reveal of the meaning/example — a small rise-and-settle, not a hard cut. */
+.reveal-enter {
+  animation: revealIn var(--dur-reveal) ease-out;
+}
+@keyframes revealIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 .card-panel {
@@ -120,6 +184,15 @@ button, input, select { font-family: inherit; }
   border: 1px solid var(--line);
   border-radius: var(--radius-sharp);
   padding: var(--space-4);
+  transition: background-color var(--dur-stamp) var(--ease-stamp), border-color var(--dur-stamp) var(--ease-stamp);
+}
+
+.stat-number {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+  margin: 0;
 }
 
 .chip {
@@ -133,8 +206,9 @@ button, input, select { font-family: inherit; }
 }
 
 .exam-dot {
-  width: 8px; height: 8px; border-radius: 50%;
+  width: 9px; height: 9px; border-radius: 50%;
   display: inline-block;
+  box-shadow: 0 0 0 2px var(--surface-100);
 }
 .exam-dot.SAT { background: var(--tag-sat); }
 .exam-dot.TOEFL { background: var(--tag-toefl); }

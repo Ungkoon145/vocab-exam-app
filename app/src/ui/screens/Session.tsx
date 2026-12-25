@@ -24,6 +24,7 @@ export function Session({
   const [index, setIndex] = useState(0);
   const [revealed, setRevealed] = useState(false);
   const [history, setHistory] = useState<{ wordId: string; grade: Grade }[]>([]);
+  const [stamping, setStamping] = useState<Grade | null>(null);
 
   const queue = useMemo(
     () => wordIds.map((id) => words.find((w) => w.id === id)).filter((w): w is WordEntry => !!w),
@@ -41,7 +42,14 @@ export function Session({
   }
 
   async function grade(g: Grade) {
-    await recordReview(current.id, g, systemClock);
+    if (stamping) return; // one stamp at a time — ignore a double tap mid-animation
+    setStamping(g);
+
+    const STAMP_HOLD_MS = 260; // long enough to read the color, short enough to not feel laggy
+    await Promise.all([
+      recordReview(current.id, g, systemClock),
+      new Promise((resolve) => setTimeout(resolve, STAMP_HOLD_MS)),
+    ]);
     onAnswer(current.id, g);
     setHistory((h) => [...h, { wordId: current.id, grade: g }]);
 
@@ -51,6 +59,7 @@ export function Session({
     const isLast = index >= nextQueue.length - 1 && g !== 'again';
 
     setRevealed(false);
+    setStamping(null);
     if (isLast) {
       onFinish();
     } else {
@@ -79,7 +88,10 @@ export function Session({
         </button>
       </div>
 
-      <div className="specimen-label" style={{ flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', textAlign: 'center' }}>
+      <div
+        className={`specimen-label${stamping ? ` stamped-${stamping}` : ''}`}
+        style={{ flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', textAlign: 'center' }}
+      >
         <div style={{ display: 'flex', gap: 'var(--space-2)', marginBottom: 'var(--space-4)' }}>
           {current.examTags.map((tag) => (
             <span key={tag} className="chip"><span className={`exam-dot ${tag}`} aria-hidden="true" />{EXAM_LABEL[tag] ?? tag}</span>
@@ -93,10 +105,10 @@ export function Session({
             แตะเพื่อดูความหมาย
           </button>
         ) : (
-          <div style={{ marginTop: 'var(--space-6)' }}>
+          <div className="reveal-enter" style={{ marginTop: 'var(--space-6)' }}>
             <p lang="en" style={{ marginBottom: 4 }}>{sense?.defEn}</p>
             <p lang="th" className="thai-body" style={{ fontWeight: 600 }}>{sense?.meaningTh}</p>
-            <p lang="en" className="body-sm" style={{ color: 'var(--ink-dim)', marginTop: 'var(--space-3)' }}>
+            <p lang="en" className="body-sm em-flourish" style={{ color: 'var(--ink-dim)', marginTop: 'var(--space-3)' }}>
               “{sense?.example}”
             </p>
           </div>
@@ -104,11 +116,11 @@ export function Session({
       </div>
 
       {revealed && (
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 'var(--space-2)', marginTop: 'var(--space-5)' }}>
-          <button className="btn" style={{ minHeight: 56 }} onClick={() => grade('again')}>ลืมแล้ว</button>
-          <button className="btn" style={{ minHeight: 56 }} onClick={() => grade('hard')}>ยาก</button>
-          <button className="btn" style={{ minHeight: 56 }} onClick={() => grade('good')}>จำได้</button>
-          <button className="btn" style={{ minHeight: 56 }} onClick={() => grade('easy')}>ง่ายมาก</button>
+        <div className="reveal-enter" style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 'var(--space-2)', marginTop: 'var(--space-5)' }}>
+          <button className="btn grade-btn grade-again" style={{ minHeight: 56 }} disabled={!!stamping} onClick={() => grade('again')}>ลืมแล้ว</button>
+          <button className="btn grade-btn grade-hard" style={{ minHeight: 56 }} disabled={!!stamping} onClick={() => grade('hard')}>ยาก</button>
+          <button className="btn grade-btn grade-good" style={{ minHeight: 56 }} disabled={!!stamping} onClick={() => grade('good')}>จำได้</button>
+          <button className="btn grade-btn grade-easy" style={{ minHeight: 56 }} disabled={!!stamping} onClick={() => grade('easy')}>ง่ายมาก</button>
         </div>
       )}
     </div>
