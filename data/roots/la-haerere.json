@@ -1,0 +1,27 @@
+{
+  "id": "la-haerere",
+  "form": "haereō (I stick); haerēre (infinitive)",
+  "sourceLanguage": "Latin",
+  "meaning": "to stick, cling, adhere",
+  "variants": ["haereo", "haerere", "haesus (perfect participle stem)"],
+  "family": [
+    { "word": "adhere", "relationTh": "ad- (ไปที่) + haerere (ยึดติด) = ติดเข้ากับ" },
+    { "word": "cohesion", "relationTh": "ผ่าน cohaereo/cohaerere = co- (con-, ร่วมกัน) + haereo (ยึดติด) = ยึดติดกันเป็นก้อน" },
+    { "word": "inherent", "relationTh": "ผ่าน inhaereo (in + haereo) = ติดแน่นอยู่ภายใน" },
+    { "word": "hesitate", "relationTh": "มาจาก haesitare ซึ่งเป็นคำ intensive (ย้ำการกระทำ) ของ haerere เดิมแปลว่า 'ติดขัด พูดติดอ่าง' ก่อนจะกลายเป็น 'ลังเล'" },
+    { "word": "adhesive", "relationTh": "ad- + haerere ผ่าน adhaesus/adhaesivus (รูปกริยาวิเศษณ์ของ adhaereo) = มีคุณสมบัติยึดติด — L&S เขียนหัวคำ adhaereo ว่า \"ăd-haerĕo\" ยืนยันองค์ประกอบ ad-+haereo" }
+  ],
+  "falseFamily": [
+    { "word": "inherit", "reasonTh": "มาจากรากศัพท์ heres/hereditas (ทายาท, มรดก) ซึ่งเป็นคำละตินคนละรากกับ haerere แม้ \"inherent\" กับ \"inherit\" จะสะกดคล้ายกันมาก" }
+  ],
+  "confidence": "attested",
+  "sources": [
+    { "name": "Wiktionary: haereo (Latin)", "url": "https://en.wiktionary.org/wiki/haereo", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: heres (Latin)", "url": "https://en.wiktionary.org/wiki/heres", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: adhere (English)", "url": "https://en.wiktionary.org/wiki/adhere", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: cohaereo (Latin)", "url": "https://en.wiktionary.org/wiki/cohaereo", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: inherent (English)", "url": "https://en.wiktionary.org/wiki/inherent", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: hesitate (English)", "url": "https://en.wiktionary.org/wiki/hesitate", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Lewis & Short (via CLD/BBAW): adhaereo — hyphenated ăd-haerĕo", "url": "https://cld.bbaw.de/lemma/lat/adhaereo", "license": "CC BY 4.0", "retrievedAt": "2026-12-25" }
+  ]
+}

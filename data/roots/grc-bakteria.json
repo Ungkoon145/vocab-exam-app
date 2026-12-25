@@ -1,0 +1,20 @@
+{
+  "id": "grc-bakteria",
+  "form": "βακτηρία (baktēria)",
+  "sourceLanguage": "Ancient Greek",
+  "meaning": "rod, staff, cane",
+  "variants": ["βάκτρον (baktron)", "βακτήριον (baktērion, diminutive — \"small staff/rod\")"],
+  "family": [
+    { "word": "bacterium", "relationTh": "คำยืมภาษาละตินใหม่ (New Latin) จากรูปจิ๋ว (diminutive) βακτήριον \"ไม้เท้าเล็กๆ\" ใช้เรียกจุลินทรีย์รูปแท่ง" },
+    { "word": "bacterial", "relationTh": "bacterium + -al (คำลงท้ายคุณศัพท์ภาษาละติน/อังกฤษ) = เกี่ยวกับแบคทีเรีย — เป็นการเติมปัจจัย -al ต่อจาก bacterium โดยตรง ไม่มีขั้นตอนเพิ่มเติมที่ต้องยืนยันแยก" },
+    { "word": "bacteriology", "relationTh": "bacterio- (รูปผสมของ bacterium) + -logy (จาก λόγος ในภาษากรีกโบราณ แปลว่า 'คำพูด, การคำนวณ, เหตุผล, การศึกษา') = วิชาที่ศึกษาเกี่ยวกับแบคทีเรีย" },
+    { "word": "bacteriophage", "relationTh": "bacterio- + -phage (จาก φαγεῖν ในภาษากรีกโบราณ แปลว่า 'กิน') = ไวรัสที่กินแบคทีเรีย — LSJ มีคำสมาส βακτηριοφάγος (bacteriophage) บันทึกไว้โดยตรงในภาษากรีกสมัยใหม่" }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    { "name": "Wiktionary: βακτηρία (Ancient Greek)", "url": "https://en.wiktionary.org/wiki/%CE%B2%CE%B1%CE%BA%CF%84%CE%B7%CF%81%CE%AF%CE%B1", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Liddell-Scott-Jones (via lsj.gr): λόγος — verbal noun of λέγω, senses incl. word/speech/reckoning/discourse", "url": "https://lsj.gr/wiki/%CE%BB%CF%8C%CE%B3%CE%BF%CF%82", "license": "Public domain (1940 ed.), wiki hosted at lsj.gr", "retrievedAt": "2026-12-25" },
+    { "name": "Liddell-Scott-Jones (via lsj.gr): φάγος — modern Greek supplement lists βακτηριοφάγος (bacteriophage) directly", "url": "https://lsj.gr/wiki/%CF%86%CE%AC%CE%B3%CE%BF%CF%82", "license": "Public domain (1940 ed.), wiki hosted at lsj.gr", "retrievedAt": "2026-12-25" }
+  ]
+}

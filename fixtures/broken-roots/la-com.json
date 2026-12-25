@@ -1,0 +1,17 @@
+{
+  "id": "la-com",
+  "form": "com- (preposition cum, \"with\")",
+  "sourceLanguage": "Latin",
+  "meaning": "together, with",
+  "variants": ["com-", "co-", "con-", "col-", "cor-"],
+  "family": [
+    { "word": "collect", "relationTh": "col- (assimilated com-) + legere (รวบรวม) = เก็บรวบรวมเข้าด้วยกัน" },
+    { "word": "correspond", "relationTh": "cor- (assimilated com-) + respondere (ตอบ) = ตอบสนองสอดคล้องกัน" },
+    { "word": "connect", "relationTh": "con- + nectere (ผูก) = ผูกเข้าด้วยกัน" }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    { "name": "Wiktionary: coherent (English)", "url": "https://en.wiktionary.org/wiki/coherent", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" }
+  ]
+}

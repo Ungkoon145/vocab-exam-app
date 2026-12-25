@@ -1,0 +1,116 @@
+import { useMemo, useState } from 'react';
+import type { WordEntry } from '../../content/types';
+import { recordReview } from '../../storage/reviews';
+import { systemClock } from '../../domain/clock';
+import type { Grade } from '../../domain/srs';
+
+const EXAM_LABEL: Record<string, string> = {
+  SAT: 'SAT', TOEFL: 'TOEFL iBT', IELTS: 'IELTS', TBAT: 'TBAT', CUAAT: 'CU-AAT',
+};
+
+export function Session({
+  words,
+  wordIds,
+  onAnswer,
+  onExit,
+  onFinish,
+}: {
+  words: WordEntry[];
+  wordIds: string[];
+  onAnswer: (wordId: string, grade: string) => void;
+  onExit: () => void;
+  onFinish: () => void;
+}) {
+  const [index, setIndex] = useState(0);
+  const [revealed, setRevealed] = useState(false);
+  const [history, setHistory] = useState<{ wordId: string; grade: Grade }[]>([]);
+
+  const queue = useMemo(
+    () => wordIds.map((id) => words.find((w) => w.id === id)).filter((w): w is WordEntry => !!w),
+    [wordIds, words],
+  );
+  const current = queue[index];
+
+  if (!current) {
+    return (
+      <div className="app-main">
+        <p lang="th">ไม่มีคำในชุดนี้</p>
+        <button className="btn" onClick={onExit}>กลับหน้าหลัก</button>
+      </div>
+    );
+  }
+
+  async function grade(g: Grade) {
+    await recordReview(current.id, g, systemClock);
+    onAnswer(current.id, g);
+    setHistory((h) => [...h, { wordId: current.id, grade: g }]);
+
+    // "again" cards rejoin the end of this session's queue immediately,
+    // rather than silently vanishing until tomorrow.
+    const nextQueue = g === 'again' ? [...queue, current] : queue;
+    const isLast = index >= nextQueue.length - 1 && g !== 'again';
+
+    setRevealed(false);
+    if (isLast) {
+      onFinish();
+    } else {
+      setIndex((i) => i + 1);
+    }
+  }
+
+  function undo() {
+    if (history.length === 0) return;
+    setHistory((h) => h.slice(0, -1));
+    setIndex((i) => Math.max(0, i - 1));
+    setRevealed(false);
+  }
+
+  const sense = current.senses[0];
+
+  return (
+    <div className="app-main" style={{ maxWidth: 480, margin: '0 auto', display: 'flex', flexDirection: 'column', minHeight: '100%' }}>
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 'var(--space-5)' }}>
+        <button className="btn" style={{ minWidth: 44, padding: '0 var(--space-3)' }} onClick={onExit} aria-label="ออกจากเซสชัน">
+          ✕
+        </button>
+        <span className="thai-body" style={{ color: 'var(--ink-dim)' }}>{index + 1} / {queue.length}</span>
+        <button className="btn" style={{ minWidth: 44, padding: '0 var(--space-3)' }} onClick={undo} disabled={history.length === 0}>
+          ↺
+        </button>
+      </div>
+
+      <div className="specimen-label" style={{ flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', textAlign: 'center' }}>
+        <div style={{ display: 'flex', gap: 'var(--space-2)', marginBottom: 'var(--space-4)' }}>
+          {current.examTags.map((tag) => (
+            <span key={tag} className="chip"><span className={`exam-dot ${tag}`} aria-hidden="true" />{EXAM_LABEL[tag] ?? tag}</span>
+          ))}
+        </div>
+        <h2 lang="en" style={{ fontSize: 34 }}>{current.headword}</h2>
+        <p className="phonetic" style={{ fontFamily: 'var(--font-mono)', color: 'var(--ink-dim)' }}>{current.ipa}</p>
+
+        {!revealed ? (
+          <button className="btn" style={{ marginTop: 'var(--space-6)' }} onClick={() => setRevealed(true)}>
+            แตะเพื่อดูความหมาย
+          </button>
+        ) : (
+          <div style={{ marginTop: 'var(--space-6)' }}>
+            <p lang="en" style={{ marginBottom: 4 }}>{sense?.defEn}</p>
+            <p lang="th" className="thai-body" style={{ fontWeight: 600 }}>{sense?.meaningTh}</p>
+            <p lang="en" className="body-sm" style={{ color: 'var(--ink-dim)', marginTop: 'var(--space-3)' }}>
+              “{sense?.example}”
+            </p>
+          </div>
+        )}
+      </div>
+
+      {revealed && (
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 'var(--space-2)', marginTop: 'var(--space-5)' }}>
+          <button className="btn" style={{ minHeight: 56 }} onClick={() => grade('again')}>ลืมแล้ว</button>
+          <button className="btn" style={{ minHeight: 56 }} onClick={() => grade('hard')}>ยาก</button>
+          <button className="btn" style={{ minHeight: 56 }} onClick={() => grade('good')}>จำได้</button>
+          <button className="btn" style={{ minHeight: 56 }} onClick={() => grade('easy')}>ง่ายมาก</button>
+        </div>
+      )}
+    </div>
+  );
+}

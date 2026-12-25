@@ -1,0 +1,20 @@
+{
+  "id": "la-com",
+  "form": "com- (preposition cum, \"with\")",
+  "sourceLanguage": "Latin",
+  "meaning": "together, with",
+  "variants": ["com-", "co-", "con-", "col-", "cor-"],
+  "family": [
+    { "word": "collect", "relationTh": "com- (กลายเป็น col- หน้า l) + legere (รวบรวม) ผ่าน colligere = เก็บรวบรวมเข้าด้วยกัน" },
+    { "word": "correspond", "relationTh": "com- + respondeo (ตอบ) = ตอบสนองสอดคล้องกัน" },
+    { "word": "connect", "relationTh": "com- (กลายเป็น con-) + necto (ผูก) = ผูกเข้าด้วยกัน — L&S เขียนหัวคำว่า \"con-necto\" แสดงองค์ประกอบ con-+necto ชัดเจน" }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    { "name": "Wiktionary: coherent (English)", "url": "https://en.wiktionary.org/wiki/coherent", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: collect (English)", "url": "https://en.wiktionary.org/wiki/collect", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: correspond (English)", "url": "https://en.wiktionary.org/wiki/correspond", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Lewis & Short (via CLD/BBAW): connecto — hyphenated con-necto", "url": "https://cld.bbaw.de/lemma/lat/connecto", "license": "CC BY 4.0", "retrievedAt": "2026-12-25" }
+  ]
+}

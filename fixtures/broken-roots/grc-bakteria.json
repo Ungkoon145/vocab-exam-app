@@ -1,0 +1,18 @@
+{
+  "id": "grc-bakteria",
+  "form": "βακτηρία (baktēria)",
+  "sourceLanguage": "Ancient Greek",
+  "meaning": "rod, staff, cane",
+  "variants": ["βάκτρον (baktron)", "βακτήριον (baktērion, diminutive — \"small staff/rod\")"],
+  "family": [
+    { "word": "bacterium", "relationTh": "คำยืมภาษาละตินใหม่ (New Latin) จากรูปจิ๋ว (diminutive) βακτήριον \"ไม้เท้าเล็กๆ\" ใช้เรียกจุลินทรีย์รูปแท่ง" },
+    { "word": "bacterial", "relationTh": "คำคุณศัพท์จาก bacterium" },
+    { "word": "bacteriology", "relationTh": "bacterio- + -logy (วิชาว่าด้วย) = วิชาแบคทีเรียวิทยา" },
+    { "word": "bacteriophage", "relationTh": "bacterio- + -phage (ผู้กิน) = ไวรัสที่ทำลายแบคทีเรีย" }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    { "name": "Wiktionary: βακτηρία (Ancient Greek)", "url": "https://en.wiktionary.org/wiki/%CE%B2%CE%B1%CE%BA%CF%84%CE%B7%CF%81%CE%AF%CE%B1", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" }
+  ]
+}

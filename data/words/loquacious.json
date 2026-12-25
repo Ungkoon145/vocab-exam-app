@@ -1,0 +1,55 @@
+{
+  "id": "en-loquacious",
+  "headword": "loquacious",
+  "ipa": "/loʊˈkweɪʃəs/",
+  "examTags": ["CUAAT"],
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "defEn": "talking a lot; very talkative",
+      "meaningTh": "ช่างพูด พูดมาก คุยไม่หยุด",
+      "example": "The loquacious tour guide never paused for breath.",
+      "collocations": ["loquacious guide", "loquacious manner", "loquacious parrot"]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "loqu- (พูด) + -acious (ชอบ/เต็มไปด้วย) = ชอบพูด พูดมาก",
+    "morphemes": [
+      { "rootId": "la-loqui", "type": "root", "surfaceForm": "loqu-", "sourceLanguage": "Latin", "meaning": "to speak" },
+      { "rootId": null, "type": "suffix", "surfaceForm": "-acious", "sourceLanguage": "Latin", "meaning": "inclined to, full of (via loquax, loquac- \"talkative\" + -ous)" }
+    ],
+    "journey": [
+      { "language": "Proto-Indo-European", "form": "*telkʷ-", "gloss": "to speak (uncertain further meaning)", "period": null, "relation": "inherited" },
+      { "language": "Proto-Italic", "form": "*tlokʷōr", "gloss": "to speak", "period": null, "relation": "inherited" },
+      { "language": "Latin", "form": "loquor, loquī", "gloss": "to speak, talk", "period": null, "relation": "inherited" },
+      { "language": "Latin", "form": "loquāx, loquācis", "gloss": "talkative", "period": null, "relation": "derived" },
+      { "language": "English", "form": "loquacious", "gloss": "talkative, chatty", "period": "1660s", "relation": "derived" }
+    ],
+    "semanticShiftTh": "ความหมาย \"การพูด/พูดคุย\" ค่อนข้างคงที่ตลอดสาย เปลี่ยนเพียงจากคำกริยากลาง (loqui, พูด) ไปเป็นคำคุณศัพท์แสดงความเข้มข้น/นิสัย (loquax → loquacious, ช่างพูดจนเกินพอดี)",
+    "family": [
+      { "word": "eloquent", "relationTh": "e- (รูปกลายของ ex-, ออกมา) + loquor = พูดออกมาอย่างคล่องแคล่ว" },
+      { "word": "colloquial", "relationTh": "con- + loquor ผ่าน colloquium = ภาษาพูดแบบกันเอง" },
+      { "word": "soliloquy", "relationTh": "solus (คนเดียว) + loquor = การพูดคนเดียว" },
+      { "word": "circumlocution", "relationTh": "circum- + locution (รูปนามของ loqui) = การพูดอ้อมค้อม" },
+      { "word": "ventriloquist", "relationTh": "venter (ท้อง) + loquor ผ่าน ventriloquus = ผู้พูดจากท้อง" }
+    ],
+    "cognates": [],
+    "falseFamily": [
+      { "word": "locomotive", "reasonTh": "มาจาก locus (สถานที่) + motivus (การเคลื่อนที่) ไม่เกี่ยวกับ loqui (การพูด) เลย แม้ตัวสะกดต้นคำจะดูคล้ายกัน" }
+    ],
+    "confidence": "attested",
+    "sources": [
+      { "name": "Wiktionary: loquacious (English)", "url": "https://en.wiktionary.org/wiki/loquacious", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Wiktionary: loquor (Latin)", "url": "https://en.wiktionary.org/wiki/loquor", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Wiktionary: loquax (Latin)", "url": "https://en.wiktionary.org/wiki/loquax", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Wiktionary: eloquent (English)", "url": "https://en.wiktionary.org/wiki/eloquent", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Wiktionary: colloquial (English)", "url": "https://en.wiktionary.org/wiki/colloquial", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Wiktionary: soliloquy (English)", "url": "https://en.wiktionary.org/wiki/soliloquy", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Wiktionary: circumlocution (English)", "url": "https://en.wiktionary.org/wiki/circumlocution", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Lewis & Short (via CLD/BBAW): ventriloquus — explicit \"venter-loquor\" breakdown", "url": "https://cld.bbaw.de/lemma/lat/ventriloquus", "license": "CC BY 4.0", "retrievedAt": "2026-12-25" }
+    ]
+  },
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

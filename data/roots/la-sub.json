@@ -1,0 +1,20 @@
+{
+  "id": "la-sub",
+  "form": "sub-",
+  "sourceLanguage": "Latin",
+  "meaning": "under, beneath, up to",
+  "variants": ["sub-", "sup-", "suc-", "suf-", "sug-", "sum-", "sur-", "sus-"],
+  "family": [
+    { "word": "suggest", "relationTh": "sub- (กลายเป็น sug-) + gero/gerere (นำพา) ผ่าน suggero → suggestus = เสนอแนะ" },
+    { "word": "substitute", "relationTh": "sub- + statuo (ตั้ง) = ตั้งแทนที่ — L&S เขียนหัวคำว่า \"sub-stituo\" พร้อมอ้างอิง statuo โดยตรง" },
+    { "word": "support", "relationTh": "sub- (กลายเป็น sup-) + porto (แบก/ขน) ผ่าน supporto = ค้ำจุน — L&S เขียนหัวคำว่า \"sup-porto (subp-)\" ยืนยันองค์ประกอบ sub-+porto" }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    { "name": "Wiktionary: substantia (Latin)", "url": "https://en.wiktionary.org/wiki/substantia", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: suggest (English)", "url": "https://en.wiktionary.org/wiki/suggest", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Lewis & Short (via CLD/BBAW): substituo — hyphenated sub-stituo, cross-ref statuo", "url": "https://cld.bbaw.de/lemma/lat/substituo", "license": "CC BY 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Lewis & Short (via CLD/BBAW): supporto — hyphenated sup-porto (subp-)", "url": "https://cld.bbaw.de/lemma/lat/supporto", "license": "CC BY 4.0", "retrievedAt": "2026-12-25" }
+  ]
+}

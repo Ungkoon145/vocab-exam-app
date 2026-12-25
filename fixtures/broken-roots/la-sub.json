@@ -1,0 +1,17 @@
+{
+  "id": "la-sub",
+  "form": "sub-",
+  "sourceLanguage": "Latin",
+  "meaning": "under, beneath, up to",
+  "variants": ["sub-", "sup-", "suc-", "suf-", "sug-", "sum-", "sur-", "sus-"],
+  "family": [
+    { "word": "substitute", "relationTh": "sub- + statuere (ตั้ง) = ตั้งแทนที่" },
+    { "word": "suggest", "relationTh": "sug- (assimilated sub-) + gerere (นำพา) = เสนอแนะ" },
+    { "word": "support", "relationTh": "sup- (assimilated sub-) + portare (แบก) = ค้ำจุน" }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    { "name": "Wiktionary: substantia (Latin)", "url": "https://en.wiktionary.org/wiki/substantia", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" }
+  ]
+}

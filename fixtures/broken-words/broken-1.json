@@ -1,0 +1,43 @@
+{
+  "id": "en-broken-dup",
+  "headword": "fizzbuzzy",
+  "ipa": "/ˈfɪzbʌzi/",
+  "examTags": ["SAT"],
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "defEn": "a fictitious test word",
+      "meaningTh": "",
+      "example": "This sentence does not contain the word at all.",
+      "collocations": []
+    }
+  ],
+  "etymology": {
+    "summaryTh": "test",
+    "morphemes": [
+      { "rootId": "la-does-not-exist", "type": "root", "surfaceForm": "fizz-", "sourceLanguage": "Latin", "meaning": "nonsense" }
+    ],
+    "journey": [
+      { "language": "Proto-Indo-European", "form": "welh1-without-star", "gloss": "broken reconstructed form missing asterisk", "period": null, "relation": "inherited" }
+    ],
+    "semanticShiftTh": null,
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": []
+  },
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft",
+  "questions": [
+    {
+      "id": "q1",
+      "options": [
+        { "text": "A", "correct": true },
+        { "text": "B", "correct": true },
+        { "text": "C", "correct": false }
+      ]
+    }
+  ]
+}

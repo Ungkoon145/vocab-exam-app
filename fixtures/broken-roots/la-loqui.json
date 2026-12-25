@@ -1,0 +1,22 @@
+{
+  "id": "la-loqui",
+  "form": "loquor (I speak); loquī (infinitive)",
+  "sourceLanguage": "Latin",
+  "meaning": "to speak, talk",
+  "variants": ["loquor", "loqui", "loquax/loquac- (adjective stem, \"talkative\")"],
+  "family": [
+    { "word": "eloquent", "relationTh": "ex- (ออกมา) + loqui = พูดออกมาอย่างคล่องแคล่วมีศิลปะ" },
+    { "word": "colloquial", "relationTh": "con- (ร่วมกัน) + loqui = การพูดคุยกันแบบภาษาปาก" },
+    { "word": "soliloquy", "relationTh": "solus (คนเดียว) + loqui = การพูดคนเดียว" },
+    { "word": "ventriloquist", "relationTh": "venter (ท้อง) + loqui = ผู้พูดราวกับเสียงออกจากท้อง" },
+    { "word": "circumlocution", "relationTh": "circum- (อ้อมรอบ) + loqui = การพูดอ้อมค้อม" }
+  ],
+  "falseFamily": [
+    { "word": "locomotive", "reasonTh": "มาจาก locus (สถานที่) + motivus (การเคลื่อนที่) ไม่เกี่ยวกับ loqui (การพูด) เลย แม้ตัวสะกดขึ้นต้นด้วย \"loc/loqu\" จะดูคล้ายกัน" }
+  ],
+  "confidence": "attested",
+  "sources": [
+    { "name": "Wiktionary: loquor (Latin)", "url": "https://en.wiktionary.org/wiki/loquor", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: locomotive (English)", "url": "https://en.wiktionary.org/wiki/locomotive", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "la-stare",
+  "form": "stō (I stand); stāre (infinitive)",
+  "sourceLanguage": "Latin",
+  "meaning": "to stand",
+  "variants": ["sto", "stare", "stans/stant- (present participle stem)"],
+  "family": [
+    { "word": "substance", "relationTh": "sub- (ใต้) + stare = สิ่งที่ยืนอยู่ใต้ รองรับอยู่" },
+    { "word": "distant", "relationTh": "dis- (แยกออก) + stare (ผ่าน distans/distare) = ยืนอยู่ห่างออกไป" },
+    { "word": "constant", "relationTh": "con- (ร่วมกัน) + stare ผ่าน consto/constans = ยืนหยัดมั่นคง — L&S เขียนหัวคำว่า \"con-sto\" ยืนยันองค์ประกอบ con-+sto" },
+    { "word": "instant", "relationTh": "in- (ที่, ณ) + stare ผ่าน insto/instans = ยืนอยู่ตรงนั้น ทันด่วน — L&S เขียนหัวคำว่า \"in-sto\" ยืนยันองค์ประกอบ in-+sto" },
+    { "word": "circumstance", "relationTh": "circum- (รอบ) + stare ผ่าน circumsto/circumstantia = สิ่งที่ยืนอยู่โดยรอบ — L&S เขียนหัวคำว่า \"circum-sto\" และนิยาม circumstantia จากคำกริยานี้โดยตรง" }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    { "name": "Wiktionary: substantia (Latin)", "url": "https://en.wiktionary.org/wiki/substantia", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: substantivus (Latin) — category: terms derived from PIE root *steh₂-", "url": "https://en.wiktionary.org/wiki/substantivus", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: distant (English)", "url": "https://en.wiktionary.org/wiki/distant", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: standan (Old English) — confirms PIE *steh₂- and cognate Latin stare", "url": "https://en.wiktionary.org/wiki/standan", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Lewis & Short (via CLD/BBAW): consto — hyphenated con-sto; constans/constant- stem", "url": "https://cld.bbaw.de/lemma/lat/consto", "license": "CC BY 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Lewis & Short (via CLD/BBAW): insto — hyphenated in-sto; instans", "url": "https://cld.bbaw.de/lemma/lat/insto", "license": "CC BY 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Lewis & Short (via CLD/BBAW): circumsto — hyphenated circum-sto; defines circumstantia", "url": "https://cld.bbaw.de/lemma/lat/circumsto", "license": "CC BY 4.0", "retrievedAt": "2026-12-25" }
+  ]
+}

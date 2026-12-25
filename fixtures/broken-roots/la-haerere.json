@@ -1,0 +1,22 @@
+{
+  "id": "la-haerere",
+  "form": "haereō (I stick); haerēre (infinitive)",
+  "sourceLanguage": "Latin",
+  "meaning": "to stick, cling, adhere",
+  "variants": ["haereo", "haerere", "haesus (perfect participle stem)"],
+  "family": [
+    { "word": "adhere", "relationTh": "ad- (ไปที่) + haerere (ยึดติด) = ติดเข้ากับ" },
+    { "word": "adhesive", "relationTh": "คำคุณศัพท์/นามจาก adhaerere" },
+    { "word": "cohesion", "relationTh": "co- (ร่วมกัน) + haerere = การยึดติดกันเป็นก้อน" },
+    { "word": "inherent", "relationTh": "in- (เข้าไปใน) + haerere = ติดแน่นอยู่ภายใน" },
+    { "word": "hesitate", "relationTh": "มาจาก haesitare ซึ่งเป็นคำ frequentative (ย้ำการกระทำ) ของ haerere เดิมแปลว่า 'ติดขัด พูดติดอ่าง' ก่อนจะกลายเป็น 'ลังเล'" }
+  ],
+  "falseFamily": [
+    { "word": "inherit", "reasonTh": "มาจากรากศัพท์ heres/hereditas (ทายาท, มรดก) ซึ่งเป็นคำละตินคนละรากกับ haerere แม้ \"inherent\" กับ \"inherit\" จะสะกดคล้ายกันมาก" }
+  ],
+  "confidence": "attested",
+  "sources": [
+    { "name": "Wiktionary: haereo (Latin)", "url": "https://en.wiktionary.org/wiki/haereo", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: heres (Latin)", "url": "https://en.wiktionary.org/wiki/heres", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" }
+  ]
+}

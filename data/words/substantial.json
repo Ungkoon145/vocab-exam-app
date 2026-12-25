@@ -1,0 +1,56 @@
+{
+  "id": "en-substantial",
+  "headword": "substantial",
+  "ipa": "/səbˈstænʃəl/",
+  "examTags": ["IELTS"],
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "defEn": "large in amount, size, or importance",
+      "meaningTh": "มาก เป็นนัยสำคัญ เป็นเนื้อเป็นหนัง",
+      "example": "The company reported a substantial increase in profits this year.",
+      "collocations": ["substantial amount", "substantial evidence", "substantial increase"]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "sub (ใต้) + stare (ยืน) = สิ่งที่ยืนอยู่ใต้ รองรับอยู่ จึงมีเนื้อหาจับต้องได้จริง",
+    "morphemes": [
+      { "rootId": "la-sub", "type": "prefix", "surfaceForm": "sub-", "sourceLanguage": "Latin", "meaning": "under, beneath" },
+      { "rootId": "la-stare", "type": "root", "surfaceForm": "-stant-", "sourceLanguage": "Latin", "meaning": "to stand (present-participle stem)" },
+      { "rootId": null, "type": "suffix", "surfaceForm": "-ial", "sourceLanguage": "Latin", "meaning": "adjective-forming suffix (via substantia + -alis)" }
+    ],
+    "journey": [
+      { "language": "Proto-Indo-European", "form": "*steh₂-", "gloss": "to stand, to make or be firm", "period": null, "relation": "inherited" },
+      { "language": "Latin", "form": "substāre (verb); substantia (noun)", "gloss": "to stand under, exist; being, essence, material", "period": null, "relation": "compound" },
+      { "language": "Late Latin", "form": "substantialis", "gloss": "concerning substance or essence", "period": null, "relation": "derived" },
+      { "language": "Old French", "form": "substancial", "gloss": "of real substance", "period": null, "relation": "borrowed" },
+      { "language": "Middle English", "form": "substancial", "gloss": "having substance; real", "period": "14th century", "relation": "borrowed" }
+    ],
+    "semanticShiftTh": "จาก \"ยืนอยู่ใต้\" (ตามตัวอักษร) สู่ศัพท์ปรัชญา substantia ที่แปล ousia ในภาษากรีก หมายถึง \"แก่นแท้/ตัวตน\" ของสิ่งหนึ่ง ก่อนขยายมาเป็นความหมายทั่วไปในปัจจุบันว่า \"มีเนื้อหาจริงจัง มีปริมาณมาก\"",
+    "family": [
+      { "word": "substance", "relationTh": "sub- + stare = สิ่งที่ยืนอยู่ใต้ (แก่นแท้/เนื้อหา)" },
+      { "word": "distant", "relationTh": "dis- + stare ผ่าน distans/distare = ยืนอยู่ห่างออกไป" },
+      { "word": "constant", "relationTh": "con- + stare ผ่าน consto/constans = ยืนหยัดมั่นคง" },
+      { "word": "instant", "relationTh": "in- + stare ผ่าน insto/instans = ยืนอยู่ตรงนั้น ทันด่วน" },
+      { "word": "circumstance", "relationTh": "circum- + stare ผ่าน circumsto/circumstantia = สิ่งที่ยืนอยู่โดยรอบ" }
+    ],
+    "cognates": [
+      { "word": "stand", "relationTh": "คำอังกฤษแท้ (ไม่ได้ยืมจากละติน) ที่สืบทอดมาจากรากเดียวกันคือ PIE *steh₂- ผ่านสายเจอร์แมนิก จึงเป็น \"ลูกพี่ลูกน้อง\" ของ substantial ไม่ใช่คำที่แปลงมาจากกันโดยตรง" }
+    ],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      { "name": "Wiktionary: substantia (Latin)", "url": "https://en.wiktionary.org/wiki/substantia", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Wiktionary: substantivus (Latin)", "url": "https://en.wiktionary.org/wiki/substantivus", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Wiktionary: substantial (English)", "url": "https://en.wiktionary.org/wiki/substantial", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Wiktionary: distant (English)", "url": "https://en.wiktionary.org/wiki/distant", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Wiktionary: standan (Old English) — confirms PIE *steh₂- and cognate Latin stare", "url": "https://en.wiktionary.org/wiki/standan", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Lewis & Short (via CLD/BBAW): consto — hyphenated con-sto; constans/constant- stem", "url": "https://cld.bbaw.de/lemma/lat/consto", "license": "CC BY 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Lewis & Short (via CLD/BBAW): insto — hyphenated in-sto; instans", "url": "https://cld.bbaw.de/lemma/lat/insto", "license": "CC BY 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Lewis & Short (via CLD/BBAW): circumsto — hyphenated circum-sto; defines circumstantia", "url": "https://cld.bbaw.de/lemma/lat/circumsto", "license": "CC BY 4.0", "retrievedAt": "2026-12-25" }
+    ]
+  },
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

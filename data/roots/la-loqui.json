@@ -1,0 +1,27 @@
+{
+  "id": "la-loqui",
+  "form": "loquor (I speak); loquī (infinitive)",
+  "sourceLanguage": "Latin",
+  "meaning": "to speak, talk",
+  "variants": ["loquor", "loqui", "loquax/loquac- (adjective stem, \"talkative\")"],
+  "family": [
+    { "word": "eloquent", "relationTh": "e- (ออกมา, รูปกลายของ ex-) + loquor = พูดออกมาอย่างคล่องแคล่วมีศิลปะ" },
+    { "word": "colloquial", "relationTh": "con- + loquor ผ่าน colloquium (การสนทนา) = การพูดคุยกันแบบภาษาปาก" },
+    { "word": "soliloquy", "relationTh": "solus (คนเดียว) + loquor ผ่าน sōliloquium = การพูดคนเดียว" },
+    { "word": "circumlocution", "relationTh": "circum- (อ้อมรอบ) + locution (การพูด, รูปนามของ loqui) = การพูดอ้อมค้อม" },
+    { "word": "ventriloquist", "relationTh": "venter (ท้อง) + loquor (พูด) ผ่าน ventriloquus = ผู้พูดจากท้อง — L&S ระบุหัวคำ ventriloquus ว่าประกอบจาก \"venter-loquor\" โดยตรง" }
+  ],
+  "falseFamily": [
+    { "word": "locomotive", "reasonTh": "มาจาก locus (สถานที่) + motivus (การเคลื่อนที่) ไม่เกี่ยวกับ loqui (การพูด) เลย แม้ตัวสะกดขึ้นต้นด้วย \"loc/loqu\" จะดูคล้ายกัน" }
+  ],
+  "confidence": "attested",
+  "sources": [
+    { "name": "Wiktionary: loquor (Latin)", "url": "https://en.wiktionary.org/wiki/loquor", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: locomotive (English)", "url": "https://en.wiktionary.org/wiki/locomotive", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: eloquent (English)", "url": "https://en.wiktionary.org/wiki/eloquent", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: colloquial (English)", "url": "https://en.wiktionary.org/wiki/colloquial", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: soliloquy (English)", "url": "https://en.wiktionary.org/wiki/soliloquy", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: circumlocution (English)", "url": "https://en.wiktionary.org/wiki/circumlocution", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Lewis & Short (via CLD/BBAW): ventriloquus — explicit \"venter-loquor\" breakdown", "url": "https://cld.bbaw.de/lemma/lat/ventriloquus", "license": "CC BY 4.0", "retrievedAt": "2026-12-25" }
+  ]
+}

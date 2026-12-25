@@ -1,0 +1,20 @@
+{
+  "id": "la-stare",
+  "form": "stō (I stand); stāre (infinitive)",
+  "sourceLanguage": "Latin",
+  "meaning": "to stand",
+  "variants": ["sto", "stare", "stans/stant- (present participle stem)"],
+  "family": [
+    { "word": "substance", "relationTh": "sub- (ใต้) + stare = สิ่งที่ยืนอยู่ใต้ รองรับอยู่" },
+    { "word": "constant", "relationTh": "con- (ร่วมกัน/เน้นย้ำ) + stare = ยืนหยัดมั่นคง" },
+    { "word": "distant", "relationTh": "dis- (แยกออก) + stare = ยืนอยู่ห่างออกไป" },
+    { "word": "instant", "relationTh": "in- (เข้าไปใน) + stare = ยืนอยู่ตรงนั้น ปัจจุบันทันด่วน" },
+    { "word": "circumstance", "relationTh": "circum- (รอบ) + stare = สิ่งที่ยืนอยู่โดยรอบ" }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    { "name": "Wiktionary: substantia (Latin)", "url": "https://en.wiktionary.org/wiki/substantia", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: substantivus (Latin) — category: terms derived from PIE root *steh₂-", "url": "https://en.wiktionary.org/wiki/substantivus", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" }
+  ]
+}

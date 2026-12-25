@@ -1,0 +1,84 @@
+/* "Field Kit" design tokens — chosen Direction C, Phase 1. Never hardcode
+   colors/type/spacing in a screen; reference these custom properties. */
+:root,
+[data-theme='light'] {
+  --surface-100: #F7F4EC;
+  --surface-200: #EFEADA;
+  --ink: #22281F;
+  --ink-dim: #6B6A5E;
+  --line: #22281F;
+  --divider: #DDD7C4;
+  --action: #22281F;
+  --on-action: #F7F4EC;
+  --tag-sat: #3C4F76;
+  --tag-toefl: #2E6F6E;
+  --tag-ielts: #7A4B6B;
+  --tag-tbat: #3F6B3E;
+  --tag-cuaat: #9C7A2E;
+  --warn: #B5584A;
+}
+
+[data-theme='dark'] {
+  --surface-100: #211E17;
+  --surface-200: #2B271D;
+  --ink: #F2EDE0;
+  --ink-dim: #AFA68F;
+  --line: #C9C0A8;
+  --divider: #3C362A;
+  --action: #F2EDE0;
+  --on-action: #211E17;
+  --tag-sat: #7C93BE;
+  --tag-toefl: #5FA6A0;
+  --tag-ielts: #B084A0;
+  --tag-tbat: #7FAD6E;
+  --tag-cuaat: #D4AD5C;
+  --warn: #D98B77;
+}
+
+:root {
+  --font-display: 'Libre Baskerville', 'Noto Serif', serif;
+  --font-ui: 'Inter', 'Noto Sans', sans-serif;
+  --font-thai: 'Sarabun', 'Noto Sans Thai', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Noto Sans Mono', monospace;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 40px;
+
+  --radius-sharp: 2px;
+  --radius-md: 10px;
+  --radius-pill: 999px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --surface-100: #211E17;
+    --surface-200: #2B271D;
+    --ink: #F2EDE0;
+    --ink-dim: #AFA68F;
+    --line: #C9C0A8;
+    --divider: #3C362A;
+    --action: #F2EDE0;
+    --on-action: #211E17;
+    --tag-sat: #7C93BE;
+    --tag-toefl: #5FA6A0;
+    --tag-ielts: #B084A0;
+    --tag-tbat: #7FAD6E;
+    --tag-cuaat: #D4AD5C;
+    --warn: #D98B77;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

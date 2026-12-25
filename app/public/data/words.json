@@ -1,0 +1,759 @@
+[
+  {
+    "id": "en-bacterium",
+    "headword": "bacterium",
+    "ipa": "/bækˈtɪəriəm/",
+    "examTags": [
+      "TBAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "defEn": "a single-celled microorganism with no nucleus; many kinds can cause disease",
+        "meaningTh": "สิ่งมีชีวิตเซลล์เดียวขนาดเล็กมาก ไม่มีนิวเคลียส บางชนิดก่อให้เกิดโรค",
+        "example": "Only one bacterium is needed to start a new colony on the agar plate.",
+        "collocations": [
+          "harmful bacterium",
+          "single bacterium",
+          "bacterium strain"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "จากภาษากรีก βακτηρία (ไม้เท้า/แท่ง) ผ่านรูปจิ๋ว βακτήριον แล้วยืมเข้าสู่ภาษาละตินใหม่เพื่อตั้งชื่อจุลินทรีย์รูปแท่ง",
+      "morphemes": [
+        {
+          "rootId": "grc-bakteria",
+          "type": "root",
+          "surfaceForm": "bacter-",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "small rod, staff"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-ium",
+          "sourceLanguage": "New Latin",
+          "meaning": "neuter noun ending (scientific nomenclature)"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Proto-Indo-European (disputed/substrate)",
+          "form": "*bak-",
+          "gloss": "rod, staff, club",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Ancient Greek",
+          "form": "βακτηρία (baktēria)",
+          "gloss": "rod, staff, cane",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Ancient Greek",
+          "form": "βακτήριον (baktērion)",
+          "gloss": "small staff/rod (diminutive of baktēria)",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "New Latin",
+          "form": "bactērium",
+          "gloss": "rod-shaped microorganism",
+          "period": "19th century",
+          "relation": "borrowed"
+        },
+        {
+          "language": "English",
+          "form": "bacterium",
+          "gloss": "single-celled microorganism",
+          "period": "19th century",
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "จาก \"ไม้เท้า/แท่งไม้\" ที่เป็นวัตถุทั่วไป ถูกนำมาใช้ตั้งชื่อจุลินทรีย์ในศตวรรษที่ 19 เพราะแบคทีเรียกลุ่มแรกที่ค้นพบและตั้งชื่อมีรูปร่างเป็นแท่ง (rod-shaped) จึงเป็นการเปรียบเทียบรูปร่างโดยตรง ไม่ใช่ความหมายเดิมเรื่อง \"ไม้เท้า\" ที่ใช้ถือเดิน",
+      "family": [
+        {
+          "word": "bacterial",
+          "relationTh": "bacterium + -al = เกี่ยวกับแบคทีเรีย"
+        },
+        {
+          "word": "bacteriology",
+          "relationTh": "bacterio- + -logy (จาก λόγος กรีกโบราณ แปลว่า 'คำพูด, การศึกษา') = วิชาที่ศึกษาเกี่ยวกับแบคทีเรีย"
+        },
+        {
+          "word": "bacteriophage",
+          "relationTh": "bacterio- + -phage (จาก φαγεῖν กรีกโบราณ แปลว่า 'กิน') = ไวรัสที่กินแบคทีเรีย"
+        }
+      ],
+      "cognates": [
+        {
+          "word": "baculum",
+          "relationTh": "คำละตินที่แปลว่า \"ไม้เท้า, กระบอง\" เช่นกัน สืบจากรากเดียวกัน (ไม่ได้ยืมมาจาก bacterium โดยตรง)"
+        }
+      ],
+      "falseFamily": [],
+      "confidence": "disputed",
+      "sources": [
+        {
+          "name": "Wiktionary: βακτηρία (Ancient Greek)",
+          "url": "https://en.wiktionary.org/wiki/%CE%B2%CE%B1%CE%BA%CF%84%CE%B7%CF%81%CE%AF%CE%B1",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: bacterium (English)",
+          "url": "https://en.wiktionary.org/wiki/bacterium",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Liddell-Scott-Jones (via lsj.gr): λόγος — verbal noun of λέγω",
+          "url": "https://lsj.gr/wiki/%CE%BB%CF%8C%CE%B3%CE%BF%CF%82",
+          "license": "Public domain (1940 ed.), wiki hosted at lsj.gr",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Liddell-Scott-Jones (via lsj.gr): φάγος — modern Greek supplement lists βακτηριοφάγος",
+          "url": "https://lsj.gr/wiki/%CF%86%CE%AC%CE%B3%CE%BF%CF%82",
+          "license": "Public domain (1940 ed.), wiki hosted at lsj.gr",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "mnemonicTh": null,
+    "irregularPlural": "bacteria",
+    "status": "draft"
+  },
+  {
+    "id": "en-benevolent",
+    "headword": "benevolent",
+    "ipa": "/bəˈnɛvələnt/",
+    "examTags": [
+      "SAT",
+      "CUAAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "defEn": "kind and wanting to help others",
+        "meaningTh": "ใจดี มีเมตตา ปรารถนาดีต่อผู้อื่น",
+        "example": "The clinic was funded by a benevolent donor.",
+        "collocations": [
+          "benevolent donor",
+          "benevolent ruler",
+          "benevolent smile"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "bene (ดี) + volens (ปรารถนา) = ผู้ที่ปรารถนาดี",
+      "morphemes": [
+        {
+          "rootId": "la-bene",
+          "type": "root",
+          "surfaceForm": "bene-",
+          "sourceLanguage": "Latin",
+          "meaning": "good, well"
+        },
+        {
+          "rootId": "la-velle",
+          "type": "root",
+          "surfaceForm": "vol-",
+          "sourceLanguage": "Latin",
+          "meaning": "to wish, want"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-ent",
+          "sourceLanguage": "Latin",
+          "meaning": "present-participle ending: \"one who is/does\""
+        }
+      ],
+      "journey": [
+        {
+          "language": "Proto-Indo-European",
+          "form": "*welh₁-",
+          "gloss": "to choose, to want",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "benevolēns (nom.), benevolent- (stem)",
+          "gloss": "wishing someone well",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Old French",
+          "form": "benivolent",
+          "gloss": "wishing good",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "Middle English",
+          "form": "benevolent",
+          "gloss": "wishing good, kindly disposed",
+          "period": "15th century",
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "ความหมายใกล้เคียงเดิมมาตลอด จาก \"ปรารถนาดี\" (ระดับความตั้งใจ) ขยายมาเป็น \"มีเมตตา ใจบุญ\" (ลักษณะนิสัย/การกระทำ) ในภาษาอังกฤษปัจจุบัน",
+      "family": [
+        {
+          "word": "malevolent",
+          "relationTh": "mal- (ร้าย) + volens (ปรารถนา) = ปรารถนาร้าย"
+        },
+        {
+          "word": "volition",
+          "relationTh": "อำนาจในการเลือก/ตัดสินใจเอง มาจาก velle"
+        },
+        {
+          "word": "voluntary",
+          "relationTh": "ทำด้วยความสมัครใจ มาจาก voluntas < velle"
+        },
+        {
+          "word": "volunteer",
+          "relationTh": "ผู้อาสาสมัคร มาจาก voluntarius < velle"
+        },
+        {
+          "word": "velleity",
+          "relationTh": "ความปรารถนาระดับต่ำสุด มาจาก velle โดยตรง"
+        }
+      ],
+      "cognates": [],
+      "falseFamily": [
+        {
+          "word": "revolve",
+          "reasonTh": "มาจากรากศัพท์ volvere (หมุน) ไม่ใช่ velle (ปรารถนา) แม้จะมีตัวอักษร \"vol\" เหมือนกัน"
+        }
+      ],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: benevolens (Latin) — surface analysis bene + volens",
+          "url": "https://en.wiktionary.org/wiki/benevolens",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: volo (Latin)",
+          "url": "https://en.wiktionary.org/wiki/volo",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: malevolent (English)",
+          "url": "https://en.wiktionary.org/wiki/malevolent",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: voluntary (English)",
+          "url": "https://en.wiktionary.org/wiki/voluntary",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: velleity (English)",
+          "url": "https://en.wiktionary.org/wiki/velleity",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-coherent",
+    "headword": "coherent",
+    "ipa": "/koʊˈhɪɹənt/",
+    "examTags": [
+      "TOEFL"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "defEn": "logical and well organized, so that it is easy to understand",
+        "meaningTh": "มีเหตุผลสอดคล้องกัน เข้าใจง่าย เป็นระบบ",
+        "example": "She gave a coherent explanation of why the experiment had failed.",
+        "collocations": [
+          "coherent argument",
+          "coherent strategy",
+          "coherent plan"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "co- (ร่วมกัน) + haerere (ยึดติด) = ติดกันเป็นเนื้อเดียว จึงเข้าใจได้อย่างมีเหตุผล",
+      "morphemes": [
+        {
+          "rootId": "la-com",
+          "type": "prefix",
+          "surfaceForm": "co-",
+          "sourceLanguage": "Latin",
+          "meaning": "together, with"
+        },
+        {
+          "rootId": "la-haerere",
+          "type": "root",
+          "surfaceForm": "-haer-",
+          "sourceLanguage": "Latin",
+          "meaning": "to stick, cling"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-ent",
+          "sourceLanguage": "Latin",
+          "meaning": "present-participle ending: \"one who is/does\""
+        }
+      ],
+      "journey": [
+        {
+          "language": "Proto-Indo-European",
+          "form": "*gʰays-",
+          "gloss": "to adhere, to stick, to be fixed to",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "cohaerēns (nom.), cohaerent- (stem)",
+          "gloss": "sticking together",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Middle French",
+          "form": "cohérent",
+          "gloss": "harmonious, sticking together",
+          "period": "16th century",
+          "relation": "borrowed"
+        },
+        {
+          "language": "English",
+          "form": "coherent",
+          "gloss": "harmonious (1550s); sticking together; connected, consistent (of speech/thought, 1570s)",
+          "period": "1550s",
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "เริ่มจากความหมายที่เป็นรูปธรรม \"ติดกันทางกายภาพ\" (sticking together) ก่อนขยายไปสู่ความหมายนามธรรมในช่วงปลายคริสต์ศตวรรษที่ 16 ว่า \"เชื่อมโยงกันอย่างมีเหตุผล\" โดยเฉพาะของคำพูดและความคิด",
+      "family": [
+        {
+          "word": "adhere",
+          "relationTh": "ad- (ไปที่) + haerere = ติดเข้ากับ"
+        },
+        {
+          "word": "cohesion",
+          "relationTh": "co- + haerere = การยึดติดกันเป็นก้อน"
+        },
+        {
+          "word": "inherent",
+          "relationTh": "in- (เข้าไปใน) + haerere = ติดแน่นอยู่ภายใน"
+        },
+        {
+          "word": "hesitate",
+          "relationTh": "มาจาก haesitare ซึ่งเป็นคำย้ำการกระทำของ haerere เดิมแปลว่า \"ติดขัด\" ก่อนกลายเป็น \"ลังเล\""
+        },
+        {
+          "word": "adhesive",
+          "relationTh": "ad- + haerere ผ่าน adhaesus/adhaesivus = มีคุณสมบัติยึดติด"
+        }
+      ],
+      "cognates": [],
+      "falseFamily": [
+        {
+          "word": "inherit",
+          "reasonTh": "มาจากรากศัพท์ heres/hereditas (ทายาท, มรดก) คนละรากกับ haerere แม้ \"inherent\" กับ \"inherit\" จะสะกดคล้ายกันมาก"
+        }
+      ],
+      "confidence": "disputed",
+      "sources": [
+        {
+          "name": "Wiktionary: coherent (English)",
+          "url": "https://en.wiktionary.org/wiki/coherent",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: haereo (Latin) — notes PIE root as conjectural/unsourced",
+          "url": "https://en.wiktionary.org/wiki/haereo",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: cohaereo (Latin)",
+          "url": "https://en.wiktionary.org/wiki/cohaereo",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: adhere (English)",
+          "url": "https://en.wiktionary.org/wiki/adhere",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: inherent (English)",
+          "url": "https://en.wiktionary.org/wiki/inherent",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: hesitate (English)",
+          "url": "https://en.wiktionary.org/wiki/hesitate",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Lewis & Short (via CLD/BBAW): adhaereo — hyphenated ăd-haerĕo",
+          "url": "https://cld.bbaw.de/lemma/lat/adhaereo",
+          "license": "CC BY 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-loquacious",
+    "headword": "loquacious",
+    "ipa": "/loʊˈkweɪʃəs/",
+    "examTags": [
+      "CUAAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "defEn": "talking a lot; very talkative",
+        "meaningTh": "ช่างพูด พูดมาก คุยไม่หยุด",
+        "example": "The loquacious tour guide never paused for breath.",
+        "collocations": [
+          "loquacious guide",
+          "loquacious manner",
+          "loquacious parrot"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "loqu- (พูด) + -acious (ชอบ/เต็มไปด้วย) = ชอบพูด พูดมาก",
+      "morphemes": [
+        {
+          "rootId": "la-loqui",
+          "type": "root",
+          "surfaceForm": "loqu-",
+          "sourceLanguage": "Latin",
+          "meaning": "to speak"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-acious",
+          "sourceLanguage": "Latin",
+          "meaning": "inclined to, full of (via loquax, loquac- \"talkative\" + -ous)"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Proto-Indo-European",
+          "form": "*telkʷ-",
+          "gloss": "to speak (uncertain further meaning)",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Proto-Italic",
+          "form": "*tlokʷōr",
+          "gloss": "to speak",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "loquor, loquī",
+          "gloss": "to speak, talk",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "loquāx, loquācis",
+          "gloss": "talkative",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "English",
+          "form": "loquacious",
+          "gloss": "talkative, chatty",
+          "period": "1660s",
+          "relation": "derived"
+        }
+      ],
+      "semanticShiftTh": "ความหมาย \"การพูด/พูดคุย\" ค่อนข้างคงที่ตลอดสาย เปลี่ยนเพียงจากคำกริยากลาง (loqui, พูด) ไปเป็นคำคุณศัพท์แสดงความเข้มข้น/นิสัย (loquax → loquacious, ช่างพูดจนเกินพอดี)",
+      "family": [
+        {
+          "word": "eloquent",
+          "relationTh": "e- (รูปกลายของ ex-, ออกมา) + loquor = พูดออกมาอย่างคล่องแคล่ว"
+        },
+        {
+          "word": "colloquial",
+          "relationTh": "con- + loquor ผ่าน colloquium = ภาษาพูดแบบกันเอง"
+        },
+        {
+          "word": "soliloquy",
+          "relationTh": "solus (คนเดียว) + loquor = การพูดคนเดียว"
+        },
+        {
+          "word": "circumlocution",
+          "relationTh": "circum- + locution (รูปนามของ loqui) = การพูดอ้อมค้อม"
+        },
+        {
+          "word": "ventriloquist",
+          "relationTh": "venter (ท้อง) + loquor ผ่าน ventriloquus = ผู้พูดจากท้อง"
+        }
+      ],
+      "cognates": [],
+      "falseFamily": [
+        {
+          "word": "locomotive",
+          "reasonTh": "มาจาก locus (สถานที่) + motivus (การเคลื่อนที่) ไม่เกี่ยวกับ loqui (การพูด) เลย แม้ตัวสะกดต้นคำจะดูคล้ายกัน"
+        }
+      ],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: loquacious (English)",
+          "url": "https://en.wiktionary.org/wiki/loquacious",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: loquor (Latin)",
+          "url": "https://en.wiktionary.org/wiki/loquor",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: loquax (Latin)",
+          "url": "https://en.wiktionary.org/wiki/loquax",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: eloquent (English)",
+          "url": "https://en.wiktionary.org/wiki/eloquent",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: colloquial (English)",
+          "url": "https://en.wiktionary.org/wiki/colloquial",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: soliloquy (English)",
+          "url": "https://en.wiktionary.org/wiki/soliloquy",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: circumlocution (English)",
+          "url": "https://en.wiktionary.org/wiki/circumlocution",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Lewis & Short (via CLD/BBAW): ventriloquus — explicit \"venter-loquor\" breakdown",
+          "url": "https://cld.bbaw.de/lemma/lat/ventriloquus",
+          "license": "CC BY 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-substantial",
+    "headword": "substantial",
+    "ipa": "/səbˈstænʃəl/",
+    "examTags": [
+      "IELTS"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "defEn": "large in amount, size, or importance",
+        "meaningTh": "มาก เป็นนัยสำคัญ เป็นเนื้อเป็นหนัง",
+        "example": "The company reported a substantial increase in profits this year.",
+        "collocations": [
+          "substantial amount",
+          "substantial evidence",
+          "substantial increase"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "sub (ใต้) + stare (ยืน) = สิ่งที่ยืนอยู่ใต้ รองรับอยู่ จึงมีเนื้อหาจับต้องได้จริง",
+      "morphemes": [
+        {
+          "rootId": "la-sub",
+          "type": "prefix",
+          "surfaceForm": "sub-",
+          "sourceLanguage": "Latin",
+          "meaning": "under, beneath"
+        },
+        {
+          "rootId": "la-stare",
+          "type": "root",
+          "surfaceForm": "-stant-",
+          "sourceLanguage": "Latin",
+          "meaning": "to stand (present-participle stem)"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-ial",
+          "sourceLanguage": "Latin",
+          "meaning": "adjective-forming suffix (via substantia + -alis)"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Proto-Indo-European",
+          "form": "*steh₂-",
+          "gloss": "to stand, to make or be firm",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "substāre (verb); substantia (noun)",
+          "gloss": "to stand under, exist; being, essence, material",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Late Latin",
+          "form": "substantialis",
+          "gloss": "concerning substance or essence",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Old French",
+          "form": "substancial",
+          "gloss": "of real substance",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "Middle English",
+          "form": "substancial",
+          "gloss": "having substance; real",
+          "period": "14th century",
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "จาก \"ยืนอยู่ใต้\" (ตามตัวอักษร) สู่ศัพท์ปรัชญา substantia ที่แปล ousia ในภาษากรีก หมายถึง \"แก่นแท้/ตัวตน\" ของสิ่งหนึ่ง ก่อนขยายมาเป็นความหมายทั่วไปในปัจจุบันว่า \"มีเนื้อหาจริงจัง มีปริมาณมาก\"",
+      "family": [
+        {
+          "word": "substance",
+          "relationTh": "sub- + stare = สิ่งที่ยืนอยู่ใต้ (แก่นแท้/เนื้อหา)"
+        },
+        {
+          "word": "distant",
+          "relationTh": "dis- + stare ผ่าน distans/distare = ยืนอยู่ห่างออกไป"
+        },
+        {
+          "word": "constant",
+          "relationTh": "con- + stare ผ่าน consto/constans = ยืนหยัดมั่นคง"
+        },
+        {
+          "word": "instant",
+          "relationTh": "in- + stare ผ่าน insto/instans = ยืนอยู่ตรงนั้น ทันด่วน"
+        },
+        {
+          "word": "circumstance",
+          "relationTh": "circum- + stare ผ่าน circumsto/circumstantia = สิ่งที่ยืนอยู่โดยรอบ"
+        }
+      ],
+      "cognates": [
+        {
+          "word": "stand",
+          "relationTh": "คำอังกฤษแท้ (ไม่ได้ยืมจากละติน) ที่สืบทอดมาจากรากเดียวกันคือ PIE *steh₂- ผ่านสายเจอร์แมนิก จึงเป็น \"ลูกพี่ลูกน้อง\" ของ substantial ไม่ใช่คำที่แปลงมาจากกันโดยตรง"
+        }
+      ],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: substantia (Latin)",
+          "url": "https://en.wiktionary.org/wiki/substantia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: substantivus (Latin)",
+          "url": "https://en.wiktionary.org/wiki/substantivus",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: substantial (English)",
+          "url": "https://en.wiktionary.org/wiki/substantial",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: distant (English)",
+          "url": "https://en.wiktionary.org/wiki/distant",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: standan (Old English) — confirms PIE *steh₂- and cognate Latin stare",
+          "url": "https://en.wiktionary.org/wiki/standan",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Lewis & Short (via CLD/BBAW): consto — hyphenated con-sto; constans/constant- stem",
+          "url": "https://cld.bbaw.de/lemma/lat/consto",
+          "license": "CC BY 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Lewis & Short (via CLD/BBAW): insto — hyphenated in-sto; instans",
+          "url": "https://cld.bbaw.de/lemma/lat/insto",
+          "license": "CC BY 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Lewis & Short (via CLD/BBAW): circumsto — hyphenated circum-sto; defines circumstantia",
+          "url": "https://cld.bbaw.de/lemma/lat/circumsto",
+          "license": "CC BY 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  }
+]

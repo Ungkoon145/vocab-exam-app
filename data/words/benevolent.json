@@ -1,0 +1,52 @@
+{
+  "id": "en-benevolent",
+  "headword": "benevolent",
+  "ipa": "/bəˈnɛvələnt/",
+  "examTags": ["SAT", "CUAAT"],
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "defEn": "kind and wanting to help others",
+      "meaningTh": "ใจดี มีเมตตา ปรารถนาดีต่อผู้อื่น",
+      "example": "The clinic was funded by a benevolent donor.",
+      "collocations": ["benevolent donor", "benevolent ruler", "benevolent smile"]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "bene (ดี) + volens (ปรารถนา) = ผู้ที่ปรารถนาดี",
+    "morphemes": [
+      { "rootId": "la-bene", "type": "root", "surfaceForm": "bene-", "sourceLanguage": "Latin", "meaning": "good, well" },
+      { "rootId": "la-velle", "type": "root", "surfaceForm": "vol-", "sourceLanguage": "Latin", "meaning": "to wish, want" },
+      { "rootId": null, "type": "suffix", "surfaceForm": "-ent", "sourceLanguage": "Latin", "meaning": "present-participle ending: \"one who is/does\"" }
+    ],
+    "journey": [
+      { "language": "Proto-Indo-European", "form": "*welh₁-", "gloss": "to choose, to want", "period": null, "relation": "inherited" },
+      { "language": "Latin", "form": "benevolēns (nom.), benevolent- (stem)", "gloss": "wishing someone well", "period": null, "relation": "compound" },
+      { "language": "Old French", "form": "benivolent", "gloss": "wishing good", "period": null, "relation": "borrowed" },
+      { "language": "Middle English", "form": "benevolent", "gloss": "wishing good, kindly disposed", "period": "15th century", "relation": "borrowed" }
+    ],
+    "semanticShiftTh": "ความหมายใกล้เคียงเดิมมาตลอด จาก \"ปรารถนาดี\" (ระดับความตั้งใจ) ขยายมาเป็น \"มีเมตตา ใจบุญ\" (ลักษณะนิสัย/การกระทำ) ในภาษาอังกฤษปัจจุบัน",
+    "family": [
+      { "word": "malevolent", "relationTh": "mal- (ร้าย) + volens (ปรารถนา) = ปรารถนาร้าย" },
+      { "word": "volition", "relationTh": "อำนาจในการเลือก/ตัดสินใจเอง มาจาก velle" },
+      { "word": "voluntary", "relationTh": "ทำด้วยความสมัครใจ มาจาก voluntas < velle" },
+      { "word": "volunteer", "relationTh": "ผู้อาสาสมัคร มาจาก voluntarius < velle" },
+      { "word": "velleity", "relationTh": "ความปรารถนาระดับต่ำสุด มาจาก velle โดยตรง" }
+    ],
+    "cognates": [],
+    "falseFamily": [
+      { "word": "revolve", "reasonTh": "มาจากรากศัพท์ volvere (หมุน) ไม่ใช่ velle (ปรารถนา) แม้จะมีตัวอักษร \"vol\" เหมือนกัน" }
+    ],
+    "confidence": "attested",
+    "sources": [
+      { "name": "Wiktionary: benevolens (Latin) — surface analysis bene + volens", "url": "https://en.wiktionary.org/wiki/benevolens", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Wiktionary: volo (Latin)", "url": "https://en.wiktionary.org/wiki/volo", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Wiktionary: malevolent (English)", "url": "https://en.wiktionary.org/wiki/malevolent", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Wiktionary: voluntary (English)", "url": "https://en.wiktionary.org/wiki/voluntary", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Wiktionary: velleity (English)", "url": "https://en.wiktionary.org/wiki/velleity", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" }
+    ]
+  },
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

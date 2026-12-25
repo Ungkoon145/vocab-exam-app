@@ -1,0 +1,31 @@
+{
+  "id": "en-broken-dup",
+  "headword": "anotherfake",
+  "ipa": "/ˈænʌðərfeɪk/",
+  "examTags": ["IELTS"],
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "defEn": "a second fictitious test word, reusing the same id as broken-1",
+      "meaningTh": "คำทดสอบปลอมคำที่สอง ใช้ id ซ้ำกับ broken-1",
+      "example": "anotherfake is used correctly here.",
+      "collocations": []
+    }
+  ],
+  "etymology": {
+    "summaryTh": "test",
+    "morphemes": [],
+    "journey": [],
+    "semanticShiftTh": null,
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "unknown",
+    "sources": [
+      { "name": "fixture placeholder", "url": "https://example.com", "license": "n/a", "retrievedAt": "2026-12-25" }
+    ]
+  },
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

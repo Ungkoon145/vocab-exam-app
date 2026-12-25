@@ -1,0 +1,25 @@
+{
+  "id": "la-bene",
+  "form": "bene",
+  "sourceLanguage": "Latin",
+  "meaning": "well, good",
+  "variants": ["bene-", "beni- (rare, before certain consonants)"],
+  "family": [
+    { "word": "benevolent", "relationTh": "bene (ดี) + volens (ปรารถนา) = ผู้ปรารถนาดี — คำที่ใช้ราก bene- นี้โดยตรง มียืนยันจาก Wiktionary ชัดเจน" },
+    { "word": "benefit", "relationTh": "bene- + facio (ทำ) ผ่าน beneficium/beneficus = การทำดีต่อผู้อื่น — L&S ยืนยันว่า beneficus มาจาก bene-facio โดยตรง และ beneficium ก็อ้างอิงกลับไปที่ beneficus" },
+    { "word": "benefactor", "relationTh": "bene- + facio (ทำ) = ผู้ทำความดี — L&S เชื่อมโยง benefactor กับ benefacio (bene-facio) ในชุดคำเดียวกัน" },
+    { "word": "beneficiary", "relationTh": "bene- + facio ผ่าน beneficium + -arius = ผู้ได้รับผลประโยชน์ — L&S ระบุ beneficiarius มาจาก beneficium โดยตรง" },
+    { "word": "benediction", "relationTh": "bene- + dico/dicere (พูด) ผ่าน benedictus/benedictio = การกล่าวอวยพร — L&S ระบุว่าในภาษาละตินคลาสสิก bene และกริยา dico เขียนแยกกันสองคำเสมอ (bene dicere) ก่อนจะหลอมรวมเป็น benedico ในยุคหลัง" }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    { "name": "Wiktionary: benevolens (Latin) — surface analysis bene + volens", "url": "https://en.wiktionary.org/wiki/benevolens", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Lewis & Short (via CLD/BBAW): beneficus — bene-facio", "url": "https://cld.bbaw.de/lemma/lat/beneficus", "license": "CC BY 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Lewis & Short (via CLD/BBAW): beneficium — cross-refs beneficus", "url": "https://cld.bbaw.de/lemma/lat/beneficium", "license": "CC BY 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Lewis & Short (via CLD/BBAW): benefactor — cross-refs benefacio", "url": "https://cld.bbaw.de/lemma/lat/benefactor", "license": "CC BY 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Lewis & Short (via CLD/BBAW): beneficiarius — adj. of beneficium", "url": "https://cld.bbaw.de/lemma/lat/beneficiarius", "license": "CC BY 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Lewis & Short (via CLD/BBAW): benedico — notes bene + verb historically written as two words", "url": "https://cld.bbaw.de/lemma/lat/benedico", "license": "CC BY 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: benediction (English) — traces to benedictio < benedictus", "url": "https://en.wiktionary.org/wiki/benediction", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "la-velle",
+  "form": "velle (infinitive); volō (I wish/want)",
+  "sourceLanguage": "Latin",
+  "meaning": "to wish, want",
+  "variants": ["volo", "velle", "volens/volent- (present participle stem)", "voluntas"],
+  "family": [
+    { "word": "malevolent", "relationTh": "mal- (ร้าย) + volens (ปรารถนา) = ปรารถนาร้าย" },
+    { "word": "volition", "relationTh": "จาก volitio อำนาจในการเลือก/ตัดสินใจเอง มาจาก velle" },
+    { "word": "voluntary", "relationTh": "จาก voluntarius ทำด้วยความสมัครใจ มาจาก voluntas (ความตั้งใจ) < velle" },
+    { "word": "volunteer", "relationTh": "ผ่านภาษาฝรั่งเศสจาก voluntarius < velle" },
+    { "word": "velleity", "relationTh": "ความปรารถนาระดับต่ำสุด/ความอยากแบบเฉยๆ มาจาก velle โดยตรง" }
+  ],
+  "falseFamily": [
+    { "word": "revolve", "reasonTh": "มาจากรากศัพท์ volvere (หมุน) ไม่ใช่ velle (ปรารถนา) แม้จะมีตัวอักษร \"vol\" เหมือนกัน" }
+  ],
+  "confidence": "attested",
+  "sources": [
+    { "name": "Wiktionary: volo (Latin)", "url": "https://en.wiktionary.org/wiki/volo", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: benevolens (Latin) — surface analysis bene + volens", "url": "https://en.wiktionary.org/wiki/benevolens", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: malevolent (English) — mal- + volens < velle", "url": "https://en.wiktionary.org/wiki/malevolent", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: volition (English) — volo + -tio, < PIE *welh₁-", "url": "https://en.wiktionary.org/wiki/volition", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: voluntary (English) — voluntarius < voluntas < volens < velle", "url": "https://en.wiktionary.org/wiki/voluntary", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: volunteer (English) — < voluntarius", "url": "https://en.wiktionary.org/wiki/volunteer", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+    { "name": "Wiktionary: velleity (English) — < Medieval Latin velleitas < velle", "url": "https://en.wiktionary.org/wiki/velleity", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" }
+  ]
+}

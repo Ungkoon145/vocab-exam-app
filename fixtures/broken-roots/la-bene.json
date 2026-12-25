@@ -1,0 +1,18 @@
+{
+  "id": "la-bene",
+  "form": "bene",
+  "sourceLanguage": "Latin",
+  "meaning": "well, good",
+  "variants": ["bene-", "beni- (rare, before certain consonants)"],
+  "family": [
+    { "word": "benefit", "relationTh": "bene + facere (ทำ) = ทำสิ่งที่ดี" },
+    { "word": "benefactor", "relationTh": "bene + factor (ผู้ทำ) = ผู้ให้คุณประโยชน์" },
+    { "word": "beneficiary", "relationTh": "ผู้ได้รับประโยชน์ จาก bene + -ficiary" },
+    { "word": "benediction", "relationTh": "bene + dictio (การกล่าว) = คำอวยพร" }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    { "name": "Wiktionary: benevolentia (Latin)", "url": "https://en.wiktionary.org/wiki/benevolentia", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" }
+  ]
+}

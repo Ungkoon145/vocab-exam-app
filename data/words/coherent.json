@@ -1,0 +1,54 @@
+{
+  "id": "en-coherent",
+  "headword": "coherent",
+  "ipa": "/koʊˈhɪɹənt/",
+  "examTags": ["TOEFL"],
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "defEn": "logical and well organized, so that it is easy to understand",
+      "meaningTh": "มีเหตุผลสอดคล้องกัน เข้าใจง่าย เป็นระบบ",
+      "example": "She gave a coherent explanation of why the experiment had failed.",
+      "collocations": ["coherent argument", "coherent strategy", "coherent plan"]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "co- (ร่วมกัน) + haerere (ยึดติด) = ติดกันเป็นเนื้อเดียว จึงเข้าใจได้อย่างมีเหตุผล",
+    "morphemes": [
+      { "rootId": "la-com", "type": "prefix", "surfaceForm": "co-", "sourceLanguage": "Latin", "meaning": "together, with" },
+      { "rootId": "la-haerere", "type": "root", "surfaceForm": "-haer-", "sourceLanguage": "Latin", "meaning": "to stick, cling" },
+      { "rootId": null, "type": "suffix", "surfaceForm": "-ent", "sourceLanguage": "Latin", "meaning": "present-participle ending: \"one who is/does\"" }
+    ],
+    "journey": [
+      { "language": "Proto-Indo-European", "form": "*gʰays-", "gloss": "to adhere, to stick, to be fixed to", "period": null, "relation": "inherited" },
+      { "language": "Latin", "form": "cohaerēns (nom.), cohaerent- (stem)", "gloss": "sticking together", "period": null, "relation": "compound" },
+      { "language": "Middle French", "form": "cohérent", "gloss": "harmonious, sticking together", "period": "16th century", "relation": "borrowed" },
+      { "language": "English", "form": "coherent", "gloss": "harmonious (1550s); sticking together; connected, consistent (of speech/thought, 1570s)", "period": "1550s", "relation": "borrowed" }
+    ],
+    "semanticShiftTh": "เริ่มจากความหมายที่เป็นรูปธรรม \"ติดกันทางกายภาพ\" (sticking together) ก่อนขยายไปสู่ความหมายนามธรรมในช่วงปลายคริสต์ศตวรรษที่ 16 ว่า \"เชื่อมโยงกันอย่างมีเหตุผล\" โดยเฉพาะของคำพูดและความคิด",
+    "family": [
+      { "word": "adhere", "relationTh": "ad- (ไปที่) + haerere = ติดเข้ากับ" },
+      { "word": "cohesion", "relationTh": "co- + haerere = การยึดติดกันเป็นก้อน" },
+      { "word": "inherent", "relationTh": "in- (เข้าไปใน) + haerere = ติดแน่นอยู่ภายใน" },
+      { "word": "hesitate", "relationTh": "มาจาก haesitare ซึ่งเป็นคำย้ำการกระทำของ haerere เดิมแปลว่า \"ติดขัด\" ก่อนกลายเป็น \"ลังเล\"" },
+      { "word": "adhesive", "relationTh": "ad- + haerere ผ่าน adhaesus/adhaesivus = มีคุณสมบัติยึดติด" }
+    ],
+    "cognates": [],
+    "falseFamily": [
+      { "word": "inherit", "reasonTh": "มาจากรากศัพท์ heres/hereditas (ทายาท, มรดก) คนละรากกับ haerere แม้ \"inherent\" กับ \"inherit\" จะสะกดคล้ายกันมาก" }
+    ],
+    "confidence": "disputed",
+    "sources": [
+      { "name": "Wiktionary: coherent (English)", "url": "https://en.wiktionary.org/wiki/coherent", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Wiktionary: haereo (Latin) — notes PIE root as conjectural/unsourced", "url": "https://en.wiktionary.org/wiki/haereo", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Wiktionary: cohaereo (Latin)", "url": "https://en.wiktionary.org/wiki/cohaereo", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Wiktionary: adhere (English)", "url": "https://en.wiktionary.org/wiki/adhere", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Wiktionary: inherent (English)", "url": "https://en.wiktionary.org/wiki/inherent", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Wiktionary: hesitate (English)", "url": "https://en.wiktionary.org/wiki/hesitate", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" },
+      { "name": "Lewis & Short (via CLD/BBAW): adhaereo — hyphenated ăd-haerĕo", "url": "https://cld.bbaw.de/lemma/lat/adhaereo", "license": "CC BY 4.0", "retrievedAt": "2026-12-25" }
+    ]
+  },
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}
