@@ -105,10 +105,10 @@ export function Session({
             แตะเพื่อดูความหมาย
           </button>
         ) : (
-          <div className="reveal-enter" style={{ marginTop: 'var(--space-6)' }}>
-            <p lang="en" style={{ marginBottom: 4 }}>{sense?.defEn}</p>
-            <p lang="th" className="thai-body" style={{ fontWeight: 600 }}>{sense?.meaningTh}</p>
-            <p lang="en" className="body-sm em-flourish" style={{ color: 'var(--ink-dim)', marginTop: 'var(--space-3)' }}>
+          <div className="reveal-enter" style={{ marginTop: 'var(--space-6)', textAlign: 'left', maxWidth: '34ch' }}>
+            <p lang="en">{sense?.defEn}</p>
+            <p lang="th" className="thai-body" style={{ fontWeight: 600, marginTop: 'var(--space-3)' }}>{sense?.meaningTh}</p>
+            <p lang="en" className="body-sm em-flourish" style={{ color: 'var(--ink-dim)', marginTop: 'var(--space-4)' }}>
               “{sense?.example}”
             </p>
           </div>

@@ -30,6 +30,17 @@ button, input, select { font-family: inherit; }
 
 em, .em-flourish { font-style: italic; }
 
+/* Real rules for the text-size utility classes used across screens —
+   previously referenced in JSX but undefined, so every box fell back to
+   inconsistent inline sizing. */
+.thai-body { font-size: 16px; }
+.body-sm { font-size: 13px; line-height: 1.6; }
+.phonetic { font-family: var(--font-mono); font-size: 14px; letter-spacing: 0.02em; }
+.caption { font-size: 12px; line-height: 1.5; }
+
+p { margin: 0 0 var(--space-2); }
+p:last-child { margin-bottom: 0; }
+
 .app-shell {
   min-height: 100dvh;
   display: flex;
@@ -277,6 +288,28 @@ em, .em-flourish { font-style: italic; }
 .route-step-body {
   flex: 1 1 auto;
   padding-bottom: var(--space-4);
+}
+
+.route-step-tap {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border-radius: var(--radius-sharp);
+  transition: background-color var(--dur-press) ease;
+}
+.route-step-tap:not(:disabled):hover,
+.route-step-tap:not(:disabled):active {
+  background: var(--surface-200);
+}
+.route-step-tap:disabled {
+  cursor: default;
 }
 
 .warn-box {

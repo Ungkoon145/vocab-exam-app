@@ -1,4 +1,7 @@
+import { useState } from 'react';
 import type { WordEntry } from '../../content/types';
+import { EtymologyMiniMap } from '../EtymologyMiniMap';
+import { regionFor } from '../etymologyMap';
 
 const CONFIDENCE_LABEL: Record<string, string> = {
   attested: 'ยืนยันแล้ว', reconstructed: 'สร้างใหม่ตามหลักภาษาศาสตร์', disputed: 'ยังเป็นที่ถกเถียง', unknown: 'ไม่ทราบแน่ชัด',
@@ -21,6 +24,12 @@ function routeColor(language: string): string {
 export function WordDetail({ word, onBack }: { word: WordEntry; onBack: () => void }) {
   const etym = word.etymology;
   const sense = word.senses[0];
+  const [expanded, setExpanded] = useState<number | null>(null);
+
+  // Precompute a region (map point + color) for every journey step that
+  // resolves to one, in order — used both for the route line on each
+  // step's mini-map and to know which steps are even tappable.
+  const regions = etym.journey.map((step) => regionFor(step.language));
 
   return (
     <div className="app-main" style={{ maxWidth: 480, margin: '0 auto' }}>
@@ -50,6 +59,8 @@ export function WordDetail({ word, onBack }: { word: WordEntry; onBack: () => vo
           {etym.journey.map((step, i) => {
             const color = routeColor(step.language);
             const isLast = i === etym.journey.length - 1;
+            const region = regions[i];
+            const isExpanded = expanded === i;
             return (
               <li key={i} className={`route-step${isLast ? ' is-arrival' : ''}`}>
                 <div className="route-track">
@@ -57,9 +68,25 @@ export function WordDetail({ word, onBack }: { word: WordEntry; onBack: () => vo
                   {!isLast && <span className="route-line-seg" style={{ background: color }} />}
                 </div>
                 <div className="route-step-body">
-                  <div style={{ fontWeight: 600, color }}>{step.language}</div>
-                  <div lang="en" style={{ fontStyle: 'italic', fontFamily: 'var(--font-display)', fontSize: 17 }}>{step.form}</div>
-                  <div lang="en" className="body-sm" style={{ color: 'var(--ink-dim)' }}>{step.gloss}{step.period ? ` · ${step.period}` : ''}</div>
+                  <button
+                    className="route-step-tap"
+                    disabled={!region}
+                    onClick={() => setExpanded(isExpanded ? null : i)}
+                    aria-expanded={isExpanded}
+                  >
+                    <div style={{ fontWeight: 600, color }}>
+                      {step.language}
+                      {region && <span aria-hidden="true" style={{ marginLeft: 6, color: 'var(--ink-dim)', fontWeight: 400 }}>📍</span>}
+                    </div>
+                    <div lang="en" style={{ fontStyle: 'italic', fontFamily: 'var(--font-display)', fontSize: 17 }}>{step.form}</div>
+                    <div lang="en" className="body-sm" style={{ color: 'var(--ink-dim)' }}>{step.gloss}{step.period ? ` · ${step.period}` : ''}</div>
+                  </button>
+                  {isExpanded && region && (
+                    <EtymologyMiniMap
+                      current={region}
+                      trail={regions.slice(0, i + 1).filter((r): r is NonNullable<typeof r> => !!r)}
+                    />
+                  )}
                 </div>
               </li>
             );
