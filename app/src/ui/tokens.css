@@ -1,70 +1,101 @@
-/* "Field Kit" design tokens — chosen Direction C, Phase 1. Never hardcode
-   colors/type/spacing in a screen; reference these custom properties. */
+/* "Etymology Atlas" design tokens — Direction 2, chosen to replace Field Kit
+   after user feedback that Field Kit read as flat/lifeless. The app's one
+   real differentiator is that every word's etymology is a traceable path
+   across languages and centuries (PIE root -> Latin -> Old French -> modern
+   English), so the visual language is a cartographer's: bold ink routes,
+   waypoint pins, coordinate-style labels — rendered in saturated color
+   rather than sepia, per the user's explicit "จัดเต็ม สีอิ่มตัวสูง" ask.
+   Never hardcode colors/type/spacing in a screen; reference these custom
+   properties. */
 :root,
 [data-theme='light'] {
-  --surface-100: #F7F4EC;
-  --surface-200: #EFEADA;
-  --ink: #22281F;
-  --ink-dim: #6B6A5E;
-  --line: #22281F;
-  --divider: #DDD7C4;
-  --action: #22281F;
-  --on-action: #F7F4EC;
-  --tag-sat: #33476E;
-  --tag-toefl: #1F6E6C;
-  --tag-ielts: #7D3F6B;
-  --tag-tbat: #2E6B2C;
-  --tag-cuaat: #9C6A00;
-  --warn: #B5584A;
+  --surface-100: #FAF3E4; /* warm paper, not grey-cream — a map, not an index card */
+  --surface-200: #F1E4C9;
+  --ink: #171B33;    /* cartographer's ink — near-black with a blue cast */
+  --ink-dim: #5B5E78;
+  --line: #171B33;
+  --divider: #E2CFA0;
+  --action: #171B33;
+  --on-action: #FAF3E4;
 
-  /* "Stamped ink" accent — the one saturated color this palette spends its
-     boldness on (frontend-design: spend your boldness in one place). A
-     burnt-sienna specimen-tag ink, not the generic AI terracotta (#D97757):
-     darker, redder, more pigment than wash. */
-  --accent: #9A3B1E;
-  --accent-ink: #7A2D16;
-  --accent-tint: #F3DFD3;
+  /* Exam colors — bold jewel tones, like flags pinned to a map, not muted
+     field-notebook dots. */
+  --tag-sat: #2444D1;
+  --tag-toefl: #0E8A8F;
+  --tag-ielts: #C21E6B;
+  --tag-tbat: #11883E;
+  --tag-cuaat: #E08900;
+  --warn: #D62B12;
 
-  /* Grading "stamp" colors — each review grade gets its own ink, like a
-     naturalist's specimen-approval stamps, instead of four identical boxes. */
-  --grade-again: #A23B2E;
-  --grade-again-tint: #F4DDD6;
-  --grade-hard: #9C6A00;
-  --grade-hard-tint: #F3E6C7;
-  --grade-good: #2E6B2C;
-  --grade-good-tint: #DDEAD6;
-  --grade-easy: #1F6E6C;
-  --grade-easy-tint: #D7E8E4;
+  /* Primary accent — "trade-route vermillion", the one most-saturated color
+     this palette spends its boldness on (frontend-design: spend your
+     boldness in one place). Distinct from the old burnt-sienna and from the
+     generic AI terracotta (#D97757): hotter, more red, more pigment. */
+  --accent: #E0401A;
+  --accent-ink: #B32F10;
+  --accent-tint: #FBDCCE;
+
+  /* Grading "waypoint" colors — each verdict is a different pin color on
+     the route, not four identical boxes. */
+  --grade-again: #D62B12;
+  --grade-again-tint: #FADAD2;
+  --grade-hard: #E08900;
+  --grade-hard-tint: #FBE8C6;
+  --grade-good: #11883E;
+  --grade-good-tint: #D8EEDD;
+  --grade-easy: #0E8A8F;
+  --grade-easy-tint: #D3EDEE;
+
+  /* Route-line colors for the etymology journey map — one per language
+     stage, oldest to newest, ending on the accent (arrival in English). */
+  --route-pie: #6B3FA0;
+  --route-proto-italic: #3C4FB0;
+  --route-latin: #C21E6B;
+  --route-greek: #0E8A8F;
+  --route-old-french: #2444D1;
+  --route-arrival: var(--accent);
+
+  --grid-dot: #E8D7AF; /* faint coordinate-grid dot — barely-there, not noise */
 }
 
 [data-theme='dark'] {
-  --surface-100: #211E17;
-  --surface-200: #2B271D;
-  --ink: #F2EDE0;
-  --ink-dim: #AFA68F;
-  --line: #C9C0A8;
-  --divider: #3C362A;
-  --action: #F2EDE0;
-  --on-action: #211E17;
-  --tag-sat: #8CA3CE;
-  --tag-toefl: #6BBAB6;
-  --tag-ielts: #C090AE;
-  --tag-tbat: #8FBD7C;
-  --tag-cuaat: #E0B152;
-  --warn: #D98B77;
+  --surface-100: #121327;
+  --surface-200: #1B1D38;
+  --ink: #F4EFDD;
+  --ink-dim: #A8ABC9;
+  --line: #CFC9A8;
+  --divider: #30325A;
+  --action: #F4EFDD;
+  --on-action: #121327;
 
-  --accent: #E08257;
-  --accent-ink: #F0A47F;
-  --accent-tint: #3A2A20;
+  --tag-sat: #7E95FF;
+  --tag-toefl: #4FD4D8;
+  --tag-ielts: #F074AC;
+  --tag-tbat: #6BD693;
+  --tag-cuaat: #FFC14D;
+  --warn: #FF8669;
 
-  --grade-again: #E0806A;
-  --grade-again-tint: #3C2620;
-  --grade-hard: #E0B152;
-  --grade-hard-tint: #3A311C;
-  --grade-good: #8FBD7C;
-  --grade-good-tint: #273223;
-  --grade-easy: #6BBAB6;
-  --grade-easy-tint: #1F312F;
+  --accent: #FF7249;
+  --accent-ink: #FF9470;
+  --accent-tint: #3D2419;
+
+  --grade-again: #FF8669;
+  --grade-again-tint: #3D241B;
+  --grade-hard: #FFC14D;
+  --grade-hard-tint: #3C3219;
+  --grade-good: #6BD693;
+  --grade-good-tint: #1C3526;
+  --grade-easy: #4FD4D8;
+  --grade-easy-tint: #17343A;
+
+  --route-pie: #B191E0;
+  --route-proto-italic: #8FA0FF;
+  --route-latin: #F074AC;
+  --route-greek: #4FD4D8;
+  --route-old-french: #7E95FF;
+  --route-arrival: var(--accent);
+
+  --grid-dot: #272A50;
 }
 
 :root {
@@ -85,8 +116,9 @@
   --radius-sharp: 2px;
   --radius-md: 10px;
   --radius-pill: 999px;
+  --tick-size: 10px; /* length of the map-corner registration ticks */
 
-  --ease-stamp: cubic-bezier(0.34, 1.56, 0.64, 1); /* slight overshoot — a stamp landing, not a UI ease */
+  --ease-stamp: cubic-bezier(0.34, 1.56, 0.64, 1); /* a pin dropping onto the map, slight overshoot */
   --dur-press: 110ms;
   --dur-reveal: 260ms;
   --dur-stamp: 320ms;
@@ -94,33 +126,43 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
-    --surface-100: #211E17;
-    --surface-200: #2B271D;
-    --ink: #F2EDE0;
-    --ink-dim: #AFA68F;
-    --line: #C9C0A8;
-    --divider: #3C362A;
-    --action: #F2EDE0;
-    --on-action: #211E17;
-    --tag-sat: #8CA3CE;
-    --tag-toefl: #6BBAB6;
-    --tag-ielts: #C090AE;
-    --tag-tbat: #8FBD7C;
-    --tag-cuaat: #E0B152;
-    --warn: #D98B77;
+    --surface-100: #121327;
+    --surface-200: #1B1D38;
+    --ink: #F4EFDD;
+    --ink-dim: #A8ABC9;
+    --line: #CFC9A8;
+    --divider: #30325A;
+    --action: #F4EFDD;
+    --on-action: #121327;
 
-    --accent: #E08257;
-    --accent-ink: #F0A47F;
-    --accent-tint: #3A2A20;
+    --tag-sat: #7E95FF;
+    --tag-toefl: #4FD4D8;
+    --tag-ielts: #F074AC;
+    --tag-tbat: #6BD693;
+    --tag-cuaat: #FFC14D;
+    --warn: #FF8669;
 
-    --grade-again: #E0806A;
-    --grade-again-tint: #3C2620;
-    --grade-hard: #E0B152;
-    --grade-hard-tint: #3A311C;
-    --grade-good: #8FBD7C;
-    --grade-good-tint: #273223;
-    --grade-easy: #6BBAB6;
-    --grade-easy-tint: #1F312F;
+    --accent: #FF7249;
+    --accent-ink: #FF9470;
+    --accent-tint: #3D2419;
+
+    --grade-again: #FF8669;
+    --grade-again-tint: #3D241B;
+    --grade-hard: #FFC14D;
+    --grade-hard-tint: #3C3219;
+    --grade-good: #6BD693;
+    --grade-good-tint: #1C3526;
+    --grade-easy: #4FD4D8;
+    --grade-easy-tint: #17343A;
+
+    --route-pie: #B191E0;
+    --route-proto-italic: #8FA0FF;
+    --route-latin: #F074AC;
+    --route-greek: #4FD4D8;
+    --route-old-french: #7E95FF;
+    --route-arrival: var(--accent);
+
+    --grid-dot: #272A50;
   }
 }
 

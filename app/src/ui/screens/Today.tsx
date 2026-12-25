@@ -3,6 +3,7 @@ import { systemClock } from '../../domain/clock';
 import { getDueCards, getOrCreateCard } from '../../storage/reviews';
 import type { WordEntry } from '../../content/types';
 import { useCountUp } from '../useCountUp';
+import { Compass } from '../Compass';
 
 export function Today({ words, onStart }: { words: WordEntry[]; onStart: (wordIds: string[]) => void }) {
   const [dueCount, setDueCount] = useState<number | null>(null);
@@ -30,7 +31,10 @@ export function Today({ words, onStart }: { words: WordEntry[]; onStart: (wordId
 
   return (
     <div className="app-main" style={{ maxWidth: 480, margin: '0 auto' }}>
-      <h1 style={{ fontSize: 28, marginBottom: 'var(--space-2)' }}>วันนี้</h1>
+      <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-3)', marginBottom: 'var(--space-2)' }}>
+        <Compass size={30} />
+        <h1 style={{ fontSize: 28 }}>วันนี้</h1>
+      </div>
       {dueCount === null ? (
         <p className="thai-body" lang="th">กำลังโหลด…</p>
       ) : dueCount === 0 ? (
@@ -38,7 +42,7 @@ export function Today({ words, onStart }: { words: WordEntry[]; onStart: (wordId
           <p className="thai-body" lang="th">ทบทวนครบแล้ว ไม่มีคำค้างวันนี้ 🎉</p>
         </div>
       ) : (
-        <div className="card-panel">
+        <div className="specimen-label">
           <p className="stat-number" style={{ fontSize: 42 }}>{animatedDue}</p>
           <p className="thai-body" lang="th" style={{ color: 'var(--ink-dim)', margin: '4px 0 0' }}>
             คำที่ต้องทบทวน ({newCount} คำใหม่) — ประมาณ {estMinutes} นาที

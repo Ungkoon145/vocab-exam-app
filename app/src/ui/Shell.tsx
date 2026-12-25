@@ -1,7 +1,7 @@
 import type { Screen } from './useAppState';
 
 const TABS: { screen: Screen; label: string; icon: string }[] = [
-  { screen: 'today', label: 'วันนี้', icon: '●' },
+  { screen: 'today', label: 'วันนี้', icon: '◎' },
   { screen: 'bank', label: 'คลังคำ', icon: '▤' },
   { screen: 'roots', label: 'ราก', icon: '✶' },
   { screen: 'progress', label: 'ความคืบหน้า', icon: '▲' },

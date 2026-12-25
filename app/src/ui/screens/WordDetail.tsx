@@ -4,6 +4,20 @@ const CONFIDENCE_LABEL: Record<string, string> = {
   attested: 'ยืนยันแล้ว', reconstructed: 'สร้างใหม่ตามหลักภาษาศาสตร์', disputed: 'ยังเป็นที่ถกเถียง', unknown: 'ไม่ทราบแน่ชัด',
 };
 
+/** Color a journey stop by language family — the route's "region" color,
+ * cartography-style. Falls back to a neutral ink for anything unrecognized
+ * rather than guessing a family. */
+function routeColor(language: string): string {
+  const l = language.toLowerCase();
+  if (l.includes('proto-indo-european')) return 'var(--route-pie)';
+  if (l.includes('proto-italic')) return 'var(--route-proto-italic)';
+  if (l.includes('greek')) return 'var(--route-greek)';
+  if (l.includes('french')) return 'var(--route-old-french)';
+  if (l.includes('latin')) return 'var(--route-latin)';
+  if (l.includes('english')) return 'var(--route-arrival)';
+  return 'var(--ink-dim)';
+}
+
 export function WordDetail({ word, onBack }: { word: WordEntry; onBack: () => void }) {
   const etym = word.etymology;
   const sense = word.senses[0];
@@ -27,20 +41,31 @@ export function WordDetail({ word, onBack }: { word: WordEntry; onBack: () => vo
         <p lang="th" className="thai-body card-panel">{etym.summaryTh}</p>
       </section>
 
-      {/* Layer 2: journey timeline + semantic shift */}
+      {/* Layer 2: journey timeline, drawn as a route on the map — one
+          colored waypoint per language stage, oldest to newest — + semantic
+          shift note. */}
       <section style={{ marginTop: 'var(--space-6)' }}>
-        <h3 lang="th" style={{ fontSize: 15, marginBottom: 'var(--space-3)' }}>เส้นทางการเดินทางของคำ</h3>
-        <ol style={{ listStyle: 'none', margin: 0, padding: 0, display: 'flex', flexDirection: 'column', gap: 'var(--space-3)' }}>
-          {etym.journey.map((step, i) => (
-            <li key={i} style={{ borderLeft: '2px solid var(--divider)', paddingLeft: 'var(--space-3)' }}>
-              <div style={{ fontWeight: 600 }}>
-                {step.language} — <span lang="en" style={{ fontStyle: 'italic' }}>{step.form}</span>
-              </div>
-              <div lang="en" className="body-sm" style={{ color: 'var(--ink-dim)' }}>{step.gloss}{step.period ? ` (${step.period})` : ''}</div>
-            </li>
-          ))}
+        <h3 lang="th" style={{ fontSize: 15, marginBottom: 'var(--space-4)' }}>เส้นทางการเดินทางของคำ</h3>
+        <ol style={{ listStyle: 'none', margin: 0, padding: 0 }}>
+          {etym.journey.map((step, i) => {
+            const color = routeColor(step.language);
+            const isLast = i === etym.journey.length - 1;
+            return (
+              <li key={i} className={`route-step${isLast ? ' is-arrival' : ''}`}>
+                <div className="route-track">
+                  <span className="route-dot" style={{ background: color }} />
+                  {!isLast && <span className="route-line-seg" style={{ background: color }} />}
+                </div>
+                <div className="route-step-body">
+                  <div style={{ fontWeight: 600, color }}>{step.language}</div>
+                  <div lang="en" style={{ fontStyle: 'italic', fontFamily: 'var(--font-display)', fontSize: 17 }}>{step.form}</div>
+                  <div lang="en" className="body-sm" style={{ color: 'var(--ink-dim)' }}>{step.gloss}{step.period ? ` · ${step.period}` : ''}</div>
+                </div>
+              </li>
+            );
+          })}
         </ol>
-        <p lang="th" className="thai-body" style={{ marginTop: 'var(--space-3)' }}>{etym.semanticShiftTh}</p>
+        <p lang="th" className="thai-body" style={{ marginTop: 'var(--space-2)' }}>{etym.semanticShiftTh}</p>
       </section>
 
       {etym.falseFamily.length > 0 && (
