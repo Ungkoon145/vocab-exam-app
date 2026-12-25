@@ -60,6 +60,7 @@ export default function App() {
           words={state.words}
           wordIds={state.sessionWordIds}
           onAnswer={state.recordSessionResult}
+          onUndo={state.undoSessionResult}
           onExit={() => state.setScreen('today')}
           onFinish={state.endSession}
         />
