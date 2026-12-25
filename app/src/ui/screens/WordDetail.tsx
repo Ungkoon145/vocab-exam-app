@@ -1,27 +1,13 @@
 import { useState } from 'react';
 import type { WordEntry } from '../../content/types';
 import { EtymologyMiniMap } from '../EtymologyMiniMap';
-import { regionFor } from '../etymologyMap';
+import { regionFor, routeColor } from '../etymologyMap';
 
 const CONFIDENCE_LABEL: Record<string, string> = {
   attested: 'ยืนยันแล้ว', reconstructed: 'สร้างใหม่ตามหลักภาษาศาสตร์', disputed: 'ยังเป็นที่ถกเถียง', unknown: 'ไม่ทราบแน่ชัด',
 };
 
-/** Color a journey stop by language family — the route's "region" color,
- * cartography-style. Falls back to a neutral ink for anything unrecognized
- * rather than guessing a family. */
-function routeColor(language: string): string {
-  const l = language.toLowerCase();
-  if (l.includes('proto-indo-european')) return 'var(--route-pie)';
-  if (l.includes('proto-italic')) return 'var(--route-proto-italic)';
-  if (l.includes('greek')) return 'var(--route-greek)';
-  if (l.includes('french')) return 'var(--route-old-french)';
-  if (l.includes('latin')) return 'var(--route-latin)';
-  if (l.includes('english')) return 'var(--route-arrival)';
-  return 'var(--ink-dim)';
-}
-
-export function WordDetail({ word, onBack }: { word: WordEntry; onBack: () => void }) {
+export function WordDetail({ word, onBack, onOpenRoot }: { word: WordEntry; onBack: () => void; onOpenRoot: (rootId: string) => void }) {
   const etym = word.etymology;
   const sense = word.senses[0];
   const [expanded, setExpanded] = useState<number | null>(null);
@@ -43,9 +29,16 @@ export function WordDetail({ word, onBack }: { word: WordEntry; onBack: () => vo
       {/* Layer 1: morpheme chips + one-line Thai summary */}
       <section style={{ marginTop: 'var(--space-6)' }}>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--space-2)', marginBottom: 'var(--space-3)' }}>
-          {etym.morphemes.map((m, i) => (
-            <span key={i} className="chip" title={m.meaning}>{m.surfaceForm}</span>
-          ))}
+          {etym.morphemes.map((m, i) => {
+            const { rootId } = m;
+            return rootId ? (
+              <button key={i} className="chip chip-link" aria-label={`${m.surfaceForm} ดูหน้าราก`} onClick={() => onOpenRoot(rootId)}>
+                <span lang="en">{m.surfaceForm}</span> <span aria-hidden="true">›</span>
+              </button>
+            ) : (
+              <span key={i} className="chip" lang="en">{m.surfaceForm}</span>
+            );
+          })}
         </div>
         <p lang="th" className="thai-body card-panel">{etym.summaryTh}</p>
       </section>

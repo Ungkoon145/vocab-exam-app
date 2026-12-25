@@ -72,3 +72,17 @@ export function viewFor(points: { x: number; y: number }[], mapW: number, mapH: 
     h,
   };
 }
+
+/** Color a journey stop by language family — the route's "region" color,
+ * cartography-style. Falls back to a neutral ink for anything unrecognized
+ * rather than guessing a family. */
+export function routeColor(language: string): string {
+  const l = language.toLowerCase();
+  if (l.includes('proto-indo-european')) return 'var(--route-pie)';
+  if (l.includes('proto-italic')) return 'var(--route-proto-italic)';
+  if (l.includes('greek')) return 'var(--route-greek)';
+  if (l.includes('french')) return 'var(--route-old-french)';
+  if (l.includes('latin')) return 'var(--route-latin)';
+  if (l.includes('english')) return 'var(--route-arrival)';
+  return 'var(--ink-dim)';
+}
