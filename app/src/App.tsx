@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { useAppState } from './ui/useAppState';
+import { useAppState, type Screen } from './ui/useAppState';
 import { Shell } from './ui/Shell';
 import { Onboarding } from './ui/screens/Onboarding';
 import { Today } from './ui/screens/Today';
@@ -22,6 +22,13 @@ export default function App() {
     getAllRoots().then(setRoots);
   }, []);
 
+  // An open word covers whichever tab is underneath, so navigating anywhere
+  // has to close it too.
+  const navigate = (screen: Screen) => {
+    setOpenWordId(null);
+    state.setScreen(screen);
+  };
+
   if (state.screen === 'loading') {
     return (
       <div className="app-main">
@@ -38,7 +45,7 @@ export default function App() {
     const word = state.words.find((w) => w.id === openWordId);
     if (word) {
       return (
-        <Shell screen={state.screen} setScreen={state.setScreen}>
+        <Shell screen={state.screen} setScreen={navigate}>
           <WordDetail word={word} onBack={() => setOpenWordId(null)} />
         </Shell>
       );
@@ -46,7 +53,7 @@ export default function App() {
   }
 
   return (
-    <Shell screen={state.screen} setScreen={state.setScreen}>
+    <Shell screen={state.screen} setScreen={navigate}>
       {state.screen === 'today' && <Today words={state.words} onStart={state.startSession} />}
       {state.screen === 'session' && (
         <Session

@@ -26,9 +26,12 @@ export function Session({
   const [history, setHistory] = useState<{ wordId: string; grade: Grade }[]>([]);
   const [stamping, setStamping] = useState<Grade | null>(null);
 
+  // Words graded "again", re-queued at the end of this session.
+  const [requeued, setRequeued] = useState<string[]>([]);
+
   const queue = useMemo(
-    () => wordIds.map((id) => words.find((w) => w.id === id)).filter((w): w is WordEntry => !!w),
-    [wordIds, words],
+    () => [...wordIds, ...requeued].map((id) => words.find((w) => w.id === id)).filter((w): w is WordEntry => !!w),
+    [wordIds, requeued, words],
   );
   const current = queue[index];
 
@@ -55,8 +58,8 @@ export function Session({
 
     // "again" cards rejoin the end of this session's queue immediately,
     // rather than silently vanishing until tomorrow.
-    const nextQueue = g === 'again' ? [...queue, current] : queue;
-    const isLast = index >= nextQueue.length - 1 && g !== 'again';
+    if (g === 'again') setRequeued((r) => [...r, current.id]);
+    const isLast = index >= queue.length - 1 && g !== 'again';
 
     setRevealed(false);
     setStamping(null);
@@ -69,6 +72,7 @@ export function Session({
 
   function undo() {
     if (history.length === 0) return;
+    if (history[history.length - 1].grade === 'again') setRequeued((r) => r.slice(0, -1));
     setHistory((h) => h.slice(0, -1));
     setIndex((i) => Math.max(0, i - 1));
     setRevealed(false);
