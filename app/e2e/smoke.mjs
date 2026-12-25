@@ -42,22 +42,55 @@ check('session screen reached', await page.getByText('แตะเพื่อ�
 // grade button to actually be there/enabled rather than a fixed sleep,
 // since the old fixed 150ms timeout raced that hold and the deliberately
 // disabled-mid-stamp button.
-for (let i = 0; i < 20; i++) {
-  const onSummary = await page.getByText('สรุปเซสชัน').isVisible().catch(() => false);
-  if (onSummary) break;
-  const reveal = page.getByText('แตะเพื่อดูความหมาย');
-  await reveal.waitFor({ state: 'visible', timeout: 5000 }).catch(() => {});
-  if (await reveal.isVisible().catch(() => false)) await reveal.click();
-  const gradeBtn = page.getByText('จำได้', { exact: true });
-  await gradeBtn.waitFor({ state: 'visible', timeout: 5000 });
-  await gradeBtn.click();
+const answerCard = async (label) => {
+  await page.getByText('แตะเพื่อดูความหมาย').click();
+  await page.getByText(label, { exact: true }).click();
   await page.waitForTimeout(400); // stamp hold (260ms) + settle margin
-}
+};
+check('first day offers 15 new words, not the whole bank', await page.getByText('1 / 15', { exact: true }).isVisible());
+await answerCard('ลืมแล้ว');
+check('"again" adds the word back to the queue', await page.getByText('2 / 16', { exact: true }).isVisible());
+await page.getByLabel('ย้อนกลับไปตอบคำก่อนหน้าใหม่').click();
+check('undo returns to the previous card and queue', await page.getByText('1 / 15', { exact: true }).isVisible());
+for (let i = 0; i < 14; i++) await answerCard('จำได้');
+await answerCard('ลืมแล้ว');
+check('"again" on the last card shows it once more', await page.getByText('16 / 16', { exact: true }).isVisible());
+await answerCard('จำได้');
 check('session reaches Summary screen', await page.getByText('สรุปเซสชัน').isVisible());
 
 await page.getByText('เสร็จสิ้น').click();
 await page.waitForTimeout(200);
 check('returns to Today after Summary', await page.getByRole('heading', { name: 'วันนี้' }).isVisible());
+
+check('daily goal is used up after one session', await page.getByText('ครบเป้าของวันนี้แล้ว').isVisible());
+
+// One practice round per exam: answer everything, reach the result.
+for (const exam of ['SAT', 'TOEFL iBT', 'IELTS', 'TBAT', 'CU-AAT']) {
+  await page.getByRole('button', { name: exam }).click();
+  await page.getByText('1 / 10', { exact: true }).waitFor();
+  for (let i = 0; i < 10; i++) {
+    const option = page.locator('.answer-option').first();
+    if (await option.isVisible()) await option.click();
+    else await page.getByText('ไม่รู้', { exact: true }).click();
+    await page.getByText(i < 9 ? 'ข้อต่อไป' : 'ดูผล').click();
+  }
+  check(`practice round finishes: ${exam}`, await page.getByText('ข้อที่ตอบถูก').isVisible());
+  await page.getByText('เสร็จสิ้น').click();
+}
+
+// Word -> root -> another word -> back, then leave through the tab bar.
+await page.getByText('คลังคำ').click();
+await page.getByLabel('ค้นหาคำ').fill('eloquent');
+await page.getByRole('button', { name: /eloquent/ }).click();
+await page.getByRole('button', { name: /-loqu-/ }).click();
+check('word part opens its root page', await page.getByRole('heading', { name: 'loquor' }).isVisible());
+await page.getByRole('button', { name: /^soliloquy/ }).click();
+await page.getByText('เปิดหน้าคำนี้').click();
+check('root page opens a related word', await page.getByRole('heading', { name: 'soliloquy' }).isVisible());
+await page.getByText('← กลับ').click();
+check('back returns to the root page', await page.getByRole('heading', { name: 'loquor' }).isVisible());
+await page.getByRole('navigation').getByText('วันนี้').click();
+check('tab bar leaves a detail page', await page.getByRole('heading', { name: 'วันนี้' }).isVisible());
 
 // Reload mid-state: data must have persisted (IndexedDB survives reload).
 await page.reload({ waitUntil: 'networkidle' });

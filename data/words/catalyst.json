@@ -1,0 +1,131 @@
+{
+  "id": "en-catalyst",
+  "headword": "catalyst",
+  "ipa": "/ˈkæt.ə.lɪst/",
+  "examTags": [
+    "TBAT",
+    "SAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "defEn": "a substance that speeds up a reaction without being used up",
+      "meaningTh": "ตัวเร่งปฏิกิริยา",
+      "example": "Adding a catalyst makes the reaction go faster.",
+      "collocations": [
+        "act as a catalyst",
+        "chemical catalyst",
+        "catalyst for change"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "kata- (ลง) + lyein (คลาย) = ทำให้คลายสลาย แล้วจึงใช้เรียกสารที่เร่งปฏิกิริยา",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "prefix",
+        "surfaceForm": "cata-",
+        "sourceLanguage": "Ancient Greek",
+        "meaning": "down"
+      },
+      {
+        "rootId": "grc-lysis",
+        "type": "root",
+        "surfaceForm": "-lys-",
+        "sourceLanguage": "Ancient Greek",
+        "meaning": "to loosen"
+      },
+      {
+        "rootId": null,
+        "type": "suffix",
+        "surfaceForm": "-ist",
+        "sourceLanguage": "Ancient Greek",
+        "meaning": "agent noun ending"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Ancient Greek",
+        "form": "λύω",
+        "gloss": "I loose",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Ancient Greek",
+        "form": "καταλύω",
+        "gloss": "I dissolve",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Ancient Greek",
+        "form": "κατάλυσις",
+        "gloss": "dissolution",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "English",
+        "form": "catalyst",
+        "gloss": "from catalysis + -ist",
+        "period": null,
+        "relation": "derived"
+      }
+    ],
+    "semanticShiftTh": "จาก \"การสลาย\" เป็นศัพท์เคมี และใช้เชิงอุปมาถึงสิ่งที่ทำให้เกิดการเปลี่ยนแปลงเร็วขึ้น",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: catalyst",
+        "url": "https://en.wiktionary.org/wiki/catalyst",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: catalysis",
+        "url": "https://en.wiktionary.org/wiki/catalysis",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: λύω",
+        "url": "https://en.wiktionary.org/wiki/%CE%BB%CF%8D%CF%89",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-catalyst-q1",
+      "type": "context",
+      "text": "The assassination was the ____ for the war: tensions had built for years, but that single event set everything in motion.",
+      "options": [
+        {
+          "text": "catalyst",
+          "correct": true
+        },
+        {
+          "text": "remedy",
+          "correct": false
+        },
+        {
+          "text": "obstacle",
+          "correct": false
+        },
+        {
+          "text": "summary",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

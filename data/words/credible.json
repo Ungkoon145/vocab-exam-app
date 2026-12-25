@@ -1,0 +1,132 @@
+{
+  "id": "en-credible",
+  "headword": "credible",
+  "ipa": "/ˈkɹɛdəbl̩/",
+  "examTags": [
+    "SAT",
+    "IELTS"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "defEn": "able to be believed or trusted",
+      "meaningTh": "น่าเชื่อถือ",
+      "example": "The report uses data from a credible source.",
+      "collocations": [
+        "credible source",
+        "credible evidence",
+        "credible threat"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "credere (เชื่อ) + -ible (ที่สามารถ) = ที่เชื่อได้",
+    "morphemes": [
+      {
+        "rootId": "la-credere",
+        "type": "root",
+        "surfaceForm": "cred-",
+        "sourceLanguage": "Latin",
+        "meaning": "to believe"
+      },
+      {
+        "rootId": null,
+        "type": "suffix",
+        "surfaceForm": "-ible",
+        "sourceLanguage": "Latin",
+        "meaning": "able to be"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Proto-Indo-European",
+        "form": "*ḱred-dʰeh₁-ti",
+        "gloss": "to place one's heart, i.e. to trust, believe",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "crēdō",
+        "gloss": "believe",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "crēdibilis",
+        "gloss": "worthy of belief",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Middle French",
+        "form": "credible",
+        "gloss": "credible",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "Middle English",
+        "form": "credible",
+        "gloss": "credible",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "English",
+        "form": "credible",
+        "gloss": "believable",
+        "period": null,
+        "relation": "inherited"
+      }
+    ],
+    "semanticShiftTh": "ความหมายแทบไม่เปลี่ยน จากละติน \"ควรค่าแก่การเชื่อ\" ถึงปัจจุบัน",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: credible",
+        "url": "https://en.wiktionary.org/wiki/credible",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: credo",
+        "url": "https://en.wiktionary.org/wiki/credo",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-credible-q1",
+      "type": "context",
+      "text": "Because the study was repeated by three independent teams, most researchers consider its findings ____.",
+      "options": [
+        {
+          "text": "credible",
+          "correct": true
+        },
+        {
+          "text": "dubious",
+          "correct": false
+        },
+        {
+          "text": "fictional",
+          "correct": false
+        },
+        {
+          "text": "careless",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

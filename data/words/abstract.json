@@ -1,0 +1,118 @@
+{
+  "id": "en-abstract",
+  "headword": "abstract",
+  "ipa": "/ˈæbˌstɹækt/",
+  "examTags": [
+    "SAT",
+    "TOEFL"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "defEn": "relating to ideas rather than physical things",
+      "meaningTh": "เป็นนามธรรม",
+      "example": "Justice is an abstract idea that is hard to define.",
+      "collocations": [
+        "abstract concept",
+        "abstract art",
+        "abstract idea"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "abs- (ออกไป) + trahere (ดึง) = ดึงแนวคิดออกจากของจริง จึงแปลว่านามธรรม",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "prefix",
+        "surfaceForm": "abs-",
+        "sourceLanguage": "Latin",
+        "meaning": "away"
+      },
+      {
+        "rootId": "la-trahere",
+        "type": "root",
+        "surfaceForm": "-tract",
+        "sourceLanguage": "Latin",
+        "meaning": "to pull, draw"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Latin",
+        "form": "abstrahō",
+        "gloss": "draw away",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Latin",
+        "form": "abstractus",
+        "gloss": "drawn away",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Middle English",
+        "form": "abstract",
+        "gloss": "abstract",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "English",
+        "form": "abstract",
+        "gloss": "existing as an idea",
+        "period": null,
+        "relation": "inherited"
+      }
+    ],
+    "semanticShiftTh": "จาก \"ถูกดึงออก\" เป็นอุปมาของความคิดที่แยกออกจากสิ่งที่จับต้องได้",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: abstract",
+        "url": "https://en.wiktionary.org/wiki/abstract",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: traho",
+        "url": "https://en.wiktionary.org/wiki/traho",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-abstract-q1",
+      "type": "context",
+      "text": "Young children often struggle with ____ notions such as infinity, which they cannot see or touch.",
+      "options": [
+        {
+          "text": "abstract",
+          "correct": true
+        },
+        {
+          "text": "concrete",
+          "correct": false
+        },
+        {
+          "text": "physical",
+          "correct": false
+        },
+        {
+          "text": "edible",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

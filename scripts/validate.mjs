@@ -25,6 +25,7 @@
  *      with "Proto-", and any root form marked confidence "reconstructed")
  *      must be prefixed with "*".
  *   8. Any question bank entries (if present) have exactly one correct answer.
+ *  10. Question blanks match their options; options differ; text does not contain the answer.
  *   9. Required enum fields (confidence, status, partOfSpeech, relation) hold
  *      only known values.
  */
@@ -159,6 +160,16 @@ function validate(wordsDir, rootsDir) {
       const correctCount = (q.options ?? []).filter((o) => o.correct === true).length;
       if (correctCount !== 1) {
         errors.push(`${where}: question "${q.id ?? "?"}" has ${correctCount} correct answers (must be exactly 1)`);
+      }
+      // 10. The blanks must match the options, and no option may appear twice.
+      if (q.type) {
+        const texts = (q.options ?? []).map((o) => o.text);
+        const blanks = (q.text ?? "").split("____").length - 1;
+        const wanted = q.type === "two-blank" ? 2 : 1;
+        if (blanks !== wanted) errors.push(`${where}: question "${q.id}" has ${blanks} blanks (expected ${wanted})`);
+        if (new Set(texts).size !== texts.length || texts.length < 3) errors.push(`${where}: question "${q.id}" needs at least 3 different options`);
+        if (texts.some((t) => t.split(" … ").length !== wanted)) errors.push(`${where}: question "${q.id}" has an option that does not fill ${wanted} blank(s)`);
+        if (q.text.toLowerCase().includes(w.headword.toLowerCase())) errors.push(`${where}: question "${q.id}" gives away the answer`);
       }
     }
   }

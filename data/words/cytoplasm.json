@@ -1,0 +1,99 @@
+{
+  "id": "en-cytoplasm",
+  "headword": "cytoplasm",
+  "ipa": "/ˈsaɪtoʊˌplæzəm/",
+  "examTags": [
+    "TBAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "defEn": "the material inside a cell but outside its nucleus",
+      "meaningTh": "ไซโทพลาซึม",
+      "example": "Many chemical reactions take place in the cytoplasm.",
+      "collocations": [
+        "in the cytoplasm",
+        "cell cytoplasm",
+        "cytoplasm contains"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "cyto- (เซลล์ จากกรีก \"ภาชนะ\") + plasma (สิ่งที่ปั้นขึ้น) = เนื้อสารภายในเซลล์",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "root",
+        "surfaceForm": "cyto-",
+        "sourceLanguage": "Ancient Greek",
+        "meaning": "cell; originally \"container\""
+      },
+      {
+        "rootId": null,
+        "type": "root",
+        "surfaceForm": "-plasm",
+        "sourceLanguage": "Ancient Greek",
+        "meaning": "something molded"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Ancient Greek",
+        "form": "κύτος",
+        "gloss": "container, receptacle",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Ancient Greek",
+        "form": "πλάσμα",
+        "gloss": "something molded",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "German",
+        "form": "Zytoplasma",
+        "gloss": "cytoplasm",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "English",
+        "form": "cytoplasm",
+        "gloss": "contents of a cell",
+        "period": null,
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "จาก \"ภาชนะ\" ในกรีก cyto- ถูกนำมาใช้ในความหมาย \"เซลล์\"",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: cytoplasm",
+        "url": "https://en.wiktionary.org/wiki/cytoplasm",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: cyto-",
+        "url": "https://en.wiktionary.org/wiki/cyto-",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: -plasm",
+        "url": "https://en.wiktionary.org/wiki/-plasm",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

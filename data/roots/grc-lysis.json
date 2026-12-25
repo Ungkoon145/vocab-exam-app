@@ -1,0 +1,49 @@
+{
+  "id": "grc-lysis",
+  "form": "λύω (lýō); λύσις (lýsis)",
+  "sourceLanguage": "Ancient Greek",
+  "meaning": "to loosen; a loosening",
+  "meaningTh": "คลายออก",
+  "variants": [
+    "-lysis",
+    "-lys-"
+  ],
+  "family": [
+    {
+      "word": "hydrolysis",
+      "relationTh": "hydro- (น้ำ) + lysis (การคลายออก) = แยกสลายด้วยน้ำ"
+    },
+    {
+      "word": "catalyst",
+      "relationTh": "kata- (ลง) + lyein (คลาย) = ทำให้คลายสลาย แล้วจึงใช้เรียกสารที่เร่งปฏิกิริยา"
+    }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    {
+      "name": "Wiktionary: λύω",
+      "url": "https://en.wiktionary.org/wiki/%CE%BB%CF%8D%CF%89",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: λύσις",
+      "url": "https://en.wiktionary.org/wiki/%CE%BB%CF%8D%CF%83%CE%B9%CF%82",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: -lysis",
+      "url": "https://en.wiktionary.org/wiki/-lysis",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: catalysis",
+      "url": "https://en.wiktionary.org/wiki/catalysis",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    }
+  ]
+}

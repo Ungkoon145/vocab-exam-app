@@ -1,0 +1,125 @@
+{
+  "id": "en-hypothesis",
+  "headword": "hypothesis",
+  "ipa": "/haɪˈpɒθɪsɪs/",
+  "examTags": [
+    "TOEFL",
+    "TBAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "defEn": "an idea that can be tested by study or experiment",
+      "meaningTh": "สมมติฐาน",
+      "example": "The team designed an experiment to test their hypothesis.",
+      "collocations": [
+        "test a hypothesis",
+        "support a hypothesis",
+        "working hypothesis"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "hypo- (ใต้) + thesis (การวาง) = สิ่งที่วางไว้เป็นฐาน จึงแปลว่าสมมติฐาน",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "prefix",
+        "surfaceForm": "hypo-",
+        "sourceLanguage": "Ancient Greek",
+        "meaning": "below"
+      },
+      {
+        "rootId": "grc-tithenai",
+        "type": "root",
+        "surfaceForm": "-thesis",
+        "sourceLanguage": "Ancient Greek",
+        "meaning": "a placing"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Proto-Indo-European",
+        "form": "*dʰeh₁-",
+        "gloss": "to put, place",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Ancient Greek",
+        "form": "ὑπόθεσις",
+        "gloss": "base, basis of an argument, supposition; literally \"a placing under\"",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Late Latin",
+        "form": "hypothesis",
+        "gloss": "hypothesis",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "Middle French",
+        "form": "hypothese",
+        "gloss": "hypothesis",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "English",
+        "form": "hypothesis",
+        "gloss": "a proposition to be tested",
+        "period": "1596",
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "จาก \"สิ่งที่วางไว้ข้างใต้\" เป็นฐานของการให้เหตุผล แล้วเป็นข้อเสนอที่ต้องทดสอบ",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: hypothesis",
+        "url": "https://en.wiktionary.org/wiki/hypothesis",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: τίθημι",
+        "url": "https://en.wiktionary.org/wiki/%CF%84%CE%AF%CE%B8%CE%B7%CE%BC%CE%B9",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-hypothesis-q1",
+      "type": "context",
+      "text": "The experiment was designed to test the ____ that plants grow faster under blue light.",
+      "options": [
+        {
+          "text": "hypothesis",
+          "correct": true
+        },
+        {
+          "text": "equipment",
+          "correct": false
+        },
+        {
+          "text": "applause",
+          "correct": false
+        },
+        {
+          "text": "souvenir",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": "hypotheses",
+  "status": "draft"
+}

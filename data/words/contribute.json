@@ -1,0 +1,118 @@
+{
+  "id": "en-contribute",
+  "headword": "contribute",
+  "ipa": "/kənˈtɹɪb.jut/",
+  "examTags": [
+    "IELTS",
+    "TOEFL"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "defEn": "to give something in order to help, or to help cause something",
+      "meaningTh": "มีส่วนช่วย บริจาค มีส่วนทำให้เกิด",
+      "example": "Cars contribute to air pollution in large cities.",
+      "collocations": [
+        "contribute to",
+        "contribute money",
+        "contribute significantly"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "con- (ร่วมกัน) + tribuere (ให้) = ให้ร่วมกัน จึงแปลว่ามีส่วนช่วย",
+    "morphemes": [
+      {
+        "rootId": "la-com",
+        "type": "prefix",
+        "surfaceForm": "con-",
+        "sourceLanguage": "Latin",
+        "meaning": "together"
+      },
+      {
+        "rootId": "la-tribuere",
+        "type": "root",
+        "surfaceForm": "-tribute",
+        "sourceLanguage": "Latin",
+        "meaning": "to bestow"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Latin",
+        "form": "tribuō",
+        "gloss": "to bestow",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Latin",
+        "form": "contribuō",
+        "gloss": "to bring together; to unite",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Latin",
+        "form": "contribūtus",
+        "gloss": "brought together",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "English",
+        "form": "contribute",
+        "gloss": "to give a share",
+        "period": null,
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "จาก \"นำมารวมกัน\" เป็นการให้ส่วนของตน และกว้างขึ้นเป็น \"เป็นปัจจัยหนึ่งของ\"",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: contribute",
+        "url": "https://en.wiktionary.org/wiki/contribute",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: tribuo",
+        "url": "https://en.wiktionary.org/wiki/tribuo",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-contribute-q1",
+      "type": "context",
+      "text": "Several factors ____ to the decline of the town, including the closure of its only factory.",
+      "options": [
+        {
+          "text": "contribute",
+          "correct": true
+        },
+        {
+          "text": "belong",
+          "correct": false
+        },
+        {
+          "text": "listen",
+          "correct": false
+        },
+        {
+          "text": "object",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

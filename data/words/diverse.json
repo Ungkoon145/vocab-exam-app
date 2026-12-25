@@ -1,0 +1,133 @@
+{
+  "id": "en-diverse",
+  "headword": "diverse",
+  "ipa": "/daɪˈvɝs/",
+  "examTags": [
+    "SAT",
+    "IELTS",
+    "TOEFL"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "defEn": "including many different types",
+      "meaningTh": "หลากหลาย",
+      "example": "The city has a diverse population from over fifty countries.",
+      "collocations": [
+        "diverse population",
+        "culturally diverse",
+        "diverse range"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "dis- (แยก) + vertere (หัน) = หันไปคนละทาง จึงแปลว่าหลากหลาย",
+    "morphemes": [
+      {
+        "rootId": "la-dis",
+        "type": "prefix",
+        "surfaceForm": "di-",
+        "sourceLanguage": "Latin",
+        "meaning": "apart"
+      },
+      {
+        "rootId": null,
+        "type": "root",
+        "surfaceForm": "-vers-",
+        "sourceLanguage": "Latin",
+        "meaning": "to turn"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Proto-Indo-European",
+        "form": "*wert-",
+        "gloss": "root behind Latin vertere",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "dīvertō",
+        "gloss": "to divert, turn away",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Latin",
+        "form": "dīversus",
+        "gloss": "different, diverse",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Old French",
+        "form": "divers",
+        "gloss": "different; of various kinds",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "Middle English",
+        "form": "diverse",
+        "gloss": "different, divergent",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "English",
+        "form": "diverse",
+        "gloss": "of many different kinds",
+        "period": null,
+        "relation": "inherited"
+      }
+    ],
+    "semanticShiftTh": "จาก \"หันแยกไป\" เป็น \"แตกต่าง\" แล้วเป็น \"มีหลายแบบ\"",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: diverse",
+        "url": "https://en.wiktionary.org/wiki/diverse",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: dis-",
+        "url": "https://en.wiktionary.org/wiki/dis-",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-diverse-q1",
+      "type": "context",
+      "text": "The museum serves a ____ audience, from toddlers to retired professors and from local families to foreign tourists.",
+      "options": [
+        {
+          "text": "diverse",
+          "correct": true
+        },
+        {
+          "text": "uniform",
+          "correct": false
+        },
+        {
+          "text": "tiny",
+          "correct": false
+        },
+        {
+          "text": "silent",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

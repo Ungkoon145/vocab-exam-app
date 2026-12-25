@@ -1,14 +1,14 @@
 import { useEffect, useState } from 'react';
 import { db } from '../../storage/db';
 
-export function Progress() {
-  const [stats, setStats] = useState<{ totalCards: number; totalReviews: number; streakDays: number } | null>(null);
+export function Progress({ wordCount }: { wordCount: number }) {
+  const [stats, setStats] = useState<{ learned: number; totalReviews: number; streakDays: number } | null>(null);
 
   useEffect(() => {
     (async () => {
-      const [cards, logs] = await Promise.all([db.cards.toArray(), db.reviewLogs.toArray()]);
+      const logs = await db.reviewLogs.toArray();
       const days = new Set(logs.map((l) => l.localDay));
-      setStats({ totalCards: cards.length, totalReviews: logs.length, streakDays: days.size });
+      setStats({ learned: new Set(logs.map((l) => l.wordId)).size, totalReviews: logs.length, streakDays: days.size });
     })();
   }, []);
 
@@ -28,8 +28,8 @@ export function Progress() {
             <p lang="th" className="thai-body" style={{ color: 'var(--ink-dim)', margin: 0 }}>วันที่เคยทบทวน</p>
           </div>
           <div className="card-panel">
-            <p style={{ fontSize: 28, fontFamily: 'var(--font-display)', margin: 0 }}>{stats.totalCards}</p>
-            <p lang="th" className="thai-body" style={{ color: 'var(--ink-dim)', margin: 0 }}>คำในคลังทั้งหมด</p>
+            <p style={{ fontSize: 28, fontFamily: 'var(--font-display)', margin: 0 }}>{stats.learned} / {wordCount}</p>
+            <p lang="th" className="thai-body" style={{ color: 'var(--ink-dim)', margin: 0 }}>คำที่เริ่มเรียนแล้ว จากทั้งคลัง</p>
           </div>
         </div>
       )}

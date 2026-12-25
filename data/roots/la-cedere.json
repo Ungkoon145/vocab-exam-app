@@ -1,0 +1,42 @@
+{
+  "id": "la-cedere",
+  "form": "cēdō (I yield, go); cēdere (infinitive)",
+  "sourceLanguage": "Latin",
+  "meaning": "to yield, give way, go",
+  "meaningTh": "ถอยให้ ยอม ไป",
+  "variants": [
+    "-cede"
+  ],
+  "family": [
+    {
+      "word": "concede",
+      "relationTh": "con- + cedere (ถอย ยอม) = ยอมถอยให้ จึงแปลว่ายอมรับ"
+    },
+    {
+      "word": "precede",
+      "relationTh": "prae- (ก่อน) + cedere (ไป) = ไปก่อน"
+    }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    {
+      "name": "Wiktionary: cedo",
+      "url": "https://en.wiktionary.org/wiki/cedo",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: concede",
+      "url": "https://en.wiktionary.org/wiki/concede",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: praecedo",
+      "url": "https://en.wiktionary.org/wiki/praecedo",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    }
+  ]
+}

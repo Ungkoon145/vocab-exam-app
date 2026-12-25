@@ -1,0 +1,144 @@
+{
+  "id": "en-circumstance",
+  "headword": "circumstance",
+  "ipa": "/ˈsɝ.kəmˌstæns/",
+  "examTags": [
+    "IELTS",
+    "SAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "defEn": "a condition or fact that affects a situation",
+      "meaningTh": "สถานการณ์ เงื่อนไขแวดล้อม",
+      "example": "Under no circumstance should you open this door.",
+      "collocations": [
+        "under the circumstances",
+        "difficult circumstances",
+        "personal circumstances"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "circum- (รอบ) + stare (ยืน) = สิ่งที่ยืนล้อมรอบ จึงแปลว่าสภาพแวดล้อมของเรื่อง",
+    "morphemes": [
+      {
+        "rootId": "la-circum",
+        "type": "prefix",
+        "surfaceForm": "circum-",
+        "sourceLanguage": "Latin",
+        "meaning": "around"
+      },
+      {
+        "rootId": "la-stare",
+        "type": "root",
+        "surfaceForm": "-stan-",
+        "sourceLanguage": "Latin",
+        "meaning": "to stand"
+      },
+      {
+        "rootId": null,
+        "type": "suffix",
+        "surfaceForm": "-ce",
+        "sourceLanguage": "Latin",
+        "meaning": "noun ending"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Latin",
+        "form": "circumstō",
+        "gloss": "to stand around",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Latin",
+        "form": "circumstantia",
+        "gloss": "built on circumstans, \"surrounding\"",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Old French",
+        "form": "circonstance",
+        "gloss": "circumstance",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "Middle English",
+        "form": "circumstaunce",
+        "gloss": "circumstance",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "English",
+        "form": "circumstance",
+        "gloss": "a surrounding condition",
+        "period": null,
+        "relation": "inherited"
+      }
+    ],
+    "semanticShiftTh": "จากสิ่งที่ \"ยืนล้อมรอบ\" เป็นอุปมาของเงื่อนไขรอบเหตุการณ์",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: circumstance",
+        "url": "https://en.wiktionary.org/wiki/circumstance",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: circumsto",
+        "url": "https://en.wiktionary.org/wiki/circumsto",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: circumstantia",
+        "url": "https://en.wiktionary.org/wiki/circumstantia",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: circum",
+        "url": "https://en.wiktionary.org/wiki/circum",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-circumstance-q1",
+      "type": "context",
+      "text": "Judges may reduce a sentence if some unusual ____, such as serious illness, helps explain the crime.",
+      "options": [
+        {
+          "text": "circumstance",
+          "correct": true
+        },
+        {
+          "text": "vocabulary",
+          "correct": false
+        },
+        {
+          "text": "landscape",
+          "correct": false
+        },
+        {
+          "text": "melody",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

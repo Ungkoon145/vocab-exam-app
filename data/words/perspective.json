@@ -1,0 +1,139 @@
+{
+  "id": "en-perspective",
+  "headword": "perspective",
+  "ipa": "/pɚˈspɛk.tɪv/",
+  "examTags": [
+    "TOEFL",
+    "IELTS"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "defEn": "a particular way of thinking about something",
+      "meaningTh": "มุมมอง",
+      "example": "Living abroad gave him a new perspective on his own culture.",
+      "collocations": [
+        "different perspective",
+        "from my perspective",
+        "historical perspective"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "per- (ทะลุ) + specere (มอง) = มองทะลุ จึงเป็นมุมมอง",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "prefix",
+        "surfaceForm": "per-",
+        "sourceLanguage": "Latin",
+        "meaning": "through"
+      },
+      {
+        "rootId": "la-specere",
+        "type": "root",
+        "surfaceForm": "-spect-",
+        "sourceLanguage": "Latin",
+        "meaning": "to look at"
+      },
+      {
+        "rootId": null,
+        "type": "suffix",
+        "surfaceForm": "-ive",
+        "sourceLanguage": "Latin",
+        "meaning": "adjective/noun ending"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Proto-Indo-European",
+        "form": "*speḱ-",
+        "gloss": "root behind Latin specere",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "perspicere",
+        "gloss": "to inspect, look through",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Latin",
+        "form": "perspectivus",
+        "gloss": "of sight, optical",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Medieval Latin",
+        "form": "perspectiva",
+        "gloss": "science of optics",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Middle English",
+        "form": "perspective",
+        "gloss": "perspective",
+        "period": "1381",
+        "relation": "borrowed"
+      },
+      {
+        "language": "English",
+        "form": "perspective",
+        "gloss": "a point of view",
+        "period": null,
+        "relation": "inherited"
+      }
+    ],
+    "semanticShiftTh": "จากวิชาว่าด้วยการมองเห็น เป็นอุปมาของวิธีมองเรื่องต่างๆ",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: perspective",
+        "url": "https://en.wiktionary.org/wiki/perspective",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: conspicuous",
+        "url": "https://en.wiktionary.org/wiki/conspicuous",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-perspective-q1",
+      "type": "context",
+      "text": "Reading the diary of an ordinary soldier offers a fresh ____ on a war usually described by generals.",
+      "options": [
+        {
+          "text": "perspective",
+          "correct": true
+        },
+        {
+          "text": "weapon",
+          "correct": false
+        },
+        {
+          "text": "delay",
+          "correct": false
+        },
+        {
+          "text": "border",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

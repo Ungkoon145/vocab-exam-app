@@ -46,6 +46,7 @@
       { "name": "Wiktionary: velleity (English)", "url": "https://en.wiktionary.org/wiki/velleity", "license": "CC BY-SA 4.0", "retrievedAt": "2026-12-25" }
     ]
   },
+  "questions": [{"id": "en-benevolent-q1", "type": "context", "text": "Remembered as a ____ ruler, the queen opened hospitals, fed the poor, and pardoned her enemies.", "options": [{"text": "benevolent", "correct": true}, {"text": "cruel", "correct": false}, {"text": "greedy", "correct": false}, {"text": "indifferent", "correct": false}]}],
   "mnemonicTh": null,
   "irregularPlural": null,
   "status": "draft"

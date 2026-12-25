@@ -2,26 +2,13 @@ import { useState } from 'react';
 import type { WordEntry } from '../../content/types';
 import { EtymologyMiniMap } from '../EtymologyMiniMap';
 import { regionFor } from '../etymologyMap';
+import { Sources } from '../Sources';
 
 const CONFIDENCE_LABEL: Record<string, string> = {
   attested: 'ยืนยันแล้ว', reconstructed: 'สร้างใหม่ตามหลักภาษาศาสตร์', disputed: 'ยังเป็นที่ถกเถียง', unknown: 'ไม่ทราบแน่ชัด',
 };
 
-/** Color a journey stop by language family — the route's "region" color,
- * cartography-style. Falls back to a neutral ink for anything unrecognized
- * rather than guessing a family. */
-function routeColor(language: string): string {
-  const l = language.toLowerCase();
-  if (l.includes('proto-indo-european')) return 'var(--route-pie)';
-  if (l.includes('proto-italic')) return 'var(--route-proto-italic)';
-  if (l.includes('greek')) return 'var(--route-greek)';
-  if (l.includes('french')) return 'var(--route-old-french)';
-  if (l.includes('latin')) return 'var(--route-latin)';
-  if (l.includes('english')) return 'var(--route-arrival)';
-  return 'var(--ink-dim)';
-}
-
-export function WordDetail({ word, onBack }: { word: WordEntry; onBack: () => void }) {
+export function WordDetail({ word, onBack, onOpenRoot }: { word: WordEntry; onBack: () => void; onOpenRoot: (id: string) => void }) {
   const etym = word.etymology;
   const sense = word.senses[0];
   const [expanded, setExpanded] = useState<number | null>(null);
@@ -39,12 +26,20 @@ export function WordDetail({ word, onBack }: { word: WordEntry; onBack: () => vo
       <p className="phonetic" style={{ fontFamily: 'var(--font-mono)', color: 'var(--ink-dim)' }}>{word.ipa}</p>
       <p lang="en" style={{ marginTop: 'var(--space-3)' }}>{sense?.defEn}</p>
       <p lang="th" className="thai-body" style={{ fontWeight: 600 }}>{sense?.meaningTh}</p>
+      <p lang="en" className="body-sm em-flourish" style={{ color: 'var(--ink-dim)' }}>“{sense?.example}”</p>
+      {word.irregularPlural && <p className="body-sm"><span lang="th">พหูพจน์: </span><strong lang="en">{word.irregularPlural}</strong></p>}
 
       {/* Layer 1: morpheme chips + one-line Thai summary */}
       <section style={{ marginTop: 'var(--space-6)' }}>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--space-2)', marginBottom: 'var(--space-3)' }}>
           {etym.morphemes.map((m, i) => (
-            <span key={i} className="chip" title={m.meaning}>{m.surfaceForm}</span>
+            m.rootId ? (
+              <button key={i} className="chip chip-link" onClick={() => onOpenRoot(m.rootId!)} aria-label={`${m.surfaceForm} ${m.meaning} เปิดหน้าราก`}>
+                <strong lang="en">{m.surfaceForm}</strong> <span lang="en">{m.meaning}</span> <span aria-hidden="true">›</span>
+              </button>
+            ) : (
+              <span key={i} className="chip chip-tall"><strong lang="en">{m.surfaceForm}</strong> <span lang="en">{m.meaning}</span></span>
+            )
           ))}
         </div>
         <p lang="th" className="thai-body card-panel">{etym.summaryTh}</p>
@@ -57,7 +52,7 @@ export function WordDetail({ word, onBack }: { word: WordEntry; onBack: () => vo
         <h3 lang="th" style={{ fontSize: 15, marginBottom: 'var(--space-4)' }}>เส้นทางการเดินทางของคำ</h3>
         <ol style={{ listStyle: 'none', margin: 0, padding: 0 }}>
           {etym.journey.map((step, i) => {
-            const color = routeColor(step.language);
+            const color = regions[i]?.color ?? 'var(--ink-dim)';
             const isLast = i === etym.journey.length - 1;
             const region = regions[i];
             const isExpanded = expanded === i;
@@ -108,8 +103,9 @@ export function WordDetail({ word, onBack }: { word: WordEntry; onBack: () => vo
 
       <section style={{ marginTop: 'var(--space-5)' }}>
         <p className="caption" lang="th" style={{ color: 'var(--ink-dim)' }}>
-          ความมั่นใจ: {CONFIDENCE_LABEL[etym.confidence] ?? etym.confidence} · แหล่งอ้างอิง {etym.sources.length} รายการ
+          ความมั่นใจ: {CONFIDENCE_LABEL[etym.confidence] ?? etym.confidence}
         </p>
+        <Sources sources={etym.sources} draft={word.status === 'draft'} />
       </section>
 
       {word.mnemonicTh && (

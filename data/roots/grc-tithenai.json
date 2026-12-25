@@ -1,0 +1,42 @@
+{
+  "id": "grc-tithenai",
+  "form": "τίθημι (títhēmi)",
+  "sourceLanguage": "Ancient Greek",
+  "meaning": "to put, place",
+  "meaningTh": "วาง",
+  "variants": [
+    "-thesis"
+  ],
+  "family": [
+    {
+      "word": "hypothesis",
+      "relationTh": "hypo- (ใต้) + thesis (การวาง) = สิ่งที่วางไว้เป็นฐาน จึงแปลว่าสมมติฐาน"
+    },
+    {
+      "word": "photosynthesis",
+      "relationTh": "photo- (แสง) + synthesis (การประกอบเข้าด้วยกัน) = สร้างสารโดยใช้แสง"
+    }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    {
+      "name": "Wiktionary: τίθημι",
+      "url": "https://en.wiktionary.org/wiki/%CF%84%CE%AF%CE%B8%CE%B7%CE%BC%CE%B9",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: hypothesis",
+      "url": "https://en.wiktionary.org/wiki/hypothesis",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: synthesis",
+      "url": "https://en.wiktionary.org/wiki/synthesis",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    }
+  ]
+}

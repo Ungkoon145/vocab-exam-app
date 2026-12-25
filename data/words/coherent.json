@@ -48,6 +48,7 @@
       { "name": "Lewis & Short (via CLD/BBAW): adhaereo — hyphenated ăd-haerĕo", "url": "https://cld.bbaw.de/lemma/lat/adhaereo", "license": "CC BY 4.0", "retrievedAt": "2026-12-25" }
     ]
   },
+  "questions": [{"id": "en-coherent-q1", "type": "context", "text": "The essay jumps from topic to topic without any links, so it never forms a ____ argument.", "options": [{"text": "coherent", "correct": true}, {"text": "hasty", "correct": false}, {"text": "borrowed", "correct": false}, {"text": "silent", "correct": false}]}],
   "mnemonicTh": null,
   "irregularPlural": null,
   "status": "draft"

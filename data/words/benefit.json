@@ -1,0 +1,112 @@
+{
+  "id": "en-benefit",
+  "headword": "benefit",
+  "ipa": "/ˈbɛn.əˌfɪt/",
+  "examTags": [
+    "IELTS",
+    "TOEFL"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "defEn": "a helpful or good effect",
+      "meaningTh": "ประโยชน์",
+      "example": "One benefit of cycling is better health.",
+      "collocations": [
+        "health benefit",
+        "mutual benefit",
+        "benefit from"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "bien/bene (ดี) + faire (ทำ) = ทำดี จึงแปลว่าประโยชน์",
+    "morphemes": [
+      {
+        "rootId": "la-bene",
+        "type": "root",
+        "surfaceForm": "bene-",
+        "sourceLanguage": "Latin",
+        "meaning": "well"
+      },
+      {
+        "rootId": null,
+        "type": "root",
+        "surfaceForm": "-fit",
+        "sourceLanguage": "Latin",
+        "meaning": "to do, make (Old French faire)"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Old French",
+        "form": "bienfaire",
+        "gloss": "to do good, do well",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Old French",
+        "form": "bienfait",
+        "gloss": "foredeal, favour",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Middle English",
+        "form": "benefett",
+        "gloss": "altered under the influence of Latin bene-",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "English",
+        "form": "benefit",
+        "gloss": "an advantage",
+        "period": null,
+        "relation": "inherited"
+      }
+    ],
+    "semanticShiftTh": "จาก \"การกระทำที่ดี\" เป็น \"ผลดีที่ได้รับ\"",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: benefit",
+        "url": "https://en.wiktionary.org/wiki/benefit",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-benefit-q1",
+      "type": "context",
+      "text": "Free public transport would be of great ____ to people on low incomes.",
+      "options": [
+        {
+          "text": "benefit",
+          "correct": true
+        },
+        {
+          "text": "boredom",
+          "correct": false
+        },
+        {
+          "text": "distance",
+          "correct": false
+        },
+        {
+          "text": "weather",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "en-intervene",
+  "headword": "intervene",
+  "ipa": "/ˌɪntɚˈvin/",
+  "examTags": [
+    "IELTS",
+    "SAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "defEn": "to become involved in a situation in order to change it",
+      "meaningTh": "เข้าแทรกแซง เข้าไปช่วยแก้ไข",
+      "example": "The government decided to intervene when prices rose too quickly.",
+      "collocations": [
+        "intervene in a dispute",
+        "government intervenes",
+        "intervene directly"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "inter- (ระหว่าง) + venire (มา) = เข้ามาอยู่ระหว่างกลาง",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "prefix",
+        "surfaceForm": "inter-",
+        "sourceLanguage": "Latin",
+        "meaning": "between"
+      },
+      {
+        "rootId": null,
+        "type": "root",
+        "surfaceForm": "-vene",
+        "sourceLanguage": "Latin",
+        "meaning": "to come"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Proto-Indo-European",
+        "form": "*gʷem-",
+        "gloss": "root behind Latin venire",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "interveniō",
+        "gloss": "come between",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "English",
+        "form": "intervene",
+        "gloss": "to step in",
+        "period": null,
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "จาก \"มาอยู่ระหว่าง\" เป็นการเข้าไปมีส่วนเพื่อเปลี่ยนสถานการณ์",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: intervene",
+        "url": "https://en.wiktionary.org/wiki/intervene",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-intervene-q1",
+      "type": "context",
+      "text": "When the argument turned violent, a passer-by chose to ____ and separated the two men.",
+      "options": [
+        {
+          "text": "intervene",
+          "correct": true
+        },
+        {
+          "text": "applaud",
+          "correct": false
+        },
+        {
+          "text": "withdraw",
+          "correct": false
+        },
+        {
+          "text": "oversleep",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

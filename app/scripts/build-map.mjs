@@ -58,6 +58,7 @@ const STOPS = {
   rome: [12.5, 41.9],
   greece: [23.7, 38.0],
   paris: [2.35, 48.85],
+  berlin: [13.4, 52.5],
   london: [-0.13, 51.5],
   steppe: [41, 47.8],
 };

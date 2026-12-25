@@ -1,0 +1,130 @@
+{
+  "id": "en-fluctuate",
+  "headword": "fluctuate",
+  "ipa": "/ˈflʌkt͡ʃu.eɪt/",
+  "examTags": [
+    "TOEFL",
+    "IELTS"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "defEn": "to change often between higher and lower levels",
+      "meaningTh": "ขึ้นๆ ลงๆ ผันผวน",
+      "example": "Oil prices fluctuate from week to week.",
+      "collocations": [
+        "prices fluctuate",
+        "fluctuate widely",
+        "temperatures fluctuate"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "fluctus (คลื่น) มาจาก fluere (ไหล) = ขึ้นลงเหมือนคลื่น",
+    "morphemes": [
+      {
+        "rootId": "la-fluere",
+        "type": "root",
+        "surfaceForm": "fluct-",
+        "sourceLanguage": "Latin",
+        "meaning": "to flow; wave"
+      },
+      {
+        "rootId": null,
+        "type": "suffix",
+        "surfaceForm": "-uate",
+        "sourceLanguage": "Latin",
+        "meaning": "verb ending"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Latin",
+        "form": "fluō",
+        "gloss": "flow",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "flūctus",
+        "gloss": "wave",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Latin",
+        "form": "flūctuō",
+        "gloss": "(of the sea) to surge, swell; to waver",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "English",
+        "form": "fluctuate",
+        "gloss": "to rise and fall",
+        "period": "1630",
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "จากคลื่นทะเลที่ขึ้นลง เป็นอุปมาของตัวเลขหรืออารมณ์ที่ไม่คงที่",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: fluctuate",
+        "url": "https://en.wiktionary.org/wiki/fluctuate",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: fluctus",
+        "url": "https://en.wiktionary.org/wiki/fluctus",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: fluctuo",
+        "url": "https://en.wiktionary.org/wiki/fluctuo",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: fluo",
+        "url": "https://en.wiktionary.org/wiki/fluo",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-fluctuate-q1",
+      "type": "context",
+      "text": "House prices tend to ____ over the year, climbing in spring and falling again in winter.",
+      "options": [
+        {
+          "text": "fluctuate",
+          "correct": true
+        },
+        {
+          "text": "stabilize",
+          "correct": false
+        },
+        {
+          "text": "vanish",
+          "correct": false
+        },
+        {
+          "text": "freeze",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

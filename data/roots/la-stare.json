@@ -3,6 +3,7 @@
   "form": "stō (I stand); stāre (infinitive)",
   "sourceLanguage": "Latin",
   "meaning": "to stand",
+  "meaningTh": "ยืน",
   "variants": ["sto", "stare", "stans/stant- (present participle stem)"],
   "family": [
     { "word": "substance", "relationTh": "sub- (ใต้) + stare = สิ่งที่ยืนอยู่ใต้ รองรับอยู่" },

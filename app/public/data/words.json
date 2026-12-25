@@ -1,5 +1,255 @@
 [
   {
+    "id": "en-abstract",
+    "headword": "abstract",
+    "ipa": "/ˈæbˌstɹækt/",
+    "examTags": [
+      "SAT",
+      "TOEFL"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "defEn": "relating to ideas rather than physical things",
+        "meaningTh": "เป็นนามธรรม",
+        "example": "Justice is an abstract idea that is hard to define.",
+        "collocations": [
+          "abstract concept",
+          "abstract art",
+          "abstract idea"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "abs- (ออกไป) + trahere (ดึง) = ดึงแนวคิดออกจากของจริง จึงแปลว่านามธรรม",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "prefix",
+          "surfaceForm": "abs-",
+          "sourceLanguage": "Latin",
+          "meaning": "away"
+        },
+        {
+          "rootId": "la-trahere",
+          "type": "root",
+          "surfaceForm": "-tract",
+          "sourceLanguage": "Latin",
+          "meaning": "to pull, draw"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Latin",
+          "form": "abstrahō",
+          "gloss": "draw away",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Latin",
+          "form": "abstractus",
+          "gloss": "drawn away",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Middle English",
+          "form": "abstract",
+          "gloss": "abstract",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "English",
+          "form": "abstract",
+          "gloss": "existing as an idea",
+          "period": null,
+          "relation": "inherited"
+        }
+      ],
+      "semanticShiftTh": "จาก \"ถูกดึงออก\" เป็นอุปมาของความคิดที่แยกออกจากสิ่งที่จับต้องได้",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: abstract",
+          "url": "https://en.wiktionary.org/wiki/abstract",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: traho",
+          "url": "https://en.wiktionary.org/wiki/traho",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-abstract-q1",
+        "type": "context",
+        "text": "Young children often struggle with ____ notions such as infinity, which they cannot see or touch.",
+        "options": [
+          {
+            "text": "abstract",
+            "correct": true
+          },
+          {
+            "text": "concrete",
+            "correct": false
+          },
+          {
+            "text": "physical",
+            "correct": false
+          },
+          {
+            "text": "edible",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-advocate",
+    "headword": "advocate",
+    "ipa": "/ˈæd.və.keɪt/",
+    "examTags": [
+      "SAT",
+      "IELTS"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "defEn": "to support or recommend an idea publicly",
+        "meaningTh": "สนับสนุนหรือเรียกร้องอย่างเปิดเผย",
+        "example": "Many doctors advocate a diet that is rich in vegetables.",
+        "collocations": [
+          "advocate for change",
+          "advocate a policy",
+          "strongly advocate"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "ad- (ไปหา) + vocare (เรียก) = เรียกมาช่วยพูดแทน จึงกลายเป็นสนับสนุน",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "prefix",
+          "surfaceForm": "ad-",
+          "sourceLanguage": "Latin",
+          "meaning": "to, towards"
+        },
+        {
+          "rootId": "la-vocare",
+          "type": "root",
+          "surfaceForm": "-voc-",
+          "sourceLanguage": "Latin",
+          "meaning": "to call"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-ate",
+          "sourceLanguage": "Latin",
+          "meaning": "verb ending"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Latin",
+          "form": "advocare",
+          "gloss": "to call for",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Latin",
+          "form": "advocatus",
+          "gloss": "an advocate",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Old French",
+          "form": "advocat",
+          "gloss": "advocate",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "Middle English",
+          "form": "advocat",
+          "gloss": "advocate",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "English",
+          "form": "advocate",
+          "gloss": "to argue in favour of",
+          "period": null,
+          "relation": "inherited"
+        }
+      ],
+      "semanticShiftTh": "คำนามมาก่อน คือผู้ที่ถูกเรียกมา แล้วจึงเกิดคำกริยาในความหมาย \"พูดสนับสนุน\"",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: advocate",
+          "url": "https://en.wiktionary.org/wiki/advocate",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: voco",
+          "url": "https://en.wiktionary.org/wiki/voco",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-advocate-q1",
+        "type": "context",
+        "text": "Rather than staying neutral, the scientists chose to ____ stricter limits on pollution, writing letters that explained why the new rules were needed.",
+        "options": [
+          {
+            "text": "advocate",
+            "correct": true
+          },
+          {
+            "text": "oppose",
+            "correct": false
+          },
+          {
+            "text": "ignore",
+            "correct": false
+          },
+          {
+            "text": "conceal",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
     "id": "en-bacterium",
     "headword": "bacterium",
     "ipa": "/bækˈtɪəriəm/",
@@ -124,8 +374,121 @@
         }
       ]
     },
+    "questions": [],
     "mnemonicTh": null,
     "irregularPlural": "bacteria",
+    "status": "draft"
+  },
+  {
+    "id": "en-benefit",
+    "headword": "benefit",
+    "ipa": "/ˈbɛn.əˌfɪt/",
+    "examTags": [
+      "IELTS",
+      "TOEFL"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "defEn": "a helpful or good effect",
+        "meaningTh": "ประโยชน์",
+        "example": "One benefit of cycling is better health.",
+        "collocations": [
+          "health benefit",
+          "mutual benefit",
+          "benefit from"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "bien/bene (ดี) + faire (ทำ) = ทำดี จึงแปลว่าประโยชน์",
+      "morphemes": [
+        {
+          "rootId": "la-bene",
+          "type": "root",
+          "surfaceForm": "bene-",
+          "sourceLanguage": "Latin",
+          "meaning": "well"
+        },
+        {
+          "rootId": null,
+          "type": "root",
+          "surfaceForm": "-fit",
+          "sourceLanguage": "Latin",
+          "meaning": "to do, make (Old French faire)"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Old French",
+          "form": "bienfaire",
+          "gloss": "to do good, do well",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Old French",
+          "form": "bienfait",
+          "gloss": "foredeal, favour",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Middle English",
+          "form": "benefett",
+          "gloss": "altered under the influence of Latin bene-",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "English",
+          "form": "benefit",
+          "gloss": "an advantage",
+          "period": null,
+          "relation": "inherited"
+        }
+      ],
+      "semanticShiftTh": "จาก \"การกระทำที่ดี\" เป็น \"ผลดีที่ได้รับ\"",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: benefit",
+          "url": "https://en.wiktionary.org/wiki/benefit",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-benefit-q1",
+        "type": "context",
+        "text": "Free public transport would be of great ____ to people on low incomes.",
+        "options": [
+          {
+            "text": "benefit",
+            "correct": true
+          },
+          {
+            "text": "boredom",
+            "correct": false
+          },
+          {
+            "text": "distance",
+            "correct": false
+          },
+          {
+            "text": "weather",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
     "status": "draft"
   },
   {
@@ -268,6 +631,539 @@
         }
       ]
     },
+    "questions": [
+      {
+        "id": "en-benevolent-q1",
+        "type": "context",
+        "text": "Remembered as a ____ ruler, the queen opened hospitals, fed the poor, and pardoned her enemies.",
+        "options": [
+          {
+            "text": "benevolent",
+            "correct": true
+          },
+          {
+            "text": "cruel",
+            "correct": false
+          },
+          {
+            "text": "greedy",
+            "correct": false
+          },
+          {
+            "text": "indifferent",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-catalyst",
+    "headword": "catalyst",
+    "ipa": "/ˈkæt.ə.lɪst/",
+    "examTags": [
+      "TBAT",
+      "SAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "defEn": "a substance that speeds up a reaction without being used up",
+        "meaningTh": "ตัวเร่งปฏิกิริยา",
+        "example": "Adding a catalyst makes the reaction go faster.",
+        "collocations": [
+          "act as a catalyst",
+          "chemical catalyst",
+          "catalyst for change"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "kata- (ลง) + lyein (คลาย) = ทำให้คลายสลาย แล้วจึงใช้เรียกสารที่เร่งปฏิกิริยา",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "prefix",
+          "surfaceForm": "cata-",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "down"
+        },
+        {
+          "rootId": "grc-lysis",
+          "type": "root",
+          "surfaceForm": "-lys-",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "to loosen"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-ist",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "agent noun ending"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Ancient Greek",
+          "form": "λύω",
+          "gloss": "I loose",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Ancient Greek",
+          "form": "καταλύω",
+          "gloss": "I dissolve",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Ancient Greek",
+          "form": "κατάλυσις",
+          "gloss": "dissolution",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "English",
+          "form": "catalyst",
+          "gloss": "from catalysis + -ist",
+          "period": null,
+          "relation": "derived"
+        }
+      ],
+      "semanticShiftTh": "จาก \"การสลาย\" เป็นศัพท์เคมี และใช้เชิงอุปมาถึงสิ่งที่ทำให้เกิดการเปลี่ยนแปลงเร็วขึ้น",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: catalyst",
+          "url": "https://en.wiktionary.org/wiki/catalyst",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: catalysis",
+          "url": "https://en.wiktionary.org/wiki/catalysis",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: λύω",
+          "url": "https://en.wiktionary.org/wiki/%CE%BB%CF%8D%CF%89",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-catalyst-q1",
+        "type": "context",
+        "text": "The assassination was the ____ for the war: tensions had built for years, but that single event set everything in motion.",
+        "options": [
+          {
+            "text": "catalyst",
+            "correct": true
+          },
+          {
+            "text": "remedy",
+            "correct": false
+          },
+          {
+            "text": "obstacle",
+            "correct": false
+          },
+          {
+            "text": "summary",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-chromosome",
+    "headword": "chromosome",
+    "ipa": "/ˈkɹoʊməˌsoʊm/",
+    "examTags": [
+      "TBAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "defEn": "a thread-like structure in a cell that carries genes",
+        "meaningTh": "โครโมโซม",
+        "example": "Humans normally have 23 pairs of chromosomes, and each chromosome carries many genes.",
+        "collocations": [
+          "sex chromosome",
+          "chromosome number",
+          "pair of chromosomes"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "chroma (สี) + soma (ร่างกาย) = ร่างที่ติดสี เพราะย้อมสีแล้วเห็นใต้กล้องจุลทรรศน์",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "root",
+          "surfaceForm": "chromo-",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "colour"
+        },
+        {
+          "rootId": null,
+          "type": "root",
+          "surfaceForm": "-some",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "body"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Ancient Greek",
+          "form": "χρῶμα",
+          "gloss": "colour",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Ancient Greek",
+          "form": "σῶμα",
+          "gloss": "body",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "German",
+          "form": "Chromosom",
+          "gloss": "chromosome",
+          "period": "19th century",
+          "relation": "compound"
+        },
+        {
+          "language": "English",
+          "form": "chromosome",
+          "gloss": "gene-carrying structure",
+          "period": "19th century",
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "ตั้งชื่อตามการติดสีย้อม ไม่ได้ตั้งตามหน้าที่ทางพันธุกรรม",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: chromosome",
+          "url": "https://en.wiktionary.org/wiki/chromosome",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-circumlocution",
+    "headword": "circumlocution",
+    "ipa": "/ˌsɝkəmləˈkjuʃən/",
+    "examTags": [
+      "CUAAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "defEn": "the use of many words where fewer would do, often to avoid being direct",
+        "meaningTh": "การพูดอ้อมค้อม",
+        "example": "Tired of circumlocution, she asked him for a simple yes or no.",
+        "collocations": [
+          "bureaucratic circumlocution",
+          "without circumlocution",
+          "endless circumlocution"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "circum- (รอบ) + loqui (พูด) = พูดวนรอบๆ จึงแปลว่าพูดอ้อมค้อม",
+      "morphemes": [
+        {
+          "rootId": "la-circum",
+          "type": "prefix",
+          "surfaceForm": "circum-",
+          "sourceLanguage": "Latin",
+          "meaning": "around"
+        },
+        {
+          "rootId": "la-loqui",
+          "type": "root",
+          "surfaceForm": "-locut-",
+          "sourceLanguage": "Latin",
+          "meaning": "to speak"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-ion",
+          "sourceLanguage": "Latin",
+          "meaning": "noun ending"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Latin",
+          "form": "circumloquor",
+          "gloss": "to circumlocute, periphrase",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Latin",
+          "form": "circumlocūtiō",
+          "gloss": "the act of speaking around",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "English",
+          "form": "circumlocution",
+          "gloss": "roundabout speech",
+          "period": null,
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "อาจแปลเลียนแบบมาจากคำกรีก periphrasis ความหมายยังเป็นการ \"พูดวนรอบ\" เหมือนเดิม",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: circumlocution",
+          "url": "https://en.wiktionary.org/wiki/circumlocution",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: circumlocutio",
+          "url": "https://en.wiktionary.org/wiki/circumlocutio",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: circum",
+          "url": "https://en.wiktionary.org/wiki/circum",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-circumlocution-q1",
+        "type": "context",
+        "text": "Known for ____, the official spoke for ten minutes without once answering the simple question he had been asked.",
+        "options": [
+          {
+            "text": "circumlocution",
+            "correct": true
+          },
+          {
+            "text": "brevity",
+            "correct": false
+          },
+          {
+            "text": "candour",
+            "correct": false
+          },
+          {
+            "text": "punctuality",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "id": "en-circumlocution-q2",
+        "type": "two-blank",
+        "text": "The mayor was famous for ____; even a simple yes-or-no question would ____ a twenty-minute speech.",
+        "options": [
+          {
+            "text": "circumlocution … provoke",
+            "correct": true
+          },
+          {
+            "text": "brevity … provoke",
+            "correct": false
+          },
+          {
+            "text": "circumlocution … prevent",
+            "correct": false
+          },
+          {
+            "text": "punctuality … shorten",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-circumstance",
+    "headword": "circumstance",
+    "ipa": "/ˈsɝ.kəmˌstæns/",
+    "examTags": [
+      "IELTS",
+      "SAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "defEn": "a condition or fact that affects a situation",
+        "meaningTh": "สถานการณ์ เงื่อนไขแวดล้อม",
+        "example": "Under no circumstance should you open this door.",
+        "collocations": [
+          "under the circumstances",
+          "difficult circumstances",
+          "personal circumstances"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "circum- (รอบ) + stare (ยืน) = สิ่งที่ยืนล้อมรอบ จึงแปลว่าสภาพแวดล้อมของเรื่อง",
+      "morphemes": [
+        {
+          "rootId": "la-circum",
+          "type": "prefix",
+          "surfaceForm": "circum-",
+          "sourceLanguage": "Latin",
+          "meaning": "around"
+        },
+        {
+          "rootId": "la-stare",
+          "type": "root",
+          "surfaceForm": "-stan-",
+          "sourceLanguage": "Latin",
+          "meaning": "to stand"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-ce",
+          "sourceLanguage": "Latin",
+          "meaning": "noun ending"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Latin",
+          "form": "circumstō",
+          "gloss": "to stand around",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Latin",
+          "form": "circumstantia",
+          "gloss": "built on circumstans, \"surrounding\"",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Old French",
+          "form": "circonstance",
+          "gloss": "circumstance",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "Middle English",
+          "form": "circumstaunce",
+          "gloss": "circumstance",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "English",
+          "form": "circumstance",
+          "gloss": "a surrounding condition",
+          "period": null,
+          "relation": "inherited"
+        }
+      ],
+      "semanticShiftTh": "จากสิ่งที่ \"ยืนล้อมรอบ\" เป็นอุปมาของเงื่อนไขรอบเหตุการณ์",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: circumstance",
+          "url": "https://en.wiktionary.org/wiki/circumstance",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: circumsto",
+          "url": "https://en.wiktionary.org/wiki/circumsto",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: circumstantia",
+          "url": "https://en.wiktionary.org/wiki/circumstantia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: circum",
+          "url": "https://en.wiktionary.org/wiki/circum",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-circumstance-q1",
+        "type": "context",
+        "text": "Judges may reduce a sentence if some unusual ____, such as serious illness, helps explain the crime.",
+        "options": [
+          {
+            "text": "circumstance",
+            "correct": true
+          },
+          {
+            "text": "vocabulary",
+            "correct": false
+          },
+          {
+            "text": "landscape",
+            "correct": false
+          },
+          {
+            "text": "melody",
+            "correct": false
+          }
+        ]
+      }
+    ],
     "mnemonicTh": null,
     "irregularPlural": null,
     "status": "draft"
@@ -423,6 +1319,2939 @@
         }
       ]
     },
+    "questions": [
+      {
+        "id": "en-coherent-q1",
+        "type": "context",
+        "text": "The essay jumps from topic to topic without any links, so it never forms a ____ argument.",
+        "options": [
+          {
+            "text": "coherent",
+            "correct": true
+          },
+          {
+            "text": "hasty",
+            "correct": false
+          },
+          {
+            "text": "borrowed",
+            "correct": false
+          },
+          {
+            "text": "silent",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-concede",
+    "headword": "concede",
+    "ipa": "/kənˈsid/",
+    "examTags": [
+      "SAT",
+      "CUAAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "defEn": "to admit, often unwillingly, that something is true",
+        "meaningTh": "ยอมรับ (อย่างไม่เต็มใจ) ยอมอ่อนข้อ",
+        "example": "The minister had to concede that the plan had failed.",
+        "collocations": [
+          "concede defeat",
+          "concede a point",
+          "reluctantly concede"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "con- + cedere (ถอย ยอม) = ยอมถอยให้ จึงแปลว่ายอมรับ",
+      "morphemes": [
+        {
+          "rootId": "la-com",
+          "type": "prefix",
+          "surfaceForm": "con-",
+          "sourceLanguage": "Latin",
+          "meaning": "wholly"
+        },
+        {
+          "rootId": "la-cedere",
+          "type": "root",
+          "surfaceForm": "-cede",
+          "sourceLanguage": "Latin",
+          "meaning": "to yield, go"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Latin",
+          "form": "cēdō",
+          "gloss": "to yield, give way, go",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "concēdō",
+          "gloss": "give way, yield",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Old French",
+          "form": "conceder",
+          "gloss": "to concede",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "English",
+          "form": "concede",
+          "gloss": "to admit, to yield",
+          "period": null,
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "จาก \"หลีกทางให้\" เป็นอุปมาของการยอมรับในการโต้เถียง",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: concede",
+          "url": "https://en.wiktionary.org/wiki/concede",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: cedo",
+          "url": "https://en.wiktionary.org/wiki/cedo",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-concede-q1",
+        "type": "context",
+        "text": "Faced with overwhelming evidence, the critic finally had to ____ that her rival had been right.",
+        "options": [
+          {
+            "text": "concede",
+            "correct": true
+          },
+          {
+            "text": "deny",
+            "correct": false
+          },
+          {
+            "text": "boast",
+            "correct": false
+          },
+          {
+            "text": "doubt",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-consequence",
+    "headword": "consequence",
+    "ipa": "/ˈkɑn.sɪ.kwəns/",
+    "examTags": [
+      "TOEFL",
+      "IELTS"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "defEn": "a result of an action or situation",
+        "meaningTh": "ผลที่ตามมา",
+        "example": "Flooding is one consequence of heavy rain.",
+        "collocations": [
+          "serious consequence",
+          "as a consequence",
+          "direct consequence"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "con- + sequi (ตาม) = สิ่งที่ตามมา จึงแปลว่าผลลัพธ์",
+      "morphemes": [
+        {
+          "rootId": "la-com",
+          "type": "prefix",
+          "surfaceForm": "con-",
+          "sourceLanguage": "Latin",
+          "meaning": "together; thoroughly"
+        },
+        {
+          "rootId": "la-sequi",
+          "type": "root",
+          "surfaceForm": "-sequ-",
+          "sourceLanguage": "Latin",
+          "meaning": "to follow"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-ence",
+          "sourceLanguage": "Latin",
+          "meaning": "noun ending"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Proto-Indo-European",
+          "form": "*sekʷ-",
+          "gloss": "to follow",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "cōnsequor",
+          "gloss": "built on sequor, \"to follow\"",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Latin",
+          "form": "consequentia",
+          "gloss": "consequence",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Old French",
+          "form": "consequence",
+          "gloss": "consequence",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "Middle English",
+          "form": "consequence",
+          "gloss": "consequence",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "English",
+          "form": "consequence",
+          "gloss": "a result",
+          "period": null,
+          "relation": "inherited"
+        }
+      ],
+      "semanticShiftTh": "จาก \"สิ่งที่ตามมา\" เป็น \"ผลของการกระทำ\"",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: consequence",
+          "url": "https://en.wiktionary.org/wiki/consequence",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: sequor",
+          "url": "https://en.wiktionary.org/wiki/sequor",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: consequor",
+          "url": "https://en.wiktionary.org/wiki/consequor",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-consequence-q1",
+        "type": "context",
+        "text": "Losing the contract was a direct ____ of the company's repeated delays.",
+        "options": [
+          {
+            "text": "consequence",
+            "correct": true
+          },
+          {
+            "text": "cause",
+            "correct": false
+          },
+          {
+            "text": "rival",
+            "correct": false
+          },
+          {
+            "text": "rehearsal",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-conspicuous",
+    "headword": "conspicuous",
+    "ipa": "/kənˈspɪk.ju.əs/",
+    "examTags": [
+      "SAT",
+      "CUAAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "defEn": "very easy to see or notice",
+        "meaningTh": "เห็นได้ชัด สะดุดตา",
+        "example": "The bright red door was conspicuous among the plain grey houses.",
+        "collocations": [
+          "conspicuous absence",
+          "highly conspicuous",
+          "conspicuous consumption"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "con- + specere (มอง) = มองแล้วสังเกตเห็นทันที จึงแปลว่าเด่นสะดุดตา",
+      "morphemes": [
+        {
+          "rootId": "la-com",
+          "type": "prefix",
+          "surfaceForm": "con-",
+          "sourceLanguage": "Latin",
+          "meaning": "together; thoroughly"
+        },
+        {
+          "rootId": "la-specere",
+          "type": "root",
+          "surfaceForm": "-spic-",
+          "sourceLanguage": "Latin",
+          "meaning": "to look at"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-uous",
+          "sourceLanguage": "Latin",
+          "meaning": "adjective ending"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Proto-Indo-European",
+          "form": "*speḱ-",
+          "gloss": "root behind Latin specere",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "conspicere",
+          "gloss": "to notice",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Latin",
+          "form": "conspicuus",
+          "gloss": "visible, striking",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "English",
+          "form": "conspicuous",
+          "gloss": "easy to notice",
+          "period": null,
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "จาก \"มองเห็นได้\" เน้นขึ้นเป็น \"เด่นจนต้องสังเกต\"",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: conspicuous",
+          "url": "https://en.wiktionary.org/wiki/conspicuous",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-conspicuous-q1",
+        "type": "context",
+        "text": "Against the white snow, the black fox was ____, and every hiker on the ridge pointed at it.",
+        "options": [
+          {
+            "text": "conspicuous",
+            "correct": true
+          },
+          {
+            "text": "invisible",
+            "correct": false
+          },
+          {
+            "text": "camouflaged",
+            "correct": false
+          },
+          {
+            "text": "ordinary",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-constant",
+    "headword": "constant",
+    "ipa": "/ˈkɑnstənt/",
+    "examTags": [
+      "IELTS",
+      "TBAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "defEn": "happening all the time or staying the same",
+        "meaningTh": "คงที่ สม่ำเสมอ",
+        "example": "The machine keeps the room at a constant temperature.",
+        "collocations": [
+          "constant speed",
+          "constant temperature",
+          "constant noise"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "con- + stare (ยืน) = ยืนมั่นคง จึงแปลว่าคงที่",
+      "morphemes": [
+        {
+          "rootId": "la-com",
+          "type": "prefix",
+          "surfaceForm": "con-",
+          "sourceLanguage": "Latin",
+          "meaning": "together; thoroughly"
+        },
+        {
+          "rootId": "la-stare",
+          "type": "root",
+          "surfaceForm": "-sta-",
+          "sourceLanguage": "Latin",
+          "meaning": "to stand"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-ant",
+          "sourceLanguage": "Latin",
+          "meaning": "present-participle ending"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Latin",
+          "form": "cōnstāre",
+          "gloss": "to stand firm",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Latin",
+          "form": "constantem",
+          "gloss": "standing firm",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Old French",
+          "form": "constant",
+          "gloss": "constant",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "Middle English",
+          "form": "constant",
+          "gloss": "constant",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "English",
+          "form": "constant",
+          "gloss": "unchanging",
+          "period": null,
+          "relation": "inherited"
+        }
+      ],
+      "semanticShiftTh": "จาก \"ยืนหยัดมั่นคง\" เป็น \"ไม่เปลี่ยนแปลง\"",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: constant",
+          "url": "https://en.wiktionary.org/wiki/constant",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-constant-q1",
+        "type": "context",
+        "text": "The car travelled at a ____ speed of 60 km/h, never slowing down or speeding up.",
+        "options": [
+          {
+            "text": "constant",
+            "correct": true
+          },
+          {
+            "text": "varying",
+            "correct": false
+          },
+          {
+            "text": "sudden",
+            "correct": false
+          },
+          {
+            "text": "musical",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-contradict",
+    "headword": "contradict",
+    "ipa": "/ˌkɑn.tɹəˈdɪkt/",
+    "examTags": [
+      "SAT",
+      "TOEFL"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "defEn": "to say or show the opposite of something",
+        "meaningTh": "ขัดแย้งกับ โต้แย้ง",
+        "example": "The new results contradict the earlier theory.",
+        "collocations": [
+          "contradict a claim",
+          "directly contradict",
+          "contradict each other"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "contra- (ต้าน) + dicere (พูด) = พูดต้าน จึงแปลว่าขัดแย้ง",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "prefix",
+          "surfaceForm": "contra-",
+          "sourceLanguage": "Latin",
+          "meaning": "against"
+        },
+        {
+          "rootId": "la-dicere",
+          "type": "root",
+          "surfaceForm": "-dict",
+          "sourceLanguage": "Latin",
+          "meaning": "to say"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Proto-Indo-European",
+          "form": "*deyḱ-",
+          "gloss": "root behind Latin dicere",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "contrādīcō",
+          "gloss": "speak against",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Latin",
+          "form": "contrādictus",
+          "gloss": "contradicted",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "English",
+          "form": "contradict",
+          "gloss": "to assert the opposite",
+          "period": null,
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "จากการ \"พูดต้าน\" กว้างขึ้นจนใช้กับข้อมูลหรือหลักฐานที่ขัดกันได้ด้วย",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: contradict",
+          "url": "https://en.wiktionary.org/wiki/contradict",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: dico",
+          "url": "https://en.wiktionary.org/wiki/dico",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-contradict-q1",
+        "type": "context",
+        "text": "The witness said the street was empty, but the video seems to ____ her account: it shows a large crowd.",
+        "options": [
+          {
+            "text": "contradict",
+            "correct": true
+          },
+          {
+            "text": "confirm",
+            "correct": false
+          },
+          {
+            "text": "repeat",
+            "correct": false
+          },
+          {
+            "text": "support",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-contribute",
+    "headword": "contribute",
+    "ipa": "/kənˈtɹɪb.jut/",
+    "examTags": [
+      "IELTS",
+      "TOEFL"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "defEn": "to give something in order to help, or to help cause something",
+        "meaningTh": "มีส่วนช่วย บริจาค มีส่วนทำให้เกิด",
+        "example": "Cars contribute to air pollution in large cities.",
+        "collocations": [
+          "contribute to",
+          "contribute money",
+          "contribute significantly"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "con- (ร่วมกัน) + tribuere (ให้) = ให้ร่วมกัน จึงแปลว่ามีส่วนช่วย",
+      "morphemes": [
+        {
+          "rootId": "la-com",
+          "type": "prefix",
+          "surfaceForm": "con-",
+          "sourceLanguage": "Latin",
+          "meaning": "together"
+        },
+        {
+          "rootId": "la-tribuere",
+          "type": "root",
+          "surfaceForm": "-tribute",
+          "sourceLanguage": "Latin",
+          "meaning": "to bestow"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Latin",
+          "form": "tribuō",
+          "gloss": "to bestow",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Latin",
+          "form": "contribuō",
+          "gloss": "to bring together; to unite",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Latin",
+          "form": "contribūtus",
+          "gloss": "brought together",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "English",
+          "form": "contribute",
+          "gloss": "to give a share",
+          "period": null,
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "จาก \"นำมารวมกัน\" เป็นการให้ส่วนของตน และกว้างขึ้นเป็น \"เป็นปัจจัยหนึ่งของ\"",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: contribute",
+          "url": "https://en.wiktionary.org/wiki/contribute",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: tribuo",
+          "url": "https://en.wiktionary.org/wiki/tribuo",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-contribute-q1",
+        "type": "context",
+        "text": "Several factors ____ to the decline of the town, including the closure of its only factory.",
+        "options": [
+          {
+            "text": "contribute",
+            "correct": true
+          },
+          {
+            "text": "belong",
+            "correct": false
+          },
+          {
+            "text": "listen",
+            "correct": false
+          },
+          {
+            "text": "object",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-credible",
+    "headword": "credible",
+    "ipa": "/ˈkɹɛdəbl̩/",
+    "examTags": [
+      "SAT",
+      "IELTS"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "defEn": "able to be believed or trusted",
+        "meaningTh": "น่าเชื่อถือ",
+        "example": "The report uses data from a credible source.",
+        "collocations": [
+          "credible source",
+          "credible evidence",
+          "credible threat"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "credere (เชื่อ) + -ible (ที่สามารถ) = ที่เชื่อได้",
+      "morphemes": [
+        {
+          "rootId": "la-credere",
+          "type": "root",
+          "surfaceForm": "cred-",
+          "sourceLanguage": "Latin",
+          "meaning": "to believe"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-ible",
+          "sourceLanguage": "Latin",
+          "meaning": "able to be"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Proto-Indo-European",
+          "form": "*ḱred-dʰeh₁-ti",
+          "gloss": "to place one's heart, i.e. to trust, believe",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "crēdō",
+          "gloss": "believe",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "crēdibilis",
+          "gloss": "worthy of belief",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Middle French",
+          "form": "credible",
+          "gloss": "credible",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "Middle English",
+          "form": "credible",
+          "gloss": "credible",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "English",
+          "form": "credible",
+          "gloss": "believable",
+          "period": null,
+          "relation": "inherited"
+        }
+      ],
+      "semanticShiftTh": "ความหมายแทบไม่เปลี่ยน จากละติน \"ควรค่าแก่การเชื่อ\" ถึงปัจจุบัน",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: credible",
+          "url": "https://en.wiktionary.org/wiki/credible",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: credo",
+          "url": "https://en.wiktionary.org/wiki/credo",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-credible-q1",
+        "type": "context",
+        "text": "Because the study was repeated by three independent teams, most researchers consider its findings ____.",
+        "options": [
+          {
+            "text": "credible",
+            "correct": true
+          },
+          {
+            "text": "dubious",
+            "correct": false
+          },
+          {
+            "text": "fictional",
+            "correct": false
+          },
+          {
+            "text": "careless",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-cytoplasm",
+    "headword": "cytoplasm",
+    "ipa": "/ˈsaɪtoʊˌplæzəm/",
+    "examTags": [
+      "TBAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "defEn": "the material inside a cell but outside its nucleus",
+        "meaningTh": "ไซโทพลาซึม",
+        "example": "Many chemical reactions take place in the cytoplasm.",
+        "collocations": [
+          "in the cytoplasm",
+          "cell cytoplasm",
+          "cytoplasm contains"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "cyto- (เซลล์ จากกรีก \"ภาชนะ\") + plasma (สิ่งที่ปั้นขึ้น) = เนื้อสารภายในเซลล์",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "root",
+          "surfaceForm": "cyto-",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "cell; originally \"container\""
+        },
+        {
+          "rootId": null,
+          "type": "root",
+          "surfaceForm": "-plasm",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "something molded"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Ancient Greek",
+          "form": "κύτος",
+          "gloss": "container, receptacle",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Ancient Greek",
+          "form": "πλάσμα",
+          "gloss": "something molded",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "German",
+          "form": "Zytoplasma",
+          "gloss": "cytoplasm",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "English",
+          "form": "cytoplasm",
+          "gloss": "contents of a cell",
+          "period": null,
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "จาก \"ภาชนะ\" ในกรีก cyto- ถูกนำมาใช้ในความหมาย \"เซลล์\"",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: cytoplasm",
+          "url": "https://en.wiktionary.org/wiki/cytoplasm",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: cyto-",
+          "url": "https://en.wiktionary.org/wiki/cyto-",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: -plasm",
+          "url": "https://en.wiktionary.org/wiki/-plasm",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-distribute",
+    "headword": "distribute",
+    "ipa": "/dɪˈstɹɪbjut/",
+    "examTags": [
+      "IELTS",
+      "TOEFL"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "defEn": "to give or spread something to many people or places",
+        "meaningTh": "แจกจ่าย กระจาย",
+        "example": "Volunteers distribute food to families every Friday.",
+        "collocations": [
+          "distribute food",
+          "evenly distributed",
+          "distribute leaflets"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "dis- (แยก) + tribuere (ให้) = ให้แยกกันไป จึงแปลว่าแจกจ่าย",
+      "morphemes": [
+        {
+          "rootId": "la-dis",
+          "type": "prefix",
+          "surfaceForm": "dis-",
+          "sourceLanguage": "Latin",
+          "meaning": "apart"
+        },
+        {
+          "rootId": "la-tribuere",
+          "type": "root",
+          "surfaceForm": "-tribute",
+          "sourceLanguage": "Latin",
+          "meaning": "to give, impart"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Latin",
+          "form": "tribuere",
+          "gloss": "to give, impart",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Latin",
+          "form": "distribuere",
+          "gloss": "to divide, distribute",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Latin",
+          "form": "distributus",
+          "gloss": "divided",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "English",
+          "form": "distribute",
+          "gloss": "to share out",
+          "period": null,
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "ความหมายแทบไม่เปลี่ยน คือแบ่งแล้วให้ไปหลายที่",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: distribute",
+          "url": "https://en.wiktionary.org/wiki/distribute",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: dis-",
+          "url": "https://en.wiktionary.org/wiki/dis-",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: tribuo",
+          "url": "https://en.wiktionary.org/wiki/tribuo",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-distribute-q1",
+        "type": "context",
+        "text": "After the earthquake, charities worked to ____ blankets and clean water to every village.",
+        "options": [
+          {
+            "text": "distribute",
+            "correct": true
+          },
+          {
+            "text": "withhold",
+            "correct": false
+          },
+          {
+            "text": "borrow",
+            "correct": false
+          },
+          {
+            "text": "admire",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-diverse",
+    "headword": "diverse",
+    "ipa": "/daɪˈvɝs/",
+    "examTags": [
+      "SAT",
+      "IELTS",
+      "TOEFL"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "defEn": "including many different types",
+        "meaningTh": "หลากหลาย",
+        "example": "The city has a diverse population from over fifty countries.",
+        "collocations": [
+          "diverse population",
+          "culturally diverse",
+          "diverse range"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "dis- (แยก) + vertere (หัน) = หันไปคนละทาง จึงแปลว่าหลากหลาย",
+      "morphemes": [
+        {
+          "rootId": "la-dis",
+          "type": "prefix",
+          "surfaceForm": "di-",
+          "sourceLanguage": "Latin",
+          "meaning": "apart"
+        },
+        {
+          "rootId": null,
+          "type": "root",
+          "surfaceForm": "-vers-",
+          "sourceLanguage": "Latin",
+          "meaning": "to turn"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Proto-Indo-European",
+          "form": "*wert-",
+          "gloss": "root behind Latin vertere",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "dīvertō",
+          "gloss": "to divert, turn away",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Latin",
+          "form": "dīversus",
+          "gloss": "different, diverse",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Old French",
+          "form": "divers",
+          "gloss": "different; of various kinds",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "Middle English",
+          "form": "diverse",
+          "gloss": "different, divergent",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "English",
+          "form": "diverse",
+          "gloss": "of many different kinds",
+          "period": null,
+          "relation": "inherited"
+        }
+      ],
+      "semanticShiftTh": "จาก \"หันแยกไป\" เป็น \"แตกต่าง\" แล้วเป็น \"มีหลายแบบ\"",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: diverse",
+          "url": "https://en.wiktionary.org/wiki/diverse",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: dis-",
+          "url": "https://en.wiktionary.org/wiki/dis-",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-diverse-q1",
+        "type": "context",
+        "text": "The museum serves a ____ audience, from toddlers to retired professors and from local families to foreign tourists.",
+        "options": [
+          {
+            "text": "diverse",
+            "correct": true
+          },
+          {
+            "text": "uniform",
+            "correct": false
+          },
+          {
+            "text": "tiny",
+            "correct": false
+          },
+          {
+            "text": "silent",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-eloquent",
+    "headword": "eloquent",
+    "ipa": "/ˈɛl.əˌkwənt/",
+    "examTags": [
+      "SAT",
+      "CUAAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "defEn": "able to express ideas clearly and movingly in speech or writing",
+        "meaningTh": "พูดหรือเขียนได้คล่องแคล่วจับใจ",
+        "example": "Her eloquent speech persuaded even the most doubtful members of the committee.",
+        "collocations": [
+          "eloquent speech",
+          "eloquent speaker",
+          "eloquent plea"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "e- (ออก) + loqui (พูด) = พูดออกมาได้ดี จึงหมายถึงมีวาทศิลป์",
+      "morphemes": [
+        {
+          "rootId": "la-ex",
+          "type": "prefix",
+          "surfaceForm": "e-",
+          "sourceLanguage": "Latin",
+          "meaning": "out"
+        },
+        {
+          "rootId": "la-loqui",
+          "type": "root",
+          "surfaceForm": "-loqu-",
+          "sourceLanguage": "Latin",
+          "meaning": "to speak"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-ent",
+          "sourceLanguage": "Latin",
+          "meaning": "present-participle ending"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Latin",
+          "form": "eloquor",
+          "gloss": "to speak out",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Latin",
+          "form": "eloquens",
+          "gloss": "speaking; having the faculty of speech",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Old French",
+          "form": "eloquent",
+          "gloss": "eloquent",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "English",
+          "form": "eloquent",
+          "gloss": "fluent and persuasive",
+          "period": null,
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "จาก \"พูดออกมา\" แคบลงเป็นการพูดที่ไพเราะและโน้มน้าวใจ",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: eloquent",
+          "url": "https://en.wiktionary.org/wiki/eloquent",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: ex",
+          "url": "https://en.wiktionary.org/wiki/ex",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-eloquent-q1",
+        "type": "context",
+        "text": "The lawyer was so ____ that jurors who had entered the courtroom unconvinced left repeating her phrases.",
+        "options": [
+          {
+            "text": "eloquent",
+            "correct": true
+          },
+          {
+            "text": "inarticulate",
+            "correct": false
+          },
+          {
+            "text": "hesitant",
+            "correct": false
+          },
+          {
+            "text": "obscure",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "id": "en-eloquent-q2",
+        "type": "two-blank",
+        "text": "The speech was so ____ that it ____ even listeners who had arrived determined to disagree.",
+        "options": [
+          {
+            "text": "eloquent … persuaded",
+            "correct": true
+          },
+          {
+            "text": "dull … persuaded",
+            "correct": false
+          },
+          {
+            "text": "eloquent … bored",
+            "correct": false
+          },
+          {
+            "text": "confusing … convinced",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-equivocal",
+    "headword": "equivocal",
+    "ipa": "/ɪˈkwɪvək(ə)l/",
+    "examTags": [
+      "CUAAT",
+      "SAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "defEn": "unclear because it can be understood in more than one way",
+        "meaningTh": "กำกวม ตีความได้หลายทาง",
+        "example": "The test results were equivocal, so the doctor ordered another scan.",
+        "collocations": [
+          "equivocal answer",
+          "equivocal evidence",
+          "remain equivocal"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "aequus (เท่ากัน) + vocare (เรียก) = เรียกได้เท่ากันสองทาง จึงแปลว่ากำกวม",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "root",
+          "surfaceForm": "equi-",
+          "sourceLanguage": "Latin",
+          "meaning": "equal"
+        },
+        {
+          "rootId": "la-vocare",
+          "type": "root",
+          "surfaceForm": "-voc-",
+          "sourceLanguage": "Latin",
+          "meaning": "to call"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-al",
+          "sourceLanguage": "Latin",
+          "meaning": "adjective ending"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Latin",
+          "form": "aequus",
+          "gloss": "equal",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Late Latin",
+          "form": "aequivocus",
+          "gloss": "built from \"equal\" and \"having meaning\"",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "English",
+          "form": "equivocal",
+          "gloss": "open to more than one reading",
+          "period": null,
+          "relation": "derived"
+        }
+      ],
+      "semanticShiftTh": "จาก \"มีความหมายเท่ากันหลายทาง\" เป็น \"ไม่ชัดเจน\"",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: equivocal",
+          "url": "https://en.wiktionary.org/wiki/equivocal",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: aequivocus",
+          "url": "https://en.wiktionary.org/wiki/aequivocus",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: voco",
+          "url": "https://en.wiktionary.org/wiki/voco",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-equivocal-q1",
+        "type": "context",
+        "text": "The senator's ____ reply left both supporters and opponents of the bill convinced that he agreed with them.",
+        "options": [
+          {
+            "text": "equivocal",
+            "correct": true
+          },
+          {
+            "text": "unambiguous",
+            "correct": false
+          },
+          {
+            "text": "blunt",
+            "correct": false
+          },
+          {
+            "text": "hostile",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "id": "en-equivocal-q2",
+        "type": "two-blank",
+        "text": "Reporters wanted a ____ answer, but the spokesperson's ____ statement could be read as either a yes or a no.",
+        "options": [
+          {
+            "text": "definite … equivocal",
+            "correct": true
+          },
+          {
+            "text": "vague … equivocal",
+            "correct": false
+          },
+          {
+            "text": "definite … straightforward",
+            "correct": false
+          },
+          {
+            "text": "lengthy … precise",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-extract",
+    "headword": "extract",
+    "ipa": "/ɪkˈstɹækt/",
+    "examTags": [
+      "TOEFL",
+      "TBAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "defEn": "to take something out, often with effort or a special process",
+        "meaningTh": "สกัด ดึงออก",
+        "example": "Engineers extract oil from deep beneath the sea.",
+        "collocations": [
+          "extract oil",
+          "extract information",
+          "extract DNA"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "ex- (ออก) + trahere (ดึง) = ดึงออกมา",
+      "morphemes": [
+        {
+          "rootId": "la-ex",
+          "type": "prefix",
+          "surfaceForm": "ex-",
+          "sourceLanguage": "Latin",
+          "meaning": "out of"
+        },
+        {
+          "rootId": "la-trahere",
+          "type": "root",
+          "surfaceForm": "-tract",
+          "sourceLanguage": "Latin",
+          "meaning": "to drag, pull"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Latin",
+          "form": "trahō",
+          "gloss": "to drag",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "extrahō",
+          "gloss": "to drag out",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Latin",
+          "form": "extractum",
+          "gloss": "drawn out",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "English",
+          "form": "extract",
+          "gloss": "to take out",
+          "period": null,
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "ความหมายหลักยังเป็น \"ดึงออก\" แต่กว้างขึ้นใช้กับข้อมูลและสารเคมีได้",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: extract",
+          "url": "https://en.wiktionary.org/wiki/extract",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: ex",
+          "url": "https://en.wiktionary.org/wiki/ex",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: traho",
+          "url": "https://en.wiktionary.org/wiki/traho",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-extract-q1",
+        "type": "context",
+        "text": "Chemists use a solvent to ____ the oil from the crushed seeds, leaving the dry shells behind.",
+        "options": [
+          {
+            "text": "extract",
+            "correct": true
+          },
+          {
+            "text": "insert",
+            "correct": false
+          },
+          {
+            "text": "bury",
+            "correct": false
+          },
+          {
+            "text": "replace",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-fluctuate",
+    "headword": "fluctuate",
+    "ipa": "/ˈflʌkt͡ʃu.eɪt/",
+    "examTags": [
+      "TOEFL",
+      "IELTS"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "defEn": "to change often between higher and lower levels",
+        "meaningTh": "ขึ้นๆ ลงๆ ผันผวน",
+        "example": "Oil prices fluctuate from week to week.",
+        "collocations": [
+          "prices fluctuate",
+          "fluctuate widely",
+          "temperatures fluctuate"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "fluctus (คลื่น) มาจาก fluere (ไหล) = ขึ้นลงเหมือนคลื่น",
+      "morphemes": [
+        {
+          "rootId": "la-fluere",
+          "type": "root",
+          "surfaceForm": "fluct-",
+          "sourceLanguage": "Latin",
+          "meaning": "to flow; wave"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-uate",
+          "sourceLanguage": "Latin",
+          "meaning": "verb ending"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Latin",
+          "form": "fluō",
+          "gloss": "flow",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "flūctus",
+          "gloss": "wave",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Latin",
+          "form": "flūctuō",
+          "gloss": "(of the sea) to surge, swell; to waver",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "English",
+          "form": "fluctuate",
+          "gloss": "to rise and fall",
+          "period": "1630",
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "จากคลื่นทะเลที่ขึ้นลง เป็นอุปมาของตัวเลขหรืออารมณ์ที่ไม่คงที่",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: fluctuate",
+          "url": "https://en.wiktionary.org/wiki/fluctuate",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: fluctus",
+          "url": "https://en.wiktionary.org/wiki/fluctus",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: fluctuo",
+          "url": "https://en.wiktionary.org/wiki/fluctuo",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: fluo",
+          "url": "https://en.wiktionary.org/wiki/fluo",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-fluctuate-q1",
+        "type": "context",
+        "text": "House prices tend to ____ over the year, climbing in spring and falling again in winter.",
+        "options": [
+          {
+            "text": "fluctuate",
+            "correct": true
+          },
+          {
+            "text": "stabilize",
+            "correct": false
+          },
+          {
+            "text": "vanish",
+            "correct": false
+          },
+          {
+            "text": "freeze",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-homeostasis",
+    "headword": "homeostasis",
+    "ipa": "/ˌhoʊ.mi.oʊˈsteɪ.sɪs/",
+    "examTags": [
+      "TBAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "defEn": "the way a living thing keeps its internal conditions steady",
+        "meaningTh": "ภาวะธำรงดุล การรักษาสมดุลภายในร่างกาย",
+        "example": "Sweating helps the body maintain homeostasis on hot days.",
+        "collocations": [
+          "maintain homeostasis",
+          "disrupt homeostasis",
+          "homeostasis of temperature"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "homoios (คล้าย เหมือนเดิม) + stasis (การยืน สภาวะ) = คงสภาวะให้เหมือนเดิม",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "root",
+          "surfaceForm": "homeo-",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "similar, the same"
+        },
+        {
+          "rootId": null,
+          "type": "root",
+          "surfaceForm": "-stasis",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "standing, state"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Ancient Greek",
+          "form": "ὅμοιος",
+          "gloss": "similar, the same",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Ancient Greek",
+          "form": "στάσις",
+          "gloss": "standing, state",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "English",
+          "form": "homeostasis",
+          "gloss": "coined by Walter Bradford Cannon",
+          "period": null,
+          "relation": "compound"
+        }
+      ],
+      "semanticShiftTh": "เป็นศัพท์ที่สร้างขึ้นใหม่จากส่วนคำกรีก เพื่ออธิบายการรักษาสมดุลของร่างกาย",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: homeostasis",
+          "url": "https://en.wiktionary.org/wiki/homeostasis",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-hydrolysis",
+    "headword": "hydrolysis",
+    "ipa": "/haɪˈdɹɑləsəs/",
+    "examTags": [
+      "TBAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "defEn": "the breaking down of a substance by reaction with water",
+        "meaningTh": "ไฮโดรไลซิส การแยกสลายด้วยน้ำ",
+        "example": "Digestion breaks down starch by hydrolysis.",
+        "collocations": [
+          "acid hydrolysis",
+          "hydrolysis reaction",
+          "hydrolysis of starch"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "hydro- (น้ำ) + lysis (การคลายออก) = แยกสลายด้วยน้ำ",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "prefix",
+          "surfaceForm": "hydro-",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "water"
+        },
+        {
+          "rootId": "grc-lysis",
+          "type": "root",
+          "surfaceForm": "-lysis",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "a loosening"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Proto-Indo-European",
+          "form": "*lewh₁-",
+          "gloss": "to cut off, separate, free",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Ancient Greek",
+          "form": "λύσις",
+          "gloss": "a loosening",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "English",
+          "form": "hydrolysis",
+          "gloss": "breaking down with water",
+          "period": null,
+          "relation": "compound"
+        }
+      ],
+      "semanticShiftTh": "lysis จาก \"การคลาย\" ใช้ในเคมีและชีววิทยาหมายถึงการแยกสลาย",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: hydrolysis",
+          "url": "https://en.wiktionary.org/wiki/hydrolysis",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: λύω",
+          "url": "https://en.wiktionary.org/wiki/%CE%BB%CF%8D%CF%89",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: -lysis",
+          "url": "https://en.wiktionary.org/wiki/-lysis",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-hypothesis",
+    "headword": "hypothesis",
+    "ipa": "/haɪˈpɒθɪsɪs/",
+    "examTags": [
+      "TOEFL",
+      "TBAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "defEn": "an idea that can be tested by study or experiment",
+        "meaningTh": "สมมติฐาน",
+        "example": "The team designed an experiment to test their hypothesis.",
+        "collocations": [
+          "test a hypothesis",
+          "support a hypothesis",
+          "working hypothesis"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "hypo- (ใต้) + thesis (การวาง) = สิ่งที่วางไว้เป็นฐาน จึงแปลว่าสมมติฐาน",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "prefix",
+          "surfaceForm": "hypo-",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "below"
+        },
+        {
+          "rootId": "grc-tithenai",
+          "type": "root",
+          "surfaceForm": "-thesis",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "a placing"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Proto-Indo-European",
+          "form": "*dʰeh₁-",
+          "gloss": "to put, place",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Ancient Greek",
+          "form": "ὑπόθεσις",
+          "gloss": "base, basis of an argument, supposition; literally \"a placing under\"",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Late Latin",
+          "form": "hypothesis",
+          "gloss": "hypothesis",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "Middle French",
+          "form": "hypothese",
+          "gloss": "hypothesis",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "English",
+          "form": "hypothesis",
+          "gloss": "a proposition to be tested",
+          "period": "1596",
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "จาก \"สิ่งที่วางไว้ข้างใต้\" เป็นฐานของการให้เหตุผล แล้วเป็นข้อเสนอที่ต้องทดสอบ",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: hypothesis",
+          "url": "https://en.wiktionary.org/wiki/hypothesis",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: τίθημι",
+          "url": "https://en.wiktionary.org/wiki/%CF%84%CE%AF%CE%B8%CE%B7%CE%BC%CE%B9",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-hypothesis-q1",
+        "type": "context",
+        "text": "The experiment was designed to test the ____ that plants grow faster under blue light.",
+        "options": [
+          {
+            "text": "hypothesis",
+            "correct": true
+          },
+          {
+            "text": "equipment",
+            "correct": false
+          },
+          {
+            "text": "applause",
+            "correct": false
+          },
+          {
+            "text": "souvenir",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": "hypotheses",
+    "status": "draft"
+  },
+  {
+    "id": "en-incredulous",
+    "headword": "incredulous",
+    "ipa": "/ɪnˈkɹɛd͡ʒələs/",
+    "examTags": [
+      "CUAAT",
+      "SAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "defEn": "unwilling or unable to believe something",
+        "meaningTh": "ไม่อยากจะเชื่อ สงสัย",
+        "example": "He gave me an incredulous look when I told him the price.",
+        "collocations": [
+          "incredulous look",
+          "incredulous stare",
+          "sound incredulous"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "in- (ไม่) + credere (เชื่อ) = ไม่เชื่อ",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "prefix",
+          "surfaceForm": "in-",
+          "sourceLanguage": "Latin",
+          "meaning": "not"
+        },
+        {
+          "rootId": "la-credere",
+          "type": "root",
+          "surfaceForm": "-cred-",
+          "sourceLanguage": "Latin",
+          "meaning": "to believe"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-ulous",
+          "sourceLanguage": "Latin",
+          "meaning": "adjective ending"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Latin",
+          "form": "crēdō",
+          "gloss": "to believe",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "incrēdulus",
+          "gloss": "unbelieving",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "English",
+          "form": "incredulous",
+          "gloss": "not believing",
+          "period": null,
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "ความหมายแทบไม่เปลี่ยน ใช้กับคนที่ไม่เชื่อ ไม่ใช่กับเรื่องที่ไม่น่าเชื่อ",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: incredulous",
+          "url": "https://en.wiktionary.org/wiki/incredulous",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: credo",
+          "url": "https://en.wiktionary.org/wiki/credo",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-incredulous-q1",
+        "type": "context",
+        "text": "When told that the tiny shop had earned a million dollars, the accountant was ____ and demanded to see the records.",
+        "options": [
+          {
+            "text": "incredulous",
+            "correct": true
+          },
+          {
+            "text": "gullible",
+            "correct": false
+          },
+          {
+            "text": "convinced",
+            "correct": false
+          },
+          {
+            "text": "indifferent",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "id": "en-incredulous-q2",
+        "type": "two-blank",
+        "text": "The scientist's claim was so ____ that even her closest colleagues were ____ and asked to see proof.",
+        "options": [
+          {
+            "text": "outlandish … incredulous",
+            "correct": true
+          },
+          {
+            "text": "plausible … incredulous",
+            "correct": false
+          },
+          {
+            "text": "outlandish … convinced",
+            "correct": false
+          },
+          {
+            "text": "ordinary … satisfied",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-induce",
+    "headword": "induce",
+    "ipa": "/ɪnˈduːs/",
+    "examTags": [
+      "TOEFL",
+      "TBAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "defEn": "to cause something to happen",
+        "meaningTh": "ทำให้เกิด ชักนำ เหนี่ยวนำ",
+        "example": "A moving magnet can induce an electric current in a wire.",
+        "collocations": [
+          "induce sleep",
+          "induce a current",
+          "induce a reaction"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "in- (เข้าไป) + ducere (นำ) = นำเข้าไปสู่ จึงแปลว่าชักนำให้เกิด",
+      "morphemes": [
+        {
+          "rootId": "la-in",
+          "type": "prefix",
+          "surfaceForm": "in-",
+          "sourceLanguage": "Latin",
+          "meaning": "into, in"
+        },
+        {
+          "rootId": null,
+          "type": "root",
+          "surfaceForm": "-duce",
+          "sourceLanguage": "Latin",
+          "meaning": "to lead"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Proto-Indo-European",
+          "form": "*dewk-",
+          "gloss": "root behind Latin ducere",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "dūcō",
+          "gloss": "lead, conduct",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "indūcere",
+          "gloss": "lead in, bring in, introduce",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Middle English",
+          "form": "enducen",
+          "gloss": "to induce",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "English",
+          "form": "induce",
+          "gloss": "to bring about",
+          "period": null,
+          "relation": "inherited"
+        }
+      ],
+      "semanticShiftTh": "จาก \"นำเข้าไป\" เป็นการทำให้ผลหรือสภาวะเกิดขึ้น",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: induce",
+          "url": "https://en.wiktionary.org/wiki/induce",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: in",
+          "url": "https://en.wiktionary.org/wiki/in",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-induce-q1",
+        "type": "context",
+        "text": "The warm milk and soft music were meant to ____ sleep, and within minutes the baby was dreaming.",
+        "options": [
+          {
+            "text": "induce",
+            "correct": true
+          },
+          {
+            "text": "interrupt",
+            "correct": false
+          },
+          {
+            "text": "forbid",
+            "correct": false
+          },
+          {
+            "text": "measure",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-infer",
+    "headword": "infer",
+    "ipa": "/ɪnˈfɝ/",
+    "examTags": [
+      "SAT",
+      "TOEFL"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "defEn": "to work out something from evidence rather than from a direct statement",
+        "meaningTh": "อนุมาน สรุปจากหลักฐาน",
+        "example": "From the wet umbrellas, we can infer that it is raining outside.",
+        "collocations": [
+          "infer from",
+          "infer a meaning",
+          "reasonably infer"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "in- (เข้าไปใน) + ferre (แบก นำ) = นำข้อสรุปเข้ามาจากหลักฐาน",
+      "morphemes": [
+        {
+          "rootId": "la-in",
+          "type": "prefix",
+          "surfaceForm": "in-",
+          "sourceLanguage": "Latin",
+          "meaning": "into, in"
+        },
+        {
+          "rootId": null,
+          "type": "root",
+          "surfaceForm": "-fer",
+          "sourceLanguage": "Latin",
+          "meaning": "to bear, carry"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Proto-Indo-European",
+          "form": "*bʰer-",
+          "gloss": "to bear, carry",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "ferō",
+          "gloss": "bear, carry",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "inferō",
+          "gloss": "literally \"carry forward, bear in\"",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "English",
+          "form": "infer",
+          "gloss": "to conclude from a premise",
+          "period": null,
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "จากการ \"แบกเข้าไป\" ทางกายภาพ เป็นอุปมาของการนำข้อสรุปมาจากข้อมูล",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: infer",
+          "url": "https://en.wiktionary.org/wiki/infer",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: in",
+          "url": "https://en.wiktionary.org/wiki/in",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-infer-q1",
+        "type": "context",
+        "text": "The author never says when the letter was written, but readers can ____ the date from the events it mentions.",
+        "options": [
+          {
+            "text": "infer",
+            "correct": true
+          },
+          {
+            "text": "forget",
+            "correct": false
+          },
+          {
+            "text": "invent",
+            "correct": false
+          },
+          {
+            "text": "erase",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-influence",
+    "headword": "influence",
+    "ipa": "/ˈɪn.flu.əns/",
+    "examTags": [
+      "IELTS",
+      "TOEFL"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "defEn": "the power to affect someone or something",
+        "meaningTh": "อิทธิพล",
+        "example": "Parents have a strong influence on their children.",
+        "collocations": [
+          "strong influence",
+          "influence on",
+          "under the influence of"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "in- (เข้าไป) + fluere (ไหล) = ไหลเข้าไป จึงแปลว่ามีผลต่อ",
+      "morphemes": [
+        {
+          "rootId": "la-in",
+          "type": "prefix",
+          "surfaceForm": "in-",
+          "sourceLanguage": "Latin",
+          "meaning": "into, in"
+        },
+        {
+          "rootId": "la-fluere",
+          "type": "root",
+          "surfaceForm": "-flu-",
+          "sourceLanguage": "Latin",
+          "meaning": "to flow"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-ence",
+          "sourceLanguage": "Latin",
+          "meaning": "noun ending"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Latin",
+          "form": "fluō",
+          "gloss": "to flow",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "īnfluō",
+          "gloss": "to flow in",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Latin",
+          "form": "īnfluentia",
+          "gloss": "a flowing in",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Old French",
+          "form": "influence",
+          "gloss": "influence",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "Middle English",
+          "form": "influence",
+          "gloss": "influence",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "English",
+          "form": "influence",
+          "gloss": "power to affect",
+          "period": null,
+          "relation": "inherited"
+        }
+      ],
+      "semanticShiftTh": "จากการ \"ไหลเข้าไป\" เป็นอุปมาของพลังที่ส่งผลต่อผู้อื่น",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: influence",
+          "url": "https://en.wiktionary.org/wiki/influence",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: influo",
+          "url": "https://en.wiktionary.org/wiki/influo",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: influentia",
+          "url": "https://en.wiktionary.org/wiki/influentia",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: in",
+          "url": "https://en.wiktionary.org/wiki/in",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: fluo",
+          "url": "https://en.wiktionary.org/wiki/fluo",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-influence-q1",
+        "type": "context",
+        "text": "Teachers can have a lasting ____ on the way their students see the world.",
+        "options": [
+          {
+            "text": "influence",
+            "correct": true
+          },
+          {
+            "text": "furniture",
+            "correct": false
+          },
+          {
+            "text": "alphabet",
+            "correct": false
+          },
+          {
+            "text": "receipt",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-inhibit",
+    "headword": "inhibit",
+    "ipa": "/ɪnˈhɪbɪt/",
+    "examTags": [
+      "TOEFL",
+      "TBAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "defEn": "to slow down or prevent a process",
+        "meaningTh": "ยับยั้ง",
+        "example": "Low temperatures inhibit the growth of bacteria.",
+        "collocations": [
+          "inhibit growth",
+          "inhibit an enzyme",
+          "strongly inhibit"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "in- + habere (ถือ จับไว้) = จับรั้งไว้ จึงแปลว่ายับยั้ง",
+      "morphemes": [
+        {
+          "rootId": "la-in",
+          "type": "prefix",
+          "surfaceForm": "in-",
+          "sourceLanguage": "Latin",
+          "meaning": "in"
+        },
+        {
+          "rootId": null,
+          "type": "root",
+          "surfaceForm": "-hibit",
+          "sourceLanguage": "Latin",
+          "meaning": "to have, hold"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Latin",
+          "form": "habeō",
+          "gloss": "to have, hold, keep",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "inhibeō",
+          "gloss": "to hold in, check, restrain",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Latin",
+          "form": "inhibitus",
+          "gloss": "held in, restrained",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "English",
+          "form": "inhibit",
+          "gloss": "to restrain or slow",
+          "period": null,
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "จาก \"รั้งไว้\" ใช้มากในวิทยาศาสตร์กับการยับยั้งกระบวนการ",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: inhibit",
+          "url": "https://en.wiktionary.org/wiki/inhibit",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: in",
+          "url": "https://en.wiktionary.org/wiki/in",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-inhibit-q1",
+        "type": "context",
+        "text": "Salt can ____ the growth of mould, which is why it has long been used to keep food fresh.",
+        "options": [
+          {
+            "text": "inhibit",
+            "correct": true
+          },
+          {
+            "text": "accelerate",
+            "correct": false
+          },
+          {
+            "text": "encourage",
+            "correct": false
+          },
+          {
+            "text": "nourish",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-intervene",
+    "headword": "intervene",
+    "ipa": "/ˌɪntɚˈvin/",
+    "examTags": [
+      "IELTS",
+      "SAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "defEn": "to become involved in a situation in order to change it",
+        "meaningTh": "เข้าแทรกแซง เข้าไปช่วยแก้ไข",
+        "example": "The government decided to intervene when prices rose too quickly.",
+        "collocations": [
+          "intervene in a dispute",
+          "government intervenes",
+          "intervene directly"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "inter- (ระหว่าง) + venire (มา) = เข้ามาอยู่ระหว่างกลาง",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "prefix",
+          "surfaceForm": "inter-",
+          "sourceLanguage": "Latin",
+          "meaning": "between"
+        },
+        {
+          "rootId": null,
+          "type": "root",
+          "surfaceForm": "-vene",
+          "sourceLanguage": "Latin",
+          "meaning": "to come"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Proto-Indo-European",
+          "form": "*gʷem-",
+          "gloss": "root behind Latin venire",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "interveniō",
+          "gloss": "come between",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "English",
+          "form": "intervene",
+          "gloss": "to step in",
+          "period": null,
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "จาก \"มาอยู่ระหว่าง\" เป็นการเข้าไปมีส่วนเพื่อเปลี่ยนสถานการณ์",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: intervene",
+          "url": "https://en.wiktionary.org/wiki/intervene",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-intervene-q1",
+        "type": "context",
+        "text": "When the argument turned violent, a passer-by chose to ____ and separated the two men.",
+        "options": [
+          {
+            "text": "intervene",
+            "correct": true
+          },
+          {
+            "text": "applaud",
+            "correct": false
+          },
+          {
+            "text": "withdraw",
+            "correct": false
+          },
+          {
+            "text": "oversleep",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-isotope",
+    "headword": "isotope",
+    "ipa": "/ˈaɪ.sə.toʊp/",
+    "examTags": [
+      "TBAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "defEn": "a form of an element with the same number of protons but a different number of neutrons",
+        "meaningTh": "ไอโซโทป",
+        "example": "Carbon-14 is a radioactive isotope of carbon.",
+        "collocations": [
+          "radioactive isotope",
+          "stable isotope",
+          "isotope of carbon"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "iso- (เท่ากัน) + topos (ที่) = อยู่ที่เดียวกันในตารางธาตุ",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "root",
+          "surfaceForm": "iso-",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "equal"
+        },
+        {
+          "rootId": null,
+          "type": "root",
+          "surfaceForm": "-tope",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "place"
+        }
+      ],
+      "journey": [
+        {
+          "language": "English",
+          "form": "isotope",
+          "gloss": "equal place: isotopes share one place in the periodic table; coined by Margaret Todd",
+          "period": "1909",
+          "relation": "compound"
+        }
+      ],
+      "semanticShiftTh": "ชื่อมาจากการที่ไอโซโทปของธาตุเดียวกันอยู่ช่องเดียวกันในตารางธาตุ",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: isotope",
+          "url": "https://en.wiktionary.org/wiki/isotope",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [],
     "mnemonicTh": null,
     "irregularPlural": null,
     "status": "draft"
@@ -584,6 +4413,1244 @@
         }
       ]
     },
+    "questions": [
+      {
+        "id": "en-loquacious-q1",
+        "type": "context",
+        "text": "Our ____ guide talked without pause for the whole journey, barely stopping to breathe.",
+        "options": [
+          {
+            "text": "loquacious",
+            "correct": true
+          },
+          {
+            "text": "taciturn",
+            "correct": false
+          },
+          {
+            "text": "silent",
+            "correct": false
+          },
+          {
+            "text": "reserved",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "id": "en-loquacious-q2",
+        "type": "two-blank",
+        "text": "Normally ____, Dana became unusually ____ at dinner and did not say a single word.",
+        "options": [
+          {
+            "text": "loquacious … quiet",
+            "correct": true
+          },
+          {
+            "text": "taciturn … quiet",
+            "correct": false
+          },
+          {
+            "text": "loquacious … chatty",
+            "correct": false
+          },
+          {
+            "text": "shy … talkative",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-magnanimous",
+    "headword": "magnanimous",
+    "ipa": "/mæɡˈnæn.ɪ.məs/",
+    "examTags": [
+      "CUAAT",
+      "SAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "defEn": "generous and forgiving, especially toward a rival",
+        "meaningTh": "ใจกว้าง มีน้ำใจให้อภัย",
+        "example": "In a magnanimous gesture, the winner praised her opponent.",
+        "collocations": [
+          "magnanimous gesture",
+          "magnanimous in victory",
+          "magnanimous offer"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "magnus (ใหญ่) + animus (ใจ) = ใจใหญ่ จึงแปลว่าใจกว้าง",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "root",
+          "surfaceForm": "magn-",
+          "sourceLanguage": "Latin",
+          "meaning": "great"
+        },
+        {
+          "rootId": "la-animus",
+          "type": "root",
+          "surfaceForm": "-anim-",
+          "sourceLanguage": "Latin",
+          "meaning": "soul, mind"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-ous",
+          "sourceLanguage": "Latin",
+          "meaning": "adjective ending"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Latin",
+          "form": "animus",
+          "gloss": "soul, mind",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "magnanimus",
+          "gloss": "great-minded",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "English",
+          "form": "magnanimous",
+          "gloss": "generous in spirit",
+          "period": null,
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "จาก \"มีจิตใจยิ่งใหญ่\" เน้นไปที่ความใจกว้างและการให้อภัย",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: magnanimous",
+          "url": "https://en.wiktionary.org/wiki/magnanimous",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: animus",
+          "url": "https://en.wiktionary.org/wiki/animus",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-magnanimous-q1",
+        "type": "context",
+        "text": "The champion was ____ in victory, helping her defeated rival to his feet and praising his courage.",
+        "options": [
+          {
+            "text": "magnanimous",
+            "correct": true
+          },
+          {
+            "text": "vindictive",
+            "correct": false
+          },
+          {
+            "text": "petty",
+            "correct": false
+          },
+          {
+            "text": "resentful",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "id": "en-magnanimous-q2",
+        "type": "two-blank",
+        "text": "Although he had every reason to be ____, the former prisoner was ____ and forgave his jailers.",
+        "options": [
+          {
+            "text": "bitter … magnanimous",
+            "correct": true
+          },
+          {
+            "text": "grateful … magnanimous",
+            "correct": false
+          },
+          {
+            "text": "bitter … vengeful",
+            "correct": false
+          },
+          {
+            "text": "cheerful … resentful",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-mitochondrion",
+    "headword": "mitochondrion",
+    "ipa": "/ˌmaɪtəˈkɑndɹiən/",
+    "examTags": [
+      "TBAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "defEn": "a part of a cell that releases energy through respiration",
+        "meaningTh": "ไมโทคอนเดรียน ออร์แกเนลล์ที่สร้างพลังงานให้เซลล์",
+        "example": "Each mitochondrion releases energy that the cell can use.",
+        "collocations": [
+          "mitochondrion membrane",
+          "damaged mitochondrion",
+          "inside the mitochondrion"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "mitos (เส้นด้าย) + chondrion (เม็ดเล็กๆ) = เม็ดคล้ายเส้นด้าย ตั้งชื่อตามรูปร่าง",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "root",
+          "surfaceForm": "mito-",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "thread"
+        },
+        {
+          "rootId": null,
+          "type": "root",
+          "surfaceForm": "-chondrion",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "small grain"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Ancient Greek",
+          "form": "μίτος",
+          "gloss": "thread",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Ancient Greek",
+          "form": "χονδρίον",
+          "gloss": "diminutive of chondros, \"grain, morsel\"",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "German",
+          "form": "Mitochondrium",
+          "gloss": "coined by Carl Benda",
+          "period": "1898",
+          "relation": "compound"
+        },
+        {
+          "language": "English",
+          "form": "mitochondrion",
+          "gloss": "energy-releasing organelle",
+          "period": null,
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "ชื่อบอกรูปร่าง (เส้นด้ายกับเม็ด) ไม่ได้บอกหน้าที่ของออร์แกเนลล์",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: mitochondrion",
+          "url": "https://en.wiktionary.org/wiki/mitochondrion",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [],
+    "mnemonicTh": null,
+    "irregularPlural": "mitochondria",
+    "status": "draft"
+  },
+  {
+    "id": "en-nucleus",
+    "headword": "nucleus",
+    "ipa": "/ˈnuː.kli.əs/",
+    "examTags": [
+      "TBAT",
+      "TOEFL"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "defEn": "the central part of an atom, or the part of a cell that holds its DNA",
+        "meaningTh": "นิวเคลียส แกนกลางของอะตอมหรือเซลล์",
+        "example": "The nucleus of an atom contains protons and neutrons.",
+        "collocations": [
+          "atomic nucleus",
+          "cell nucleus",
+          "nucleus of an atom"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "nucleus ในละตินแปลว่า \"เมล็ดใน แก่น\" จึงใช้เรียกส่วนกลาง คำนี้ไม่ควรแยกส่วนในภาษาอังกฤษ",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "root",
+          "surfaceForm": "nucleus",
+          "sourceLanguage": "Latin",
+          "meaning": "kernel, core"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Latin",
+          "form": "nucleus",
+          "gloss": "kernel, core",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "English",
+          "form": "nucleus",
+          "gloss": "head of a comet; kernel of a seed; later the centre of an atom",
+          "period": "1704",
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "จากแก่นของเมล็ด เป็นอุปมาของส่วนกลางของดาวหาง อะตอม และเซลล์",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: nucleus",
+          "url": "https://en.wiktionary.org/wiki/nucleus",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [],
+    "mnemonicTh": null,
+    "irregularPlural": "nuclei",
+    "status": "draft"
+  },
+  {
+    "id": "en-obsequious",
+    "headword": "obsequious",
+    "ipa": "/əbˈsiːkwi.əs/",
+    "examTags": [
+      "CUAAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "defEn": "too eager to please or obey someone important",
+        "meaningTh": "ประจบสอพลอ นอบน้อมเกินงาม",
+        "example": "The obsequious waiter bowed every time the rich guest spoke.",
+        "collocations": [
+          "obsequious manner",
+          "obsequious servant",
+          "obsequious praise"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "ob- (ไปทาง) + sequi (ตาม) = คอยตามใจ จึงแปลว่าประจบ",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "prefix",
+          "surfaceForm": "ob-",
+          "sourceLanguage": "Latin",
+          "meaning": "towards"
+        },
+        {
+          "rootId": "la-sequi",
+          "type": "root",
+          "surfaceForm": "-sequ-",
+          "sourceLanguage": "Latin",
+          "meaning": "to follow"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-ious",
+          "sourceLanguage": "Latin",
+          "meaning": "adjective ending"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Proto-Indo-European",
+          "form": "*sekʷ-",
+          "gloss": "to follow",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "obsequor",
+          "gloss": "comply with, yield to",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Latin",
+          "form": "obsequium",
+          "gloss": "compliance",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Latin",
+          "form": "obsequiōsus",
+          "gloss": "complaisant, obsequious",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Middle English",
+          "form": "obsequyous",
+          "gloss": "obsequious",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "English",
+          "form": "obsequious",
+          "gloss": "servile, fawning",
+          "period": null,
+          "relation": "inherited"
+        }
+      ],
+      "semanticShiftTh": "จาก \"ยอมตาม\" ความหมายแย่ลงเป็น \"ประจบสอพลอ\"",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: obsequious",
+          "url": "https://en.wiktionary.org/wiki/obsequious",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: sequor",
+          "url": "https://en.wiktionary.org/wiki/sequor",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-obsequious-q1",
+        "type": "context",
+        "text": "The manager distrusted ____ employees who praised his every word, preferring those who dared to disagree.",
+        "options": [
+          {
+            "text": "obsequious",
+            "correct": true
+          },
+          {
+            "text": "defiant",
+            "correct": false
+          },
+          {
+            "text": "blunt",
+            "correct": false
+          },
+          {
+            "text": "independent",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "id": "en-obsequious-q2",
+        "type": "two-blank",
+        "text": "Because the director could not bear ____, he surrounded himself with ____ assistants who never questioned him.",
+        "options": [
+          {
+            "text": "criticism … obsequious",
+            "correct": true
+          },
+          {
+            "text": "flattery … obsequious",
+            "correct": false
+          },
+          {
+            "text": "criticism … defiant",
+            "correct": false
+          },
+          {
+            "text": "praise … outspoken",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-perspective",
+    "headword": "perspective",
+    "ipa": "/pɚˈspɛk.tɪv/",
+    "examTags": [
+      "TOEFL",
+      "IELTS"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "defEn": "a particular way of thinking about something",
+        "meaningTh": "มุมมอง",
+        "example": "Living abroad gave him a new perspective on his own culture.",
+        "collocations": [
+          "different perspective",
+          "from my perspective",
+          "historical perspective"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "per- (ทะลุ) + specere (มอง) = มองทะลุ จึงเป็นมุมมอง",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "prefix",
+          "surfaceForm": "per-",
+          "sourceLanguage": "Latin",
+          "meaning": "through"
+        },
+        {
+          "rootId": "la-specere",
+          "type": "root",
+          "surfaceForm": "-spect-",
+          "sourceLanguage": "Latin",
+          "meaning": "to look at"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-ive",
+          "sourceLanguage": "Latin",
+          "meaning": "adjective/noun ending"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Proto-Indo-European",
+          "form": "*speḱ-",
+          "gloss": "root behind Latin specere",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "perspicere",
+          "gloss": "to inspect, look through",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Latin",
+          "form": "perspectivus",
+          "gloss": "of sight, optical",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Medieval Latin",
+          "form": "perspectiva",
+          "gloss": "science of optics",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Middle English",
+          "form": "perspective",
+          "gloss": "perspective",
+          "period": "1381",
+          "relation": "borrowed"
+        },
+        {
+          "language": "English",
+          "form": "perspective",
+          "gloss": "a point of view",
+          "period": null,
+          "relation": "inherited"
+        }
+      ],
+      "semanticShiftTh": "จากวิชาว่าด้วยการมองเห็น เป็นอุปมาของวิธีมองเรื่องต่างๆ",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: perspective",
+          "url": "https://en.wiktionary.org/wiki/perspective",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: conspicuous",
+          "url": "https://en.wiktionary.org/wiki/conspicuous",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-perspective-q1",
+        "type": "context",
+        "text": "Reading the diary of an ordinary soldier offers a fresh ____ on a war usually described by generals.",
+        "options": [
+          {
+            "text": "perspective",
+            "correct": true
+          },
+          {
+            "text": "weapon",
+            "correct": false
+          },
+          {
+            "text": "delay",
+            "correct": false
+          },
+          {
+            "text": "border",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-photosynthesis",
+    "headword": "photosynthesis",
+    "ipa": "/ˌfoʊ.toʊˈsɪn.θə.sɪs/",
+    "examTags": [
+      "TBAT",
+      "TOEFL"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "defEn": "the process by which plants use light to make food from water and carbon dioxide",
+        "meaningTh": "การสังเคราะห์ด้วยแสง",
+        "example": "During photosynthesis, green plants release oxygen.",
+        "collocations": [
+          "rate of photosynthesis",
+          "during photosynthesis",
+          "photosynthesis requires light"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "photo- (แสง) + synthesis (การประกอบเข้าด้วยกัน) = สร้างสารโดยใช้แสง",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "prefix",
+          "surfaceForm": "photo-",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "light"
+        },
+        {
+          "rootId": "grc-syn",
+          "type": "prefix",
+          "surfaceForm": "syn-",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "together"
+        },
+        {
+          "rootId": "grc-tithenai",
+          "type": "root",
+          "surfaceForm": "-thesis",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "a placing"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Ancient Greek",
+          "form": "φῶς",
+          "gloss": "light",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Ancient Greek",
+          "form": "σύνθεσις",
+          "gloss": "a putting together; composition",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Latin",
+          "form": "synthesis",
+          "gloss": "composition",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "English",
+          "form": "photosynthesis",
+          "gloss": "making food with light",
+          "period": null,
+          "relation": "compound"
+        }
+      ],
+      "semanticShiftTh": "เป็นศัพท์วิทยาศาสตร์ที่ประกอบขึ้นในภาษาอังกฤษจากส่วนคำที่มีรากกรีก",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: photosynthesis",
+          "url": "https://en.wiktionary.org/wiki/photosynthesis",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: photo-",
+          "url": "https://en.wiktionary.org/wiki/photo-",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: synthesis",
+          "url": "https://en.wiktionary.org/wiki/synthesis",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: σύν",
+          "url": "https://en.wiktionary.org/wiki/%CF%83%CF%8D%CE%BD",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: τίθημι",
+          "url": "https://en.wiktionary.org/wiki/%CF%84%CE%AF%CE%B8%CE%B7%CE%BC%CE%B9",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-precede",
+    "headword": "precede",
+    "ipa": "/pɹɪˈsid/",
+    "examTags": [
+      "TOEFL",
+      "SAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "defEn": "to come or happen before something",
+        "meaningTh": "เกิดขึ้นก่อน มาก่อน",
+        "example": "Dark clouds usually precede a storm.",
+        "collocations": [
+          "precede an event",
+          "immediately precede",
+          "precede the main course"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "prae- (ก่อน) + cedere (ไป) = ไปก่อน",
+      "morphemes": [
+        {
+          "rootId": "la-prae",
+          "type": "prefix",
+          "surfaceForm": "pre-",
+          "sourceLanguage": "Latin",
+          "meaning": "before"
+        },
+        {
+          "rootId": "la-cedere",
+          "type": "root",
+          "surfaceForm": "-cede",
+          "sourceLanguage": "Latin",
+          "meaning": "to go, yield"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Latin",
+          "form": "praecēdō",
+          "gloss": "to go before",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Middle French",
+          "form": "précéder",
+          "gloss": "to precede",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "English",
+          "form": "precede",
+          "gloss": "to come before",
+          "period": null,
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "จาก \"เดินนำหน้า\" กว้างขึ้นเป็น \"เกิดก่อนในลำดับเวลา\"",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: precede",
+          "url": "https://en.wiktionary.org/wiki/precede",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: praecedo",
+          "url": "https://en.wiktionary.org/wiki/praecedo",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: prae-",
+          "url": "https://en.wiktionary.org/wiki/prae-",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: cedo",
+          "url": "https://en.wiktionary.org/wiki/cedo",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-precede-q1",
+        "type": "context",
+        "text": "A short introduction will ____ the main lecture, so latecomers should miss nothing important.",
+        "options": [
+          {
+            "text": "precede",
+            "correct": true
+          },
+          {
+            "text": "replace",
+            "correct": false
+          },
+          {
+            "text": "follow",
+            "correct": false
+          },
+          {
+            "text": "cancel",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-predict",
+    "headword": "predict",
+    "ipa": "/pɹɪˈdɪkt/",
+    "examTags": [
+      "TOEFL",
+      "IELTS"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "defEn": "to say what will happen in the future",
+        "meaningTh": "ทำนาย คาดการณ์",
+        "example": "Scientists can predict the path of a storm several days early.",
+        "collocations": [
+          "predict the future",
+          "accurately predict",
+          "predict an outcome"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "prae- (ก่อน) + dicere (พูด) = พูดไว้ก่อน จึงแปลว่าทำนาย",
+      "morphemes": [
+        {
+          "rootId": "la-prae",
+          "type": "prefix",
+          "surfaceForm": "pre-",
+          "sourceLanguage": "Latin",
+          "meaning": "before"
+        },
+        {
+          "rootId": "la-dicere",
+          "type": "root",
+          "surfaceForm": "-dict",
+          "sourceLanguage": "Latin",
+          "meaning": "to say"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Proto-Indo-European",
+          "form": "*deyḱ-",
+          "gloss": "root behind Latin dicere",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "dīcō",
+          "gloss": "to say",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "praedīcō",
+          "gloss": "to mention beforehand",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "English",
+          "form": "predict",
+          "gloss": "to foretell",
+          "period": "early 17th century",
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "จาก \"กล่าวไว้ล่วงหน้า\" เป็น \"บอกสิ่งที่จะเกิดขึ้น\"",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: predict",
+          "url": "https://en.wiktionary.org/wiki/predict",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: prae-",
+          "url": "https://en.wiktionary.org/wiki/prae-",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: dico",
+          "url": "https://en.wiktionary.org/wiki/dico",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-predict-q1",
+        "type": "context",
+        "text": "Economists ____ a sharp rise in prices next year, though they admit that nobody can be certain.",
+        "options": [
+          {
+            "text": "predict",
+            "correct": true
+          },
+          {
+            "text": "remember",
+            "correct": false
+          },
+          {
+            "text": "regret",
+            "correct": false
+          },
+          {
+            "text": "prohibit",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-provoke",
+    "headword": "provoke",
+    "ipa": "/pɹəˈvoʊk/",
+    "examTags": [
+      "SAT",
+      "IELTS"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "defEn": "to cause a strong reaction, often anger",
+        "meaningTh": "ยั่วยุ กระตุ้นให้เกิดปฏิกิริยา",
+        "example": "His rude comments were designed to provoke an argument.",
+        "collocations": [
+          "provoke a reaction",
+          "provoke anger",
+          "provoke debate"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "pro- (ข้างหน้า) + vocare (เรียก) = เรียกออกมา จึงแปลว่ากระตุ้นหรือยั่วยุ",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "prefix",
+          "surfaceForm": "pro-",
+          "sourceLanguage": "Latin",
+          "meaning": "in front of, for"
+        },
+        {
+          "rootId": "la-vocare",
+          "type": "root",
+          "surfaceForm": "-voke",
+          "sourceLanguage": "Latin",
+          "meaning": "to call"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Proto-Indo-European",
+          "form": "*wekʷ-",
+          "gloss": "root behind Latin vocare",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "prōvocāre",
+          "gloss": "to call forth",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Middle French",
+          "form": "provoquer",
+          "gloss": "to provoke",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "English",
+          "form": "provoke",
+          "gloss": "to cause a reaction",
+          "period": null,
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "จาก \"เรียกให้ออกมา\" เป็นการกระตุ้นอารมณ์หรือปฏิกิริยา",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: provoke",
+          "url": "https://en.wiktionary.org/wiki/provoke",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: voco",
+          "url": "https://en.wiktionary.org/wiki/voco",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-provoke-q1",
+        "type": "context",
+        "text": "Hoping to ____ a lively debate, the teacher opened class with a claim that nobody could agree on.",
+        "options": [
+          {
+            "text": "provoke",
+            "correct": true
+          },
+          {
+            "text": "prevent",
+            "correct": false
+          },
+          {
+            "text": "silence",
+            "correct": false
+          },
+          {
+            "text": "avoid",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-soliloquy",
+    "headword": "soliloquy",
+    "ipa": "/səˈlɪləkwi/",
+    "examTags": [
+      "CUAAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "defEn": "a speech in a play in which a character speaks thoughts aloud while alone",
+        "meaningTh": "บทพูดคนเดียวของตัวละคร",
+        "example": "In a famous soliloquy, Hamlet wonders whether to live or die.",
+        "collocations": [
+          "deliver a soliloquy",
+          "famous soliloquy",
+          "dramatic soliloquy"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "solus (คนเดียว) + loqui (พูด) = พูดคนเดียว",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "root",
+          "surfaceForm": "soli-",
+          "sourceLanguage": "Latin",
+          "meaning": "only, sole"
+        },
+        {
+          "rootId": "la-loqui",
+          "type": "root",
+          "surfaceForm": "-loqu-",
+          "sourceLanguage": "Latin",
+          "meaning": "to speak"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-y",
+          "sourceLanguage": "Latin",
+          "meaning": "noun ending"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Latin",
+          "form": "loquor",
+          "gloss": "to speak",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Late Latin",
+          "form": "sōliloquium",
+          "gloss": "used in a title by St. Augustine of Hippo",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "English",
+          "form": "soliloquy",
+          "gloss": "a speech made alone",
+          "period": "c. 1595-1605",
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "จากการพูดกับตัวเอง แคบลงเป็นศัพท์การละคร",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: soliloquy",
+          "url": "https://en.wiktionary.org/wiki/soliloquy",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-soliloquy-q1",
+        "type": "context",
+        "text": "Alone on the stage, the prince reveals his secret doubts to the audience in a moving ____.",
+        "options": [
+          {
+            "text": "soliloquy",
+            "correct": true
+          },
+          {
+            "text": "dialogue",
+            "correct": false
+          },
+          {
+            "text": "costume",
+            "correct": false
+          },
+          {
+            "text": "rehearsal",
+            "correct": false
+          }
+        ]
+      }
+    ],
     "mnemonicTh": null,
     "irregularPlural": null,
     "status": "draft"
@@ -752,6 +5819,512 @@
         }
       ]
     },
+    "questions": [
+      {
+        "id": "en-substantial-q1",
+        "type": "context",
+        "text": "The charity received a ____ amount of money, enough to build three new schools.",
+        "options": [
+          {
+            "text": "substantial",
+            "correct": true
+          },
+          {
+            "text": "tiny",
+            "correct": false
+          },
+          {
+            "text": "trivial",
+            "correct": false
+          },
+          {
+            "text": "negative",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-superfluous",
+    "headword": "superfluous",
+    "ipa": "/suˈpɝflu.əs/",
+    "examTags": [
+      "SAT",
+      "CUAAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "defEn": "more than is needed; unnecessary",
+        "meaningTh": "เกินความจำเป็น",
+        "example": "The editor removed every superfluous word from the essay.",
+        "collocations": [
+          "superfluous detail",
+          "superfluous information",
+          "seem superfluous"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "super- (เหนือ เกิน) + fluere (ไหล) = ไหลล้น จึงแปลว่าเกินจำเป็น",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "prefix",
+          "surfaceForm": "super-",
+          "sourceLanguage": "Latin",
+          "meaning": "above, over"
+        },
+        {
+          "rootId": "la-fluere",
+          "type": "root",
+          "surfaceForm": "-flu-",
+          "sourceLanguage": "Latin",
+          "meaning": "to flow"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-ous",
+          "sourceLanguage": "Latin",
+          "meaning": "adjective ending"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Latin",
+          "form": "fluō",
+          "gloss": "flow",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "superfluō",
+          "gloss": "overflow",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Latin",
+          "form": "superfluus",
+          "gloss": "superfluous",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Middle English",
+          "form": "superfluous",
+          "gloss": "superfluous",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "English",
+          "form": "superfluous",
+          "gloss": "more than enough",
+          "period": null,
+          "relation": "inherited"
+        }
+      ],
+      "semanticShiftTh": "จากน้ำที่ \"ไหลล้น\" เป็นอุปมาของสิ่งที่มีมากเกินไป",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: superfluous",
+          "url": "https://en.wiktionary.org/wiki/superfluous",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: fluo",
+          "url": "https://en.wiktionary.org/wiki/fluo",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-superfluous-q1",
+        "type": "context",
+        "text": "The instructions were already perfectly clear, so the extra page of explanation was ____.",
+        "options": [
+          {
+            "text": "superfluous",
+            "correct": true
+          },
+          {
+            "text": "essential",
+            "correct": false
+          },
+          {
+            "text": "urgent",
+            "correct": false
+          },
+          {
+            "text": "missing",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-symbiosis",
+    "headword": "symbiosis",
+    "ipa": "/sɪmbaɪˈoʊsɪs/",
+    "examTags": [
+      "TBAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "noun",
+        "defEn": "a close, long-term relationship between two different living things",
+        "meaningTh": "ภาวะพึ่งพาอาศัย การอยู่ร่วมกันของสิ่งมีชีวิต",
+        "example": "Bees and flowers are often used to explain symbiosis.",
+        "collocations": [
+          "live in symbiosis",
+          "symbiosis between",
+          "example of symbiosis"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "syn- (ด้วยกัน) + bios (ชีวิต) = ใช้ชีวิตอยู่ร่วมกัน",
+      "morphemes": [
+        {
+          "rootId": "grc-syn",
+          "type": "prefix",
+          "surfaceForm": "sym-",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "together"
+        },
+        {
+          "rootId": null,
+          "type": "root",
+          "surfaceForm": "-bio-",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "life"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-sis",
+          "sourceLanguage": "Ancient Greek",
+          "meaning": "noun ending"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Proto-Indo-European",
+          "form": "*gʷeyh₃-",
+          "gloss": "to live",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Ancient Greek",
+          "form": "συμβιόω",
+          "gloss": "to live together",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Ancient Greek",
+          "form": "συμβίωσις",
+          "gloss": "living together",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "English",
+          "form": "symbiosis",
+          "gloss": "close biological association",
+          "period": null,
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "จาก \"อยู่ด้วยกัน\" ทั่วไป แคบลงเป็นศัพท์ชีววิทยา",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: symbiosis",
+          "url": "https://en.wiktionary.org/wiki/symbiosis",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: βίος",
+          "url": "https://en.wiktionary.org/wiki/%CE%B2%CE%AF%CE%BF%CF%82",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: συμβίωσις",
+          "url": "https://en.wiktionary.org/wiki/%CF%83%CF%85%CE%BC%CE%B2%CE%AF%CF%89%CF%83%CE%B9%CF%82",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: σύν",
+          "url": "https://en.wiktionary.org/wiki/%CF%83%CF%8D%CE%BD",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [],
+    "mnemonicTh": null,
+    "irregularPlural": "symbioses",
+    "status": "draft"
+  },
+  {
+    "id": "en-transport",
+    "headword": "transport",
+    "ipa": "/tɹænsˈpɔɹt/",
+    "examTags": [
+      "IELTS",
+      "TBAT"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "verb",
+        "defEn": "to move people or things from one place to another",
+        "meaningTh": "ขนส่ง ลำเลียง",
+        "example": "Red blood cells transport oxygen around the body.",
+        "collocations": [
+          "transport goods",
+          "transport oxygen",
+          "public transport"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "trans- (ข้าม) + portare (แบก) = แบกข้ามไป จึงแปลว่าขนส่ง",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "prefix",
+          "surfaceForm": "trans-",
+          "sourceLanguage": "Latin",
+          "meaning": "across, over"
+        },
+        {
+          "rootId": null,
+          "type": "root",
+          "surfaceForm": "-port",
+          "sourceLanguage": "Latin",
+          "meaning": "to carry"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Latin",
+          "form": "portō",
+          "gloss": "to bear, carry, convey, take",
+          "period": null,
+          "relation": "derived"
+        },
+        {
+          "language": "Latin",
+          "form": "trānsportāre",
+          "gloss": "to carry over, take across",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "Old French",
+          "form": "transporter",
+          "gloss": "carry or convey across",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "Middle English",
+          "form": "transporten",
+          "gloss": "to transport",
+          "period": null,
+          "relation": "borrowed"
+        },
+        {
+          "language": "English",
+          "form": "transport",
+          "gloss": "to carry from place to place",
+          "period": null,
+          "relation": "inherited"
+        }
+      ],
+      "semanticShiftTh": "ความหมายแทบไม่เปลี่ยนจาก \"แบกข้ามไป\"",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: transport",
+          "url": "https://en.wiktionary.org/wiki/transport",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-transport-q1",
+        "type": "context",
+        "text": "Refrigerated trucks ____ fresh fish from the coast to restaurants hundreds of kilometres away.",
+        "options": [
+          {
+            "text": "transport",
+            "correct": true
+          },
+          {
+            "text": "imagine",
+            "correct": false
+          },
+          {
+            "text": "catch",
+            "correct": false
+          },
+          {
+            "text": "abandon",
+            "correct": false
+          }
+        ]
+      }
+    ],
+    "mnemonicTh": null,
+    "irregularPlural": null,
+    "status": "draft"
+  },
+  {
+    "id": "en-unanimous",
+    "headword": "unanimous",
+    "ipa": "/juˈnænəməs/",
+    "examTags": [
+      "SAT",
+      "IELTS"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "defEn": "agreed by everyone in a group",
+        "meaningTh": "เป็นเอกฉันท์",
+        "example": "The jury reached a unanimous decision after two hours.",
+        "collocations": [
+          "unanimous decision",
+          "unanimous vote",
+          "unanimous support"
+        ]
+      }
+    ],
+    "etymology": {
+      "summaryTh": "unus (หนึ่ง) + animus (ใจ) = ใจเดียวกัน จึงแปลว่าเป็นเอกฉันท์",
+      "morphemes": [
+        {
+          "rootId": null,
+          "type": "root",
+          "surfaceForm": "un-",
+          "sourceLanguage": "Latin",
+          "meaning": "one"
+        },
+        {
+          "rootId": "la-animus",
+          "type": "root",
+          "surfaceForm": "-anim-",
+          "sourceLanguage": "Latin",
+          "meaning": "mind"
+        },
+        {
+          "rootId": null,
+          "type": "suffix",
+          "surfaceForm": "-ous",
+          "sourceLanguage": "Latin",
+          "meaning": "adjective ending"
+        }
+      ],
+      "journey": [
+        {
+          "language": "Latin",
+          "form": "animus",
+          "gloss": "mind",
+          "period": null,
+          "relation": "inherited"
+        },
+        {
+          "language": "Latin",
+          "form": "ūnanimus",
+          "gloss": "of one mind",
+          "period": null,
+          "relation": "compound"
+        },
+        {
+          "language": "English",
+          "form": "unanimous",
+          "gloss": "agreed by all",
+          "period": null,
+          "relation": "borrowed"
+        }
+      ],
+      "semanticShiftTh": "จาก \"มีใจเดียวกัน\" ใช้เจาะจงกับการลงความเห็นที่ทุกคนเห็นตรงกัน",
+      "family": [],
+      "cognates": [],
+      "falseFamily": [],
+      "confidence": "attested",
+      "sources": [
+        {
+          "name": "Wiktionary: unanimous",
+          "url": "https://en.wiktionary.org/wiki/unanimous",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "name": "Wiktionary: animus",
+          "url": "https://en.wiktionary.org/wiki/animus",
+          "license": "CC BY-SA 4.0",
+          "retrievedAt": "2026-12-25"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "en-unanimous-q1",
+        "type": "context",
+        "text": "Not one council member objected; the vote to build the library was ____.",
+        "options": [
+          {
+            "text": "unanimous",
+            "correct": true
+          },
+          {
+            "text": "divided",
+            "correct": false
+          },
+          {
+            "text": "secret",
+            "correct": false
+          },
+          {
+            "text": "delayed",
+            "correct": false
+          }
+        ]
+      }
+    ],
     "mnemonicTh": null,
     "irregularPlural": null,
     "status": "draft"

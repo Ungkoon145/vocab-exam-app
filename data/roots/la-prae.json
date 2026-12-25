@@ -1,0 +1,42 @@
+{
+  "id": "la-prae",
+  "form": "prae-",
+  "sourceLanguage": "Latin",
+  "meaning": "before",
+  "meaningTh": "ก่อน",
+  "variants": [
+    "pre-"
+  ],
+  "family": [
+    {
+      "word": "predict",
+      "relationTh": "prae- (ก่อน) + dicere (พูด) = พูดไว้ก่อน จึงแปลว่าทำนาย"
+    },
+    {
+      "word": "precede",
+      "relationTh": "prae- (ก่อน) + cedere (ไป) = ไปก่อน"
+    }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    {
+      "name": "Wiktionary: prae-",
+      "url": "https://en.wiktionary.org/wiki/prae-",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: predict",
+      "url": "https://en.wiktionary.org/wiki/predict",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: praecedo",
+      "url": "https://en.wiktionary.org/wiki/praecedo",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    }
+  ]
+}

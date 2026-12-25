@@ -129,12 +129,21 @@ export interface RootEntry {
   form: string;
   sourceLanguage: string;
   meaning: string;
+  meaningTh: string;
   /** Known assimilation/variant surface forms, e.g. in- -> im-/il-/ir-. Empty if none. */
   variants: string[];
   family: FamilyMember[];
   falseFamily: FalseFamilyMember[];
   confidence: EtymologyConfidence;
   sources: Source[];
+}
+
+/** A hand-written sentence with `____` blanks. Two-blank options are "a … b". */
+export interface ContextQuestion {
+  id: string;
+  type: "context" | "two-blank";
+  text: string;
+  options: { text: string; correct: boolean }[];
 }
 
 export interface WordEntry {
@@ -148,6 +157,7 @@ export interface WordEntry {
   examTags: ExamTag[];
   senses: Sense[];
   etymology: Etymology;
+  questions: ContextQuestion[];
   /** Separate from etymology on purpose (see Etymology.confidence doc comment).
    *  null when no mnemonic is used for this word. */
   mnemonicTh: string | null;

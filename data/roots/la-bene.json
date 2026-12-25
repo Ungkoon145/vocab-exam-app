@@ -3,6 +3,7 @@
   "form": "bene",
   "sourceLanguage": "Latin",
   "meaning": "well, good",
+  "meaningTh": "ดี",
   "variants": ["bene-", "beni- (rare, before certain consonants)"],
   "family": [
     { "word": "benevolent", "relationTh": "bene (ดี) + volens (ปรารถนา) = ผู้ปรารถนาดี — คำที่ใช้ราก bene- นี้โดยตรง มียืนยันจาก Wiktionary ชัดเจน" },

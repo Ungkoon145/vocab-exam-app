@@ -1,0 +1,42 @@
+{
+  "id": "la-animus",
+  "form": "animus",
+  "sourceLanguage": "Latin",
+  "meaning": "mind, soul",
+  "meaningTh": "ใจ จิตใจ",
+  "variants": [
+    "-anim-"
+  ],
+  "family": [
+    {
+      "word": "unanimous",
+      "relationTh": "unus (หนึ่ง) + animus (ใจ) = ใจเดียวกัน จึงแปลว่าเป็นเอกฉันท์"
+    },
+    {
+      "word": "magnanimous",
+      "relationTh": "magnus (ใหญ่) + animus (ใจ) = ใจใหญ่ จึงแปลว่าใจกว้าง"
+    }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    {
+      "name": "Wiktionary: animus",
+      "url": "https://en.wiktionary.org/wiki/animus",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: unanimous",
+      "url": "https://en.wiktionary.org/wiki/unanimous",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: magnanimous",
+      "url": "https://en.wiktionary.org/wiki/magnanimous",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    }
+  ]
+}

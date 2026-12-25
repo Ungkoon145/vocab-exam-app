@@ -1,0 +1,145 @@
+{
+  "id": "en-consequence",
+  "headword": "consequence",
+  "ipa": "/ˈkɑn.sɪ.kwəns/",
+  "examTags": [
+    "TOEFL",
+    "IELTS"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "defEn": "a result of an action or situation",
+      "meaningTh": "ผลที่ตามมา",
+      "example": "Flooding is one consequence of heavy rain.",
+      "collocations": [
+        "serious consequence",
+        "as a consequence",
+        "direct consequence"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "con- + sequi (ตาม) = สิ่งที่ตามมา จึงแปลว่าผลลัพธ์",
+    "morphemes": [
+      {
+        "rootId": "la-com",
+        "type": "prefix",
+        "surfaceForm": "con-",
+        "sourceLanguage": "Latin",
+        "meaning": "together; thoroughly"
+      },
+      {
+        "rootId": "la-sequi",
+        "type": "root",
+        "surfaceForm": "-sequ-",
+        "sourceLanguage": "Latin",
+        "meaning": "to follow"
+      },
+      {
+        "rootId": null,
+        "type": "suffix",
+        "surfaceForm": "-ence",
+        "sourceLanguage": "Latin",
+        "meaning": "noun ending"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Proto-Indo-European",
+        "form": "*sekʷ-",
+        "gloss": "to follow",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "cōnsequor",
+        "gloss": "built on sequor, \"to follow\"",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Latin",
+        "form": "consequentia",
+        "gloss": "consequence",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Old French",
+        "form": "consequence",
+        "gloss": "consequence",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "Middle English",
+        "form": "consequence",
+        "gloss": "consequence",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "English",
+        "form": "consequence",
+        "gloss": "a result",
+        "period": null,
+        "relation": "inherited"
+      }
+    ],
+    "semanticShiftTh": "จาก \"สิ่งที่ตามมา\" เป็น \"ผลของการกระทำ\"",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: consequence",
+        "url": "https://en.wiktionary.org/wiki/consequence",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: sequor",
+        "url": "https://en.wiktionary.org/wiki/sequor",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: consequor",
+        "url": "https://en.wiktionary.org/wiki/consequor",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-consequence-q1",
+      "type": "context",
+      "text": "Losing the contract was a direct ____ of the company's repeated delays.",
+      "options": [
+        {
+          "text": "consequence",
+          "correct": true
+        },
+        {
+          "text": "cause",
+          "correct": false
+        },
+        {
+          "text": "rival",
+          "correct": false
+        },
+        {
+          "text": "rehearsal",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

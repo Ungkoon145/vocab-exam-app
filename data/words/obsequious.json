@@ -1,0 +1,161 @@
+{
+  "id": "en-obsequious",
+  "headword": "obsequious",
+  "ipa": "/əbˈsiːkwi.əs/",
+  "examTags": [
+    "CUAAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "defEn": "too eager to please or obey someone important",
+      "meaningTh": "ประจบสอพลอ นอบน้อมเกินงาม",
+      "example": "The obsequious waiter bowed every time the rich guest spoke.",
+      "collocations": [
+        "obsequious manner",
+        "obsequious servant",
+        "obsequious praise"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "ob- (ไปทาง) + sequi (ตาม) = คอยตามใจ จึงแปลว่าประจบ",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "prefix",
+        "surfaceForm": "ob-",
+        "sourceLanguage": "Latin",
+        "meaning": "towards"
+      },
+      {
+        "rootId": "la-sequi",
+        "type": "root",
+        "surfaceForm": "-sequ-",
+        "sourceLanguage": "Latin",
+        "meaning": "to follow"
+      },
+      {
+        "rootId": null,
+        "type": "suffix",
+        "surfaceForm": "-ious",
+        "sourceLanguage": "Latin",
+        "meaning": "adjective ending"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Proto-Indo-European",
+        "form": "*sekʷ-",
+        "gloss": "to follow",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "obsequor",
+        "gloss": "comply with, yield to",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Latin",
+        "form": "obsequium",
+        "gloss": "compliance",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Latin",
+        "form": "obsequiōsus",
+        "gloss": "complaisant, obsequious",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Middle English",
+        "form": "obsequyous",
+        "gloss": "obsequious",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "English",
+        "form": "obsequious",
+        "gloss": "servile, fawning",
+        "period": null,
+        "relation": "inherited"
+      }
+    ],
+    "semanticShiftTh": "จาก \"ยอมตาม\" ความหมายแย่ลงเป็น \"ประจบสอพลอ\"",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: obsequious",
+        "url": "https://en.wiktionary.org/wiki/obsequious",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: sequor",
+        "url": "https://en.wiktionary.org/wiki/sequor",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-obsequious-q1",
+      "type": "context",
+      "text": "The manager distrusted ____ employees who praised his every word, preferring those who dared to disagree.",
+      "options": [
+        {
+          "text": "obsequious",
+          "correct": true
+        },
+        {
+          "text": "defiant",
+          "correct": false
+        },
+        {
+          "text": "blunt",
+          "correct": false
+        },
+        {
+          "text": "independent",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "en-obsequious-q2",
+      "type": "two-blank",
+      "text": "Because the director could not bear ____, he surrounded himself with ____ assistants who never questioned him.",
+      "options": [
+        {
+          "text": "criticism … obsequious",
+          "correct": true
+        },
+        {
+          "text": "flattery … obsequious",
+          "correct": false
+        },
+        {
+          "text": "criticism … defiant",
+          "correct": false
+        },
+        {
+          "text": "praise … outspoken",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

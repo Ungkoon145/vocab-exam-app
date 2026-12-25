@@ -31,6 +31,7 @@ export const REGION_POINTS = {
   newLatin: { ...MAP_STOPS.rome, name: 'กรุงโรม', label: 'ละตินวิชาการยุคใหม่ ใช้กันทั่วยุโรป (ปักที่กรุงโรม ถิ่นเดิมของละติน)', country: '380' },
   greek: { ...MAP_STOPS.greece, name: 'กรีซ', label: 'กรีซและทะเลอีเจียน', country: '300' },
   oldFrench: { ...MAP_STOPS.paris, name: 'ปารีส', label: 'ฝรั่งเศสตอนเหนือ', country: '250' },
+  german: { ...MAP_STOPS.berlin, name: 'เยอรมนี', label: 'เยอรมนี (ปักที่กรุงเบอร์ลินเป็นตัวแทน)', country: '276' },
   english: { ...MAP_STOPS.london, name: 'ลอนดอน', label: 'อังกฤษ (สหราชอาณาจักร)', country: '826' },
 } satisfies Record<string, MapPoint>;
 
@@ -43,6 +44,7 @@ export function regionFor(language: string): MapRegion | null {
   if (l.includes('proto-italic')) return { point: REGION_POINTS.protoItalic, color: 'var(--route-proto-italic)' };
   if (l.includes('greek')) return { point: REGION_POINTS.greek, color: 'var(--route-greek)' };
   if (l.includes('french')) return { point: REGION_POINTS.oldFrench, color: 'var(--route-old-french)' };
+  if (l.includes('german')) return { point: REGION_POINTS.german, color: 'var(--route-german)' };
   if (l.includes('new latin')) return { point: REGION_POINTS.newLatin, color: 'var(--route-latin)' };
   if (l.includes('latin')) return { point: REGION_POINTS.latin, color: 'var(--route-latin)' };
   if (l.includes('english')) return { point: REGION_POINTS.english, color: 'var(--route-arrival)' };

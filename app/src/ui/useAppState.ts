@@ -5,7 +5,7 @@ import type { ExamProfileSettings } from '../storage/db';
 import { getAllWords } from '../content';
 import type { WordEntry } from '../content/types';
 
-export type Screen = 'loading' | 'onboarding' | 'today' | 'bank' | 'roots' | 'progress' | 'settings' | 'session' | 'summary';
+export type Screen = 'loading' | 'onboarding' | 'today' | 'bank' | 'roots' | 'progress' | 'settings' | 'session' | 'summary' | 'practice';
 
 export interface AppState {
   screen: Screen;
@@ -18,6 +18,7 @@ export interface AppState {
   startSession: (wordIds: string[]) => void;
   sessionResults: { wordId: string; grade: string }[];
   recordSessionResult: (wordId: string, grade: string) => void;
+  undoSessionResult: () => void;
   endSession: () => void;
 }
 
@@ -62,6 +63,8 @@ export function useAppState(): AppState {
     setSessionResults((prev) => [...prev, { wordId, grade }]);
   }, []);
 
+  const undoSessionResult = useCallback(() => setSessionResults((prev) => prev.slice(0, -1)), []);
+
   const endSession = useCallback(() => {
     setScreen('summary');
   }, []);
@@ -77,6 +80,7 @@ export function useAppState(): AppState {
     startSession,
     sessionResults,
     recordSessionResult,
+    undoSessionResult,
     endSession,
   };
 }

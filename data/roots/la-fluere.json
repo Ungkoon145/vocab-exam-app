@@ -1,0 +1,53 @@
+{
+  "id": "la-fluere",
+  "form": "fluō (I flow); fluere (infinitive)",
+  "sourceLanguage": "Latin",
+  "meaning": "to flow",
+  "meaningTh": "ไหล",
+  "variants": [
+    "-flu-",
+    "fluct-"
+  ],
+  "family": [
+    {
+      "word": "superfluous",
+      "relationTh": "super- (เหนือ เกิน) + fluere (ไหล) = ไหลล้น จึงแปลว่าเกินจำเป็น"
+    },
+    {
+      "word": "fluctuate",
+      "relationTh": "fluctus (คลื่น) มาจาก fluere (ไหล) = ขึ้นลงเหมือนคลื่น"
+    },
+    {
+      "word": "influence",
+      "relationTh": "in- (เข้าไป) + fluere (ไหล) = ไหลเข้าไป จึงแปลว่ามีผลต่อ"
+    }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    {
+      "name": "Wiktionary: fluo",
+      "url": "https://en.wiktionary.org/wiki/fluo",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: influo",
+      "url": "https://en.wiktionary.org/wiki/influo",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: fluctus",
+      "url": "https://en.wiktionary.org/wiki/fluctus",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: superfluous",
+      "url": "https://en.wiktionary.org/wiki/superfluous",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    }
+  ]
+}

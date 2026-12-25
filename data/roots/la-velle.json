@@ -3,6 +3,7 @@
   "form": "velle (infinitive); volō (I wish/want)",
   "sourceLanguage": "Latin",
   "meaning": "to wish, want",
+  "meaningTh": "ปรารถนา ต้องการ",
   "variants": ["volo", "velle", "volens/volent- (present participle stem)", "voluntas"],
   "family": [
     { "word": "malevolent", "relationTh": "mal- (ร้าย) + volens (ปรารถนา) = ปรารถนาร้าย" },

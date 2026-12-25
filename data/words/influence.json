@@ -1,0 +1,157 @@
+{
+  "id": "en-influence",
+  "headword": "influence",
+  "ipa": "/ˈɪn.flu.əns/",
+  "examTags": [
+    "IELTS",
+    "TOEFL"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "defEn": "the power to affect someone or something",
+      "meaningTh": "อิทธิพล",
+      "example": "Parents have a strong influence on their children.",
+      "collocations": [
+        "strong influence",
+        "influence on",
+        "under the influence of"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "in- (เข้าไป) + fluere (ไหล) = ไหลเข้าไป จึงแปลว่ามีผลต่อ",
+    "morphemes": [
+      {
+        "rootId": "la-in",
+        "type": "prefix",
+        "surfaceForm": "in-",
+        "sourceLanguage": "Latin",
+        "meaning": "into, in"
+      },
+      {
+        "rootId": "la-fluere",
+        "type": "root",
+        "surfaceForm": "-flu-",
+        "sourceLanguage": "Latin",
+        "meaning": "to flow"
+      },
+      {
+        "rootId": null,
+        "type": "suffix",
+        "surfaceForm": "-ence",
+        "sourceLanguage": "Latin",
+        "meaning": "noun ending"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Latin",
+        "form": "fluō",
+        "gloss": "to flow",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "īnfluō",
+        "gloss": "to flow in",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Latin",
+        "form": "īnfluentia",
+        "gloss": "a flowing in",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Old French",
+        "form": "influence",
+        "gloss": "influence",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "Middle English",
+        "form": "influence",
+        "gloss": "influence",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "English",
+        "form": "influence",
+        "gloss": "power to affect",
+        "period": null,
+        "relation": "inherited"
+      }
+    ],
+    "semanticShiftTh": "จากการ \"ไหลเข้าไป\" เป็นอุปมาของพลังที่ส่งผลต่อผู้อื่น",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: influence",
+        "url": "https://en.wiktionary.org/wiki/influence",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: influo",
+        "url": "https://en.wiktionary.org/wiki/influo",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: influentia",
+        "url": "https://en.wiktionary.org/wiki/influentia",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: in",
+        "url": "https://en.wiktionary.org/wiki/in",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: fluo",
+        "url": "https://en.wiktionary.org/wiki/fluo",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-influence-q1",
+      "type": "context",
+      "text": "Teachers can have a lasting ____ on the way their students see the world.",
+      "options": [
+        {
+          "text": "influence",
+          "correct": true
+        },
+        {
+          "text": "furniture",
+          "correct": false
+        },
+        {
+          "text": "alphabet",
+          "correct": false
+        },
+        {
+          "text": "receipt",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

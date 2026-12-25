@@ -1,0 +1,92 @@
+{
+  "id": "en-hydrolysis",
+  "headword": "hydrolysis",
+  "ipa": "/haɪˈdɹɑləsəs/",
+  "examTags": [
+    "TBAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "defEn": "the breaking down of a substance by reaction with water",
+      "meaningTh": "ไฮโดรไลซิส การแยกสลายด้วยน้ำ",
+      "example": "Digestion breaks down starch by hydrolysis.",
+      "collocations": [
+        "acid hydrolysis",
+        "hydrolysis reaction",
+        "hydrolysis of starch"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "hydro- (น้ำ) + lysis (การคลายออก) = แยกสลายด้วยน้ำ",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "prefix",
+        "surfaceForm": "hydro-",
+        "sourceLanguage": "Ancient Greek",
+        "meaning": "water"
+      },
+      {
+        "rootId": "grc-lysis",
+        "type": "root",
+        "surfaceForm": "-lysis",
+        "sourceLanguage": "Ancient Greek",
+        "meaning": "a loosening"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Proto-Indo-European",
+        "form": "*lewh₁-",
+        "gloss": "to cut off, separate, free",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Ancient Greek",
+        "form": "λύσις",
+        "gloss": "a loosening",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "English",
+        "form": "hydrolysis",
+        "gloss": "breaking down with water",
+        "period": null,
+        "relation": "compound"
+      }
+    ],
+    "semanticShiftTh": "lysis จาก \"การคลาย\" ใช้ในเคมีและชีววิทยาหมายถึงการแยกสลาย",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: hydrolysis",
+        "url": "https://en.wiktionary.org/wiki/hydrolysis",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: λύω",
+        "url": "https://en.wiktionary.org/wiki/%CE%BB%CF%8D%CF%89",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: -lysis",
+        "url": "https://en.wiktionary.org/wiki/-lysis",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "en-contradict",
+  "headword": "contradict",
+  "ipa": "/ˌkɑn.tɹəˈdɪkt/",
+  "examTags": [
+    "SAT",
+    "TOEFL"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "defEn": "to say or show the opposite of something",
+      "meaningTh": "ขัดแย้งกับ โต้แย้ง",
+      "example": "The new results contradict the earlier theory.",
+      "collocations": [
+        "contradict a claim",
+        "directly contradict",
+        "contradict each other"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "contra- (ต้าน) + dicere (พูด) = พูดต้าน จึงแปลว่าขัดแย้ง",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "prefix",
+        "surfaceForm": "contra-",
+        "sourceLanguage": "Latin",
+        "meaning": "against"
+      },
+      {
+        "rootId": "la-dicere",
+        "type": "root",
+        "surfaceForm": "-dict",
+        "sourceLanguage": "Latin",
+        "meaning": "to say"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Proto-Indo-European",
+        "form": "*deyḱ-",
+        "gloss": "root behind Latin dicere",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "contrādīcō",
+        "gloss": "speak against",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Latin",
+        "form": "contrādictus",
+        "gloss": "contradicted",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "English",
+        "form": "contradict",
+        "gloss": "to assert the opposite",
+        "period": null,
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "จากการ \"พูดต้าน\" กว้างขึ้นจนใช้กับข้อมูลหรือหลักฐานที่ขัดกันได้ด้วย",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: contradict",
+        "url": "https://en.wiktionary.org/wiki/contradict",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: dico",
+        "url": "https://en.wiktionary.org/wiki/dico",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-contradict-q1",
+      "type": "context",
+      "text": "The witness said the street was empty, but the video seems to ____ her account: it shows a large crowd.",
+      "options": [
+        {
+          "text": "contradict",
+          "correct": true
+        },
+        {
+          "text": "confirm",
+          "correct": false
+        },
+        {
+          "text": "repeat",
+          "correct": false
+        },
+        {
+          "text": "support",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

@@ -1,0 +1,146 @@
+{
+  "id": "en-circumlocution",
+  "headword": "circumlocution",
+  "ipa": "/ˌsɝkəmləˈkjuʃən/",
+  "examTags": [
+    "CUAAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "defEn": "the use of many words where fewer would do, often to avoid being direct",
+      "meaningTh": "การพูดอ้อมค้อม",
+      "example": "Tired of circumlocution, she asked him for a simple yes or no.",
+      "collocations": [
+        "bureaucratic circumlocution",
+        "without circumlocution",
+        "endless circumlocution"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "circum- (รอบ) + loqui (พูด) = พูดวนรอบๆ จึงแปลว่าพูดอ้อมค้อม",
+    "morphemes": [
+      {
+        "rootId": "la-circum",
+        "type": "prefix",
+        "surfaceForm": "circum-",
+        "sourceLanguage": "Latin",
+        "meaning": "around"
+      },
+      {
+        "rootId": "la-loqui",
+        "type": "root",
+        "surfaceForm": "-locut-",
+        "sourceLanguage": "Latin",
+        "meaning": "to speak"
+      },
+      {
+        "rootId": null,
+        "type": "suffix",
+        "surfaceForm": "-ion",
+        "sourceLanguage": "Latin",
+        "meaning": "noun ending"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Latin",
+        "form": "circumloquor",
+        "gloss": "to circumlocute, periphrase",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Latin",
+        "form": "circumlocūtiō",
+        "gloss": "the act of speaking around",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "English",
+        "form": "circumlocution",
+        "gloss": "roundabout speech",
+        "period": null,
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "อาจแปลเลียนแบบมาจากคำกรีก periphrasis ความหมายยังเป็นการ \"พูดวนรอบ\" เหมือนเดิม",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: circumlocution",
+        "url": "https://en.wiktionary.org/wiki/circumlocution",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: circumlocutio",
+        "url": "https://en.wiktionary.org/wiki/circumlocutio",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: circum",
+        "url": "https://en.wiktionary.org/wiki/circum",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-circumlocution-q1",
+      "type": "context",
+      "text": "Known for ____, the official spoke for ten minutes without once answering the simple question he had been asked.",
+      "options": [
+        {
+          "text": "circumlocution",
+          "correct": true
+        },
+        {
+          "text": "brevity",
+          "correct": false
+        },
+        {
+          "text": "candour",
+          "correct": false
+        },
+        {
+          "text": "punctuality",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "en-circumlocution-q2",
+      "type": "two-blank",
+      "text": "The mayor was famous for ____; even a simple yes-or-no question would ____ a twenty-minute speech.",
+      "options": [
+        {
+          "text": "circumlocution … provoke",
+          "correct": true
+        },
+        {
+          "text": "brevity … provoke",
+          "correct": false
+        },
+        {
+          "text": "circumlocution … prevent",
+          "correct": false
+        },
+        {
+          "text": "punctuality … shorten",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

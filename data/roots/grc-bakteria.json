@@ -3,6 +3,7 @@
   "form": "βακτηρία (baktēria)",
   "sourceLanguage": "Ancient Greek",
   "meaning": "rod, staff, cane",
+  "meaningTh": "ไม้เท้า ท่อนไม้",
   "variants": ["βάκτρον (baktron)", "βακτήριον (baktērion, diminutive — \"small staff/rod\")"],
   "family": [
     { "word": "bacterium", "relationTh": "คำยืมภาษาละตินใหม่ (New Latin) จากรูปจิ๋ว (diminutive) βακτήριον \"ไม้เท้าเล็กๆ\" ใช้เรียกจุลินทรีย์รูปแท่ง" },

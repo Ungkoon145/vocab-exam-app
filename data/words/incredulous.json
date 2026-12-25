@@ -1,0 +1,141 @@
+{
+  "id": "en-incredulous",
+  "headword": "incredulous",
+  "ipa": "/ɪnˈkɹɛd͡ʒələs/",
+  "examTags": [
+    "CUAAT",
+    "SAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "defEn": "unwilling or unable to believe something",
+      "meaningTh": "ไม่อยากจะเชื่อ สงสัย",
+      "example": "He gave me an incredulous look when I told him the price.",
+      "collocations": [
+        "incredulous look",
+        "incredulous stare",
+        "sound incredulous"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "in- (ไม่) + credere (เชื่อ) = ไม่เชื่อ",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "prefix",
+        "surfaceForm": "in-",
+        "sourceLanguage": "Latin",
+        "meaning": "not"
+      },
+      {
+        "rootId": "la-credere",
+        "type": "root",
+        "surfaceForm": "-cred-",
+        "sourceLanguage": "Latin",
+        "meaning": "to believe"
+      },
+      {
+        "rootId": null,
+        "type": "suffix",
+        "surfaceForm": "-ulous",
+        "sourceLanguage": "Latin",
+        "meaning": "adjective ending"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Latin",
+        "form": "crēdō",
+        "gloss": "to believe",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "incrēdulus",
+        "gloss": "unbelieving",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "English",
+        "form": "incredulous",
+        "gloss": "not believing",
+        "period": null,
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "ความหมายแทบไม่เปลี่ยน ใช้กับคนที่ไม่เชื่อ ไม่ใช่กับเรื่องที่ไม่น่าเชื่อ",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: incredulous",
+        "url": "https://en.wiktionary.org/wiki/incredulous",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: credo",
+        "url": "https://en.wiktionary.org/wiki/credo",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-incredulous-q1",
+      "type": "context",
+      "text": "When told that the tiny shop had earned a million dollars, the accountant was ____ and demanded to see the records.",
+      "options": [
+        {
+          "text": "incredulous",
+          "correct": true
+        },
+        {
+          "text": "gullible",
+          "correct": false
+        },
+        {
+          "text": "convinced",
+          "correct": false
+        },
+        {
+          "text": "indifferent",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "en-incredulous-q2",
+      "type": "two-blank",
+      "text": "The scientist's claim was so ____ that even her closest colleagues were ____ and asked to see proof.",
+      "options": [
+        {
+          "text": "outlandish … incredulous",
+          "correct": true
+        },
+        {
+          "text": "plausible … incredulous",
+          "correct": false
+        },
+        {
+          "text": "outlandish … convinced",
+          "correct": false
+        },
+        {
+          "text": "ordinary … satisfied",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "la-dis",
+  "form": "dis-",
+  "sourceLanguage": "Latin",
+  "meaning": "apart",
+  "meaningTh": "แยกออก",
+  "variants": [
+    "di-",
+    "dis-"
+  ],
+  "family": [
+    {
+      "word": "diverse",
+      "relationTh": "dis- (แยก) + vertere (หัน) = หันไปคนละทาง จึงแปลว่าหลากหลาย"
+    },
+    {
+      "word": "distribute",
+      "relationTh": "dis- (แยก) + tribuere (ให้) = ให้แยกกันไป จึงแปลว่าแจกจ่าย"
+    }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    {
+      "name": "Wiktionary: dis-",
+      "url": "https://en.wiktionary.org/wiki/dis-",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: distribute",
+      "url": "https://en.wiktionary.org/wiki/distribute",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: diverse",
+      "url": "https://en.wiktionary.org/wiki/diverse",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    }
+  ]
+}

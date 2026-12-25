@@ -1,0 +1,42 @@
+{
+  "id": "la-trahere",
+  "form": "trahō (I pull); trahere (infinitive)",
+  "sourceLanguage": "Latin",
+  "meaning": "to pull, draw, drag",
+  "meaningTh": "ดึง ลาก",
+  "variants": [
+    "-tract"
+  ],
+  "family": [
+    {
+      "word": "abstract",
+      "relationTh": "abs- (ออกไป) + trahere (ดึง) = ดึงแนวคิดออกจากของจริง จึงแปลว่านามธรรม"
+    },
+    {
+      "word": "extract",
+      "relationTh": "ex- (ออก) + trahere (ดึง) = ดึงออกมา"
+    }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    {
+      "name": "Wiktionary: traho",
+      "url": "https://en.wiktionary.org/wiki/traho",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: abstract",
+      "url": "https://en.wiktionary.org/wiki/abstract",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: extract",
+      "url": "https://en.wiktionary.org/wiki/extract",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    }
+  ]
+}

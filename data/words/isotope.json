@@ -1,0 +1,66 @@
+{
+  "id": "en-isotope",
+  "headword": "isotope",
+  "ipa": "/ˈaɪ.sə.toʊp/",
+  "examTags": [
+    "TBAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "defEn": "a form of an element with the same number of protons but a different number of neutrons",
+      "meaningTh": "ไอโซโทป",
+      "example": "Carbon-14 is a radioactive isotope of carbon.",
+      "collocations": [
+        "radioactive isotope",
+        "stable isotope",
+        "isotope of carbon"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "iso- (เท่ากัน) + topos (ที่) = อยู่ที่เดียวกันในตารางธาตุ",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "root",
+        "surfaceForm": "iso-",
+        "sourceLanguage": "Ancient Greek",
+        "meaning": "equal"
+      },
+      {
+        "rootId": null,
+        "type": "root",
+        "surfaceForm": "-tope",
+        "sourceLanguage": "Ancient Greek",
+        "meaning": "place"
+      }
+    ],
+    "journey": [
+      {
+        "language": "English",
+        "form": "isotope",
+        "gloss": "equal place: isotopes share one place in the periodic table; coined by Margaret Todd",
+        "period": "1909",
+        "relation": "compound"
+      }
+    ],
+    "semanticShiftTh": "ชื่อมาจากการที่ไอโซโทปของธาตุเดียวกันอยู่ช่องเดียวกันในตารางธาตุ",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: isotope",
+        "url": "https://en.wiktionary.org/wiki/isotope",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

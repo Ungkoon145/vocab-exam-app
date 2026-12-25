@@ -27,6 +27,12 @@ export const MAP_STOPS = {
     "lon": 2.35,
     "lat": 48.85
   },
+  "berlin": {
+    "x": 435.6,
+    "y": 265.9,
+    "lon": 13.4,
+    "lat": 52.5
+  },
   "london": {
     "x": 260.5,
     "y": 260.4,

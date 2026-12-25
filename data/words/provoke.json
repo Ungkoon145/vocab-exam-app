@@ -1,0 +1,118 @@
+{
+  "id": "en-provoke",
+  "headword": "provoke",
+  "ipa": "/pɹəˈvoʊk/",
+  "examTags": [
+    "SAT",
+    "IELTS"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "defEn": "to cause a strong reaction, often anger",
+      "meaningTh": "ยั่วยุ กระตุ้นให้เกิดปฏิกิริยา",
+      "example": "His rude comments were designed to provoke an argument.",
+      "collocations": [
+        "provoke a reaction",
+        "provoke anger",
+        "provoke debate"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "pro- (ข้างหน้า) + vocare (เรียก) = เรียกออกมา จึงแปลว่ากระตุ้นหรือยั่วยุ",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "prefix",
+        "surfaceForm": "pro-",
+        "sourceLanguage": "Latin",
+        "meaning": "in front of, for"
+      },
+      {
+        "rootId": "la-vocare",
+        "type": "root",
+        "surfaceForm": "-voke",
+        "sourceLanguage": "Latin",
+        "meaning": "to call"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Proto-Indo-European",
+        "form": "*wekʷ-",
+        "gloss": "root behind Latin vocare",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "prōvocāre",
+        "gloss": "to call forth",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Middle French",
+        "form": "provoquer",
+        "gloss": "to provoke",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "English",
+        "form": "provoke",
+        "gloss": "to cause a reaction",
+        "period": null,
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "จาก \"เรียกให้ออกมา\" เป็นการกระตุ้นอารมณ์หรือปฏิกิริยา",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: provoke",
+        "url": "https://en.wiktionary.org/wiki/provoke",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: voco",
+        "url": "https://en.wiktionary.org/wiki/voco",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-provoke-q1",
+      "type": "context",
+      "text": "Hoping to ____ a lively debate, the teacher opened class with a claim that nobody could agree on.",
+      "options": [
+        {
+          "text": "provoke",
+          "correct": true
+        },
+        {
+          "text": "prevent",
+          "correct": false
+        },
+        {
+          "text": "silence",
+          "correct": false
+        },
+        {
+          "text": "avoid",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

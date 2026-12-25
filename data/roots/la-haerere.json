@@ -3,6 +3,7 @@
   "form": "haereō (I stick); haerēre (infinitive)",
   "sourceLanguage": "Latin",
   "meaning": "to stick, cling, adhere",
+  "meaningTh": "ติด เกาะ",
   "variants": ["haereo", "haerere", "haesus (perfect participle stem)"],
   "family": [
     { "word": "adhere", "relationTh": "ad- (ไปที่) + haerere (ยึดติด) = ติดเข้ากับ" },

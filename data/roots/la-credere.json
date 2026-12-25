@@ -1,0 +1,43 @@
+{
+  "id": "la-credere",
+  "form": "crēdō (I believe); crēdere (infinitive)",
+  "sourceLanguage": "Latin",
+  "meaning": "to believe",
+  "meaningTh": "เชื่อ",
+  "variants": [
+    "cred-",
+    "-cred-"
+  ],
+  "family": [
+    {
+      "word": "credible",
+      "relationTh": "credere (เชื่อ) + -ible (ที่สามารถ) = ที่เชื่อได้"
+    },
+    {
+      "word": "incredulous",
+      "relationTh": "in- (ไม่) + credere (เชื่อ) = ไม่เชื่อ"
+    }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    {
+      "name": "Wiktionary: credo",
+      "url": "https://en.wiktionary.org/wiki/credo",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: credible",
+      "url": "https://en.wiktionary.org/wiki/credible",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: incredulus",
+      "url": "https://en.wiktionary.org/wiki/incredulus",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "en-symbiosis",
+  "headword": "symbiosis",
+  "ipa": "/sɪmbaɪˈoʊsɪs/",
+  "examTags": [
+    "TBAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "defEn": "a close, long-term relationship between two different living things",
+      "meaningTh": "ภาวะพึ่งพาอาศัย การอยู่ร่วมกันของสิ่งมีชีวิต",
+      "example": "Bees and flowers are often used to explain symbiosis.",
+      "collocations": [
+        "live in symbiosis",
+        "symbiosis between",
+        "example of symbiosis"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "syn- (ด้วยกัน) + bios (ชีวิต) = ใช้ชีวิตอยู่ร่วมกัน",
+    "morphemes": [
+      {
+        "rootId": "grc-syn",
+        "type": "prefix",
+        "surfaceForm": "sym-",
+        "sourceLanguage": "Ancient Greek",
+        "meaning": "together"
+      },
+      {
+        "rootId": null,
+        "type": "root",
+        "surfaceForm": "-bio-",
+        "sourceLanguage": "Ancient Greek",
+        "meaning": "life"
+      },
+      {
+        "rootId": null,
+        "type": "suffix",
+        "surfaceForm": "-sis",
+        "sourceLanguage": "Ancient Greek",
+        "meaning": "noun ending"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Proto-Indo-European",
+        "form": "*gʷeyh₃-",
+        "gloss": "to live",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Ancient Greek",
+        "form": "συμβιόω",
+        "gloss": "to live together",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Ancient Greek",
+        "form": "συμβίωσις",
+        "gloss": "living together",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "English",
+        "form": "symbiosis",
+        "gloss": "close biological association",
+        "period": null,
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "จาก \"อยู่ด้วยกัน\" ทั่วไป แคบลงเป็นศัพท์ชีววิทยา",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: symbiosis",
+        "url": "https://en.wiktionary.org/wiki/symbiosis",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: βίος",
+        "url": "https://en.wiktionary.org/wiki/%CE%B2%CE%AF%CE%BF%CF%82",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: συμβίωσις",
+        "url": "https://en.wiktionary.org/wiki/%CF%83%CF%85%CE%BC%CE%B2%CE%AF%CF%89%CF%83%CE%B9%CF%82",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: σύν",
+        "url": "https://en.wiktionary.org/wiki/%CF%83%CF%8D%CE%BD",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [],
+  "mnemonicTh": null,
+  "irregularPlural": "symbioses",
+  "status": "draft"
+}

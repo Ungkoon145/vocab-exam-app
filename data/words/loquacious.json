@@ -49,6 +49,7 @@
       { "name": "Lewis & Short (via CLD/BBAW): ventriloquus — explicit \"venter-loquor\" breakdown", "url": "https://cld.bbaw.de/lemma/lat/ventriloquus", "license": "CC BY 4.0", "retrievedAt": "2026-12-25" }
     ]
   },
+  "questions": [{"id": "en-loquacious-q1", "type": "context", "text": "Our ____ guide talked without pause for the whole journey, barely stopping to breathe.", "options": [{"text": "loquacious", "correct": true}, {"text": "taciturn", "correct": false}, {"text": "silent", "correct": false}, {"text": "reserved", "correct": false}]}, {"id": "en-loquacious-q2", "type": "two-blank", "text": "Normally ____, Dana became unusually ____ at dinner and did not say a single word.", "options": [{"text": "loquacious … quiet", "correct": true}, {"text": "taciturn … quiet", "correct": false}, {"text": "loquacious … chatty", "correct": false}, {"text": "shy … talkative", "correct": false}]}],
   "mnemonicTh": null,
   "irregularPlural": null,
   "status": "draft"

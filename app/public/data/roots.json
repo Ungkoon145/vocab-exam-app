@@ -4,6 +4,7 @@
     "form": "βακτηρία (baktēria)",
     "sourceLanguage": "Ancient Greek",
     "meaning": "rod, staff, cane",
+    "meaningTh": "ไม้เท้า ท่อนไม้",
     "variants": [
       "βάκτρον (baktron)",
       "βακτήριον (baktērion, diminutive — \"small staff/rod\")"
@@ -50,10 +51,193 @@
     ]
   },
   {
+    "id": "grc-lysis",
+    "form": "λύω (lýō); λύσις (lýsis)",
+    "sourceLanguage": "Ancient Greek",
+    "meaning": "to loosen; a loosening",
+    "meaningTh": "คลายออก",
+    "variants": [
+      "-lysis",
+      "-lys-"
+    ],
+    "family": [
+      {
+        "word": "hydrolysis",
+        "relationTh": "hydro- (น้ำ) + lysis (การคลายออก) = แยกสลายด้วยน้ำ"
+      },
+      {
+        "word": "catalyst",
+        "relationTh": "kata- (ลง) + lyein (คลาย) = ทำให้คลายสลาย แล้วจึงใช้เรียกสารที่เร่งปฏิกิริยา"
+      }
+    ],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: λύω",
+        "url": "https://en.wiktionary.org/wiki/%CE%BB%CF%8D%CF%89",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: λύσις",
+        "url": "https://en.wiktionary.org/wiki/%CE%BB%CF%8D%CF%83%CE%B9%CF%82",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: -lysis",
+        "url": "https://en.wiktionary.org/wiki/-lysis",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: catalysis",
+        "url": "https://en.wiktionary.org/wiki/catalysis",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "grc-syn",
+    "form": "σύν (sýn)",
+    "sourceLanguage": "Ancient Greek",
+    "meaning": "with, together",
+    "meaningTh": "ด้วยกัน ร่วมกับ",
+    "variants": [
+      "syn-",
+      "sym-"
+    ],
+    "family": [
+      {
+        "word": "photosynthesis",
+        "relationTh": "photo- (แสง) + synthesis (การประกอบเข้าด้วยกัน) = สร้างสารโดยใช้แสง"
+      },
+      {
+        "word": "symbiosis",
+        "relationTh": "syn- (ด้วยกัน) + bios (ชีวิต) = ใช้ชีวิตอยู่ร่วมกัน"
+      }
+    ],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: σύν",
+        "url": "https://en.wiktionary.org/wiki/%CF%83%CF%8D%CE%BD",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: συν-",
+        "url": "https://en.wiktionary.org/wiki/%CF%83%CF%85%CE%BD-",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: sym-",
+        "url": "https://en.wiktionary.org/wiki/sym-",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: synthesis",
+        "url": "https://en.wiktionary.org/wiki/synthesis",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "grc-tithenai",
+    "form": "τίθημι (títhēmi)",
+    "sourceLanguage": "Ancient Greek",
+    "meaning": "to put, place",
+    "meaningTh": "วาง",
+    "variants": [
+      "-thesis"
+    ],
+    "family": [
+      {
+        "word": "hypothesis",
+        "relationTh": "hypo- (ใต้) + thesis (การวาง) = สิ่งที่วางไว้เป็นฐาน จึงแปลว่าสมมติฐาน"
+      },
+      {
+        "word": "photosynthesis",
+        "relationTh": "photo- (แสง) + synthesis (การประกอบเข้าด้วยกัน) = สร้างสารโดยใช้แสง"
+      }
+    ],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: τίθημι",
+        "url": "https://en.wiktionary.org/wiki/%CF%84%CE%AF%CE%B8%CE%B7%CE%BC%CE%B9",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: hypothesis",
+        "url": "https://en.wiktionary.org/wiki/hypothesis",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: synthesis",
+        "url": "https://en.wiktionary.org/wiki/synthesis",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "la-animus",
+    "form": "animus",
+    "sourceLanguage": "Latin",
+    "meaning": "mind, soul",
+    "meaningTh": "ใจ จิตใจ",
+    "variants": [
+      "-anim-"
+    ],
+    "family": [
+      {
+        "word": "unanimous",
+        "relationTh": "unus (หนึ่ง) + animus (ใจ) = ใจเดียวกัน จึงแปลว่าเป็นเอกฉันท์"
+      },
+      {
+        "word": "magnanimous",
+        "relationTh": "magnus (ใหญ่) + animus (ใจ) = ใจใหญ่ จึงแปลว่าใจกว้าง"
+      }
+    ],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: animus",
+        "url": "https://en.wiktionary.org/wiki/animus",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: unanimous",
+        "url": "https://en.wiktionary.org/wiki/unanimous",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: magnanimous",
+        "url": "https://en.wiktionary.org/wiki/magnanimous",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "la-bene",
     "form": "bene",
     "sourceLanguage": "Latin",
     "meaning": "well, good",
+    "meaningTh": "ดี",
     "variants": [
       "bene-",
       "beni- (rare, before certain consonants)"
@@ -128,10 +312,95 @@
     ]
   },
   {
+    "id": "la-cedere",
+    "form": "cēdō (I yield, go); cēdere (infinitive)",
+    "sourceLanguage": "Latin",
+    "meaning": "to yield, give way, go",
+    "meaningTh": "ถอยให้ ยอม ไป",
+    "variants": [
+      "-cede"
+    ],
+    "family": [
+      {
+        "word": "concede",
+        "relationTh": "con- + cedere (ถอย ยอม) = ยอมถอยให้ จึงแปลว่ายอมรับ"
+      },
+      {
+        "word": "precede",
+        "relationTh": "prae- (ก่อน) + cedere (ไป) = ไปก่อน"
+      }
+    ],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: cedo",
+        "url": "https://en.wiktionary.org/wiki/cedo",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: concede",
+        "url": "https://en.wiktionary.org/wiki/concede",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: praecedo",
+        "url": "https://en.wiktionary.org/wiki/praecedo",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "la-circum",
+    "form": "circum-",
+    "sourceLanguage": "Latin",
+    "meaning": "around",
+    "meaningTh": "รอบ",
+    "variants": [
+      "circum-"
+    ],
+    "family": [
+      {
+        "word": "circumstance",
+        "relationTh": "circum- (รอบ) + stare (ยืน) = สิ่งที่ยืนล้อมรอบ จึงแปลว่าสภาพแวดล้อมของเรื่อง"
+      },
+      {
+        "word": "circumlocution",
+        "relationTh": "circum- (รอบ) + loqui (พูด) = พูดวนรอบๆ จึงแปลว่าพูดอ้อมค้อม"
+      }
+    ],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: circum",
+        "url": "https://en.wiktionary.org/wiki/circum",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: circumsto",
+        "url": "https://en.wiktionary.org/wiki/circumsto",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: circumlocution",
+        "url": "https://en.wiktionary.org/wiki/circumlocution",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "la-com",
     "form": "com- (preposition cum, \"with\")",
     "sourceLanguage": "Latin",
     "meaning": "together, with",
+    "meaningTh": "ร่วมกัน ด้วยกัน",
     "variants": [
       "com-",
       "co-",
@@ -183,10 +452,241 @@
     ]
   },
   {
+    "id": "la-credere",
+    "form": "crēdō (I believe); crēdere (infinitive)",
+    "sourceLanguage": "Latin",
+    "meaning": "to believe",
+    "meaningTh": "เชื่อ",
+    "variants": [
+      "cred-",
+      "-cred-"
+    ],
+    "family": [
+      {
+        "word": "credible",
+        "relationTh": "credere (เชื่อ) + -ible (ที่สามารถ) = ที่เชื่อได้"
+      },
+      {
+        "word": "incredulous",
+        "relationTh": "in- (ไม่) + credere (เชื่อ) = ไม่เชื่อ"
+      }
+    ],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: credo",
+        "url": "https://en.wiktionary.org/wiki/credo",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: credible",
+        "url": "https://en.wiktionary.org/wiki/credible",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: incredulus",
+        "url": "https://en.wiktionary.org/wiki/incredulus",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "la-dicere",
+    "form": "dīcō (I say); dīcere (infinitive)",
+    "sourceLanguage": "Latin",
+    "meaning": "to say, speak",
+    "meaningTh": "พูด กล่าว",
+    "variants": [
+      "-dict"
+    ],
+    "family": [
+      {
+        "word": "contradict",
+        "relationTh": "contra- (ต้าน) + dicere (พูด) = พูดต้าน จึงแปลว่าขัดแย้ง"
+      },
+      {
+        "word": "predict",
+        "relationTh": "prae- (ก่อน) + dicere (พูด) = พูดไว้ก่อน จึงแปลว่าทำนาย"
+      }
+    ],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: dico",
+        "url": "https://en.wiktionary.org/wiki/dico",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: predict",
+        "url": "https://en.wiktionary.org/wiki/predict",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: contradico",
+        "url": "https://en.wiktionary.org/wiki/contradico",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "la-dis",
+    "form": "dis-",
+    "sourceLanguage": "Latin",
+    "meaning": "apart",
+    "meaningTh": "แยกออก",
+    "variants": [
+      "di-",
+      "dis-"
+    ],
+    "family": [
+      {
+        "word": "diverse",
+        "relationTh": "dis- (แยก) + vertere (หัน) = หันไปคนละทาง จึงแปลว่าหลากหลาย"
+      },
+      {
+        "word": "distribute",
+        "relationTh": "dis- (แยก) + tribuere (ให้) = ให้แยกกันไป จึงแปลว่าแจกจ่าย"
+      }
+    ],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: dis-",
+        "url": "https://en.wiktionary.org/wiki/dis-",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: distribute",
+        "url": "https://en.wiktionary.org/wiki/distribute",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: diverse",
+        "url": "https://en.wiktionary.org/wiki/diverse",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "la-ex",
+    "form": "ex-",
+    "sourceLanguage": "Latin",
+    "meaning": "out, out of",
+    "meaningTh": "ออก",
+    "variants": [
+      "e-",
+      "ex-"
+    ],
+    "family": [
+      {
+        "word": "eloquent",
+        "relationTh": "e- (ออก) + loqui (พูด) = พูดออกมาได้ดี จึงหมายถึงมีวาทศิลป์"
+      },
+      {
+        "word": "extract",
+        "relationTh": "ex- (ออก) + trahere (ดึง) = ดึงออกมา"
+      }
+    ],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: ex",
+        "url": "https://en.wiktionary.org/wiki/ex",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: ex-",
+        "url": "https://en.wiktionary.org/wiki/ex-",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: extract",
+        "url": "https://en.wiktionary.org/wiki/extract",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: eloquor",
+        "url": "https://en.wiktionary.org/wiki/eloquor",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "la-fluere",
+    "form": "fluō (I flow); fluere (infinitive)",
+    "sourceLanguage": "Latin",
+    "meaning": "to flow",
+    "meaningTh": "ไหล",
+    "variants": [
+      "-flu-",
+      "fluct-"
+    ],
+    "family": [
+      {
+        "word": "superfluous",
+        "relationTh": "super- (เหนือ เกิน) + fluere (ไหล) = ไหลล้น จึงแปลว่าเกินจำเป็น"
+      },
+      {
+        "word": "fluctuate",
+        "relationTh": "fluctus (คลื่น) มาจาก fluere (ไหล) = ขึ้นลงเหมือนคลื่น"
+      },
+      {
+        "word": "influence",
+        "relationTh": "in- (เข้าไป) + fluere (ไหล) = ไหลเข้าไป จึงแปลว่ามีผลต่อ"
+      }
+    ],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: fluo",
+        "url": "https://en.wiktionary.org/wiki/fluo",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: influo",
+        "url": "https://en.wiktionary.org/wiki/influo",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: fluctus",
+        "url": "https://en.wiktionary.org/wiki/fluctus",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: superfluous",
+        "url": "https://en.wiktionary.org/wiki/superfluous",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "la-haerere",
     "form": "haereō (I stick); haerēre (infinitive)",
     "sourceLanguage": "Latin",
     "meaning": "to stick, cling, adhere",
+    "meaningTh": "ติด เกาะ",
     "variants": [
       "haereo",
       "haerere",
@@ -267,10 +767,72 @@
     ]
   },
   {
+    "id": "la-in",
+    "form": "in-",
+    "sourceLanguage": "Latin",
+    "meaning": "into, in",
+    "meaningTh": "เข้าไป ใน",
+    "variants": [
+      "in-"
+    ],
+    "family": [
+      {
+        "word": "infer",
+        "relationTh": "in- (เข้าไปใน) + ferre (แบก นำ) = นำข้อสรุปเข้ามาจากหลักฐาน"
+      },
+      {
+        "word": "induce",
+        "relationTh": "in- (เข้าไป) + ducere (นำ) = นำเข้าไปสู่ จึงแปลว่าชักนำให้เกิด"
+      },
+      {
+        "word": "inhibit",
+        "relationTh": "in- + habere (ถือ จับไว้) = จับรั้งไว้ จึงแปลว่ายับยั้ง"
+      },
+      {
+        "word": "influence",
+        "relationTh": "in- (เข้าไป) + fluere (ไหล) = ไหลเข้าไป จึงแปลว่ามีผลต่อ"
+      }
+    ],
+    "falseFamily": [
+      {
+        "word": "incredulous",
+        "reasonTh": "in- ในคำนี้แปลว่า \"ไม่\" เป็นคนละคำกับ in- ที่แปลว่า \"เข้าไปใน\" แม้สะกดเหมือนกัน"
+      }
+    ],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: in",
+        "url": "https://en.wiktionary.org/wiki/in",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: in-",
+        "url": "https://en.wiktionary.org/wiki/in-",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: infer",
+        "url": "https://en.wiktionary.org/wiki/infer",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: induce",
+        "url": "https://en.wiktionary.org/wiki/induce",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "la-loqui",
     "form": "loquor (I speak); loquī (infinitive)",
     "sourceLanguage": "Latin",
     "meaning": "to speak, talk",
+    "meaningTh": "พูด",
     "variants": [
       "loquor",
       "loqui",
@@ -351,10 +913,138 @@
     ]
   },
   {
+    "id": "la-prae",
+    "form": "prae-",
+    "sourceLanguage": "Latin",
+    "meaning": "before",
+    "meaningTh": "ก่อน",
+    "variants": [
+      "pre-"
+    ],
+    "family": [
+      {
+        "word": "predict",
+        "relationTh": "prae- (ก่อน) + dicere (พูด) = พูดไว้ก่อน จึงแปลว่าทำนาย"
+      },
+      {
+        "word": "precede",
+        "relationTh": "prae- (ก่อน) + cedere (ไป) = ไปก่อน"
+      }
+    ],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: prae-",
+        "url": "https://en.wiktionary.org/wiki/prae-",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: predict",
+        "url": "https://en.wiktionary.org/wiki/predict",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: praecedo",
+        "url": "https://en.wiktionary.org/wiki/praecedo",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "la-sequi",
+    "form": "sequor (I follow); sequī (infinitive)",
+    "sourceLanguage": "Latin",
+    "meaning": "to follow",
+    "meaningTh": "ตาม",
+    "variants": [
+      "-sequ-"
+    ],
+    "family": [
+      {
+        "word": "consequence",
+        "relationTh": "con- + sequi (ตาม) = สิ่งที่ตามมา จึงแปลว่าผลลัพธ์"
+      },
+      {
+        "word": "obsequious",
+        "relationTh": "ob- (ไปทาง) + sequi (ตาม) = คอยตามใจ จึงแปลว่าประจบ"
+      }
+    ],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: sequor",
+        "url": "https://en.wiktionary.org/wiki/sequor",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: consequor",
+        "url": "https://en.wiktionary.org/wiki/consequor",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: obsequious",
+        "url": "https://en.wiktionary.org/wiki/obsequious",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "la-specere",
+    "form": "speciō (I look at); specere (infinitive)",
+    "sourceLanguage": "Latin",
+    "meaning": "to look at, watch",
+    "meaningTh": "มอง",
+    "variants": [
+      "-spic-",
+      "-spect-"
+    ],
+    "family": [
+      {
+        "word": "conspicuous",
+        "relationTh": "con- + specere (มอง) = มองแล้วสังเกตเห็นทันที จึงแปลว่าเด่นสะดุดตา"
+      },
+      {
+        "word": "perspective",
+        "relationTh": "per- (ทะลุ) + specere (มอง) = มองทะลุ จึงเป็นมุมมอง"
+      }
+    ],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: conspicuous",
+        "url": "https://en.wiktionary.org/wiki/conspicuous",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: specio",
+        "url": "https://en.wiktionary.org/wiki/specio",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: perspective",
+        "url": "https://en.wiktionary.org/wiki/perspective",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "la-stare",
     "form": "stō (I stand); stāre (infinitive)",
     "sourceLanguage": "Latin",
     "meaning": "to stand",
+    "meaningTh": "ยืน",
     "variants": [
       "sto",
       "stare",
@@ -434,6 +1124,7 @@
     "form": "sub-",
     "sourceLanguage": "Latin",
     "meaning": "under, beneath, up to",
+    "meaningTh": "ใต้ ข้างล่าง",
     "variants": [
       "sub-",
       "sup-",
@@ -488,10 +1179,95 @@
     ]
   },
   {
+    "id": "la-trahere",
+    "form": "trahō (I pull); trahere (infinitive)",
+    "sourceLanguage": "Latin",
+    "meaning": "to pull, draw, drag",
+    "meaningTh": "ดึง ลาก",
+    "variants": [
+      "-tract"
+    ],
+    "family": [
+      {
+        "word": "abstract",
+        "relationTh": "abs- (ออกไป) + trahere (ดึง) = ดึงแนวคิดออกจากของจริง จึงแปลว่านามธรรม"
+      },
+      {
+        "word": "extract",
+        "relationTh": "ex- (ออก) + trahere (ดึง) = ดึงออกมา"
+      }
+    ],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: traho",
+        "url": "https://en.wiktionary.org/wiki/traho",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: abstract",
+        "url": "https://en.wiktionary.org/wiki/abstract",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: extract",
+        "url": "https://en.wiktionary.org/wiki/extract",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "la-tribuere",
+    "form": "tribuō (I give); tribuere (infinitive)",
+    "sourceLanguage": "Latin",
+    "meaning": "to give, bestow",
+    "meaningTh": "ให้ มอบ",
+    "variants": [
+      "-tribute"
+    ],
+    "family": [
+      {
+        "word": "contribute",
+        "relationTh": "con- (ร่วมกัน) + tribuere (ให้) = ให้ร่วมกัน จึงแปลว่ามีส่วนช่วย"
+      },
+      {
+        "word": "distribute",
+        "relationTh": "dis- (แยก) + tribuere (ให้) = ให้แยกกันไป จึงแปลว่าแจกจ่าย"
+      }
+    ],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: tribuo",
+        "url": "https://en.wiktionary.org/wiki/tribuo",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: contribute",
+        "url": "https://en.wiktionary.org/wiki/contribute",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: distribute",
+        "url": "https://en.wiktionary.org/wiki/distribute",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "la-velle",
     "form": "velle (infinitive); volō (I wish/want)",
     "sourceLanguage": "Latin",
     "meaning": "to wish, want",
+    "meaningTh": "ปรารถนา ต้องการ",
     "variants": [
       "volo",
       "velle",
@@ -567,6 +1343,59 @@
       {
         "name": "Wiktionary: velleity (English) — < Medieval Latin velleitas < velle",
         "url": "https://en.wiktionary.org/wiki/velleity",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "la-vocare",
+    "form": "vocō (I call); vocāre (infinitive)",
+    "sourceLanguage": "Latin",
+    "meaning": "to call",
+    "meaningTh": "เรียก",
+    "variants": [
+      "-voc-",
+      "-voke"
+    ],
+    "family": [
+      {
+        "word": "advocate",
+        "relationTh": "ad- (ไปหา) + vocare (เรียก) = เรียกมาช่วยพูดแทน จึงกลายเป็นสนับสนุน"
+      },
+      {
+        "word": "provoke",
+        "relationTh": "pro- (ข้างหน้า) + vocare (เรียก) = เรียกออกมา จึงแปลว่ากระตุ้นหรือยั่วยุ"
+      },
+      {
+        "word": "equivocal",
+        "relationTh": "aequus (เท่ากัน) + vocare (เรียก) = เรียกได้เท่ากันสองทาง จึงแปลว่ากำกวม"
+      }
+    ],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: voco",
+        "url": "https://en.wiktionary.org/wiki/voco",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: advoco",
+        "url": "https://en.wiktionary.org/wiki/advoco",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: provoco",
+        "url": "https://en.wiktionary.org/wiki/provoco",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: aequivocus",
+        "url": "https://en.wiktionary.org/wiki/aequivocus",
         "license": "CC BY-SA 4.0",
         "retrievedAt": "2026-12-25"
       }

@@ -1,0 +1,119 @@
+{
+  "id": "en-photosynthesis",
+  "headword": "photosynthesis",
+  "ipa": "/ˌfoʊ.toʊˈsɪn.θə.sɪs/",
+  "examTags": [
+    "TBAT",
+    "TOEFL"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "defEn": "the process by which plants use light to make food from water and carbon dioxide",
+      "meaningTh": "การสังเคราะห์ด้วยแสง",
+      "example": "During photosynthesis, green plants release oxygen.",
+      "collocations": [
+        "rate of photosynthesis",
+        "during photosynthesis",
+        "photosynthesis requires light"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "photo- (แสง) + synthesis (การประกอบเข้าด้วยกัน) = สร้างสารโดยใช้แสง",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "prefix",
+        "surfaceForm": "photo-",
+        "sourceLanguage": "Ancient Greek",
+        "meaning": "light"
+      },
+      {
+        "rootId": "grc-syn",
+        "type": "prefix",
+        "surfaceForm": "syn-",
+        "sourceLanguage": "Ancient Greek",
+        "meaning": "together"
+      },
+      {
+        "rootId": "grc-tithenai",
+        "type": "root",
+        "surfaceForm": "-thesis",
+        "sourceLanguage": "Ancient Greek",
+        "meaning": "a placing"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Ancient Greek",
+        "form": "φῶς",
+        "gloss": "light",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Ancient Greek",
+        "form": "σύνθεσις",
+        "gloss": "a putting together; composition",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Latin",
+        "form": "synthesis",
+        "gloss": "composition",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "English",
+        "form": "photosynthesis",
+        "gloss": "making food with light",
+        "period": null,
+        "relation": "compound"
+      }
+    ],
+    "semanticShiftTh": "เป็นศัพท์วิทยาศาสตร์ที่ประกอบขึ้นในภาษาอังกฤษจากส่วนคำที่มีรากกรีก",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: photosynthesis",
+        "url": "https://en.wiktionary.org/wiki/photosynthesis",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: photo-",
+        "url": "https://en.wiktionary.org/wiki/photo-",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: synthesis",
+        "url": "https://en.wiktionary.org/wiki/synthesis",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: σύν",
+        "url": "https://en.wiktionary.org/wiki/%CF%83%CF%8D%CE%BD",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: τίθημι",
+        "url": "https://en.wiktionary.org/wiki/%CF%84%CE%AF%CE%B8%CE%B7%CE%BC%CE%B9",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "en-inhibit",
+  "headword": "inhibit",
+  "ipa": "/ɪnˈhɪbɪt/",
+  "examTags": [
+    "TOEFL",
+    "TBAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "defEn": "to slow down or prevent a process",
+      "meaningTh": "ยับยั้ง",
+      "example": "Low temperatures inhibit the growth of bacteria.",
+      "collocations": [
+        "inhibit growth",
+        "inhibit an enzyme",
+        "strongly inhibit"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "in- + habere (ถือ จับไว้) = จับรั้งไว้ จึงแปลว่ายับยั้ง",
+    "morphemes": [
+      {
+        "rootId": "la-in",
+        "type": "prefix",
+        "surfaceForm": "in-",
+        "sourceLanguage": "Latin",
+        "meaning": "in"
+      },
+      {
+        "rootId": null,
+        "type": "root",
+        "surfaceForm": "-hibit",
+        "sourceLanguage": "Latin",
+        "meaning": "to have, hold"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Latin",
+        "form": "habeō",
+        "gloss": "to have, hold, keep",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "inhibeō",
+        "gloss": "to hold in, check, restrain",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Latin",
+        "form": "inhibitus",
+        "gloss": "held in, restrained",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "English",
+        "form": "inhibit",
+        "gloss": "to restrain or slow",
+        "period": null,
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "จาก \"รั้งไว้\" ใช้มากในวิทยาศาสตร์กับการยับยั้งกระบวนการ",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: inhibit",
+        "url": "https://en.wiktionary.org/wiki/inhibit",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: in",
+        "url": "https://en.wiktionary.org/wiki/in",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-inhibit-q1",
+      "type": "context",
+      "text": "Salt can ____ the growth of mould, which is why it has long been used to keep food fresh.",
+      "options": [
+        {
+          "text": "inhibit",
+          "correct": true
+        },
+        {
+          "text": "accelerate",
+          "correct": false
+        },
+        {
+          "text": "encourage",
+          "correct": false
+        },
+        {
+          "text": "nourish",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

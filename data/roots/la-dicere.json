@@ -1,0 +1,42 @@
+{
+  "id": "la-dicere",
+  "form": "dīcō (I say); dīcere (infinitive)",
+  "sourceLanguage": "Latin",
+  "meaning": "to say, speak",
+  "meaningTh": "พูด กล่าว",
+  "variants": [
+    "-dict"
+  ],
+  "family": [
+    {
+      "word": "contradict",
+      "relationTh": "contra- (ต้าน) + dicere (พูด) = พูดต้าน จึงแปลว่าขัดแย้ง"
+    },
+    {
+      "word": "predict",
+      "relationTh": "prae- (ก่อน) + dicere (พูด) = พูดไว้ก่อน จึงแปลว่าทำนาย"
+    }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    {
+      "name": "Wiktionary: dico",
+      "url": "https://en.wiktionary.org/wiki/dico",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: predict",
+      "url": "https://en.wiktionary.org/wiki/predict",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: contradico",
+      "url": "https://en.wiktionary.org/wiki/contradico",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "en-predict",
+  "headword": "predict",
+  "ipa": "/pɹɪˈdɪkt/",
+  "examTags": [
+    "TOEFL",
+    "IELTS"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "defEn": "to say what will happen in the future",
+      "meaningTh": "ทำนาย คาดการณ์",
+      "example": "Scientists can predict the path of a storm several days early.",
+      "collocations": [
+        "predict the future",
+        "accurately predict",
+        "predict an outcome"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "prae- (ก่อน) + dicere (พูด) = พูดไว้ก่อน จึงแปลว่าทำนาย",
+    "morphemes": [
+      {
+        "rootId": "la-prae",
+        "type": "prefix",
+        "surfaceForm": "pre-",
+        "sourceLanguage": "Latin",
+        "meaning": "before"
+      },
+      {
+        "rootId": "la-dicere",
+        "type": "root",
+        "surfaceForm": "-dict",
+        "sourceLanguage": "Latin",
+        "meaning": "to say"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Proto-Indo-European",
+        "form": "*deyḱ-",
+        "gloss": "root behind Latin dicere",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "dīcō",
+        "gloss": "to say",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "praedīcō",
+        "gloss": "to mention beforehand",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "English",
+        "form": "predict",
+        "gloss": "to foretell",
+        "period": "early 17th century",
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "จาก \"กล่าวไว้ล่วงหน้า\" เป็น \"บอกสิ่งที่จะเกิดขึ้น\"",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: predict",
+        "url": "https://en.wiktionary.org/wiki/predict",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: prae-",
+        "url": "https://en.wiktionary.org/wiki/prae-",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: dico",
+        "url": "https://en.wiktionary.org/wiki/dico",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-predict-q1",
+      "type": "context",
+      "text": "Economists ____ a sharp rise in prices next year, though they admit that nobody can be certain.",
+      "options": [
+        {
+          "text": "predict",
+          "correct": true
+        },
+        {
+          "text": "remember",
+          "correct": false
+        },
+        {
+          "text": "regret",
+          "correct": false
+        },
+        {
+          "text": "prohibit",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

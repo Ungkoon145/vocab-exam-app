@@ -1,0 +1,132 @@
+{
+  "id": "en-advocate",
+  "headword": "advocate",
+  "ipa": "/ˈæd.və.keɪt/",
+  "examTags": [
+    "SAT",
+    "IELTS"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "defEn": "to support or recommend an idea publicly",
+      "meaningTh": "สนับสนุนหรือเรียกร้องอย่างเปิดเผย",
+      "example": "Many doctors advocate a diet that is rich in vegetables.",
+      "collocations": [
+        "advocate for change",
+        "advocate a policy",
+        "strongly advocate"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "ad- (ไปหา) + vocare (เรียก) = เรียกมาช่วยพูดแทน จึงกลายเป็นสนับสนุน",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "prefix",
+        "surfaceForm": "ad-",
+        "sourceLanguage": "Latin",
+        "meaning": "to, towards"
+      },
+      {
+        "rootId": "la-vocare",
+        "type": "root",
+        "surfaceForm": "-voc-",
+        "sourceLanguage": "Latin",
+        "meaning": "to call"
+      },
+      {
+        "rootId": null,
+        "type": "suffix",
+        "surfaceForm": "-ate",
+        "sourceLanguage": "Latin",
+        "meaning": "verb ending"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Latin",
+        "form": "advocare",
+        "gloss": "to call for",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Latin",
+        "form": "advocatus",
+        "gloss": "an advocate",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Old French",
+        "form": "advocat",
+        "gloss": "advocate",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "Middle English",
+        "form": "advocat",
+        "gloss": "advocate",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "English",
+        "form": "advocate",
+        "gloss": "to argue in favour of",
+        "period": null,
+        "relation": "inherited"
+      }
+    ],
+    "semanticShiftTh": "คำนามมาก่อน คือผู้ที่ถูกเรียกมา แล้วจึงเกิดคำกริยาในความหมาย \"พูดสนับสนุน\"",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: advocate",
+        "url": "https://en.wiktionary.org/wiki/advocate",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: voco",
+        "url": "https://en.wiktionary.org/wiki/voco",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-advocate-q1",
+      "type": "context",
+      "text": "Rather than staying neutral, the scientists chose to ____ stricter limits on pollution, writing letters that explained why the new rules were needed.",
+      "options": [
+        {
+          "text": "advocate",
+          "correct": true
+        },
+        {
+          "text": "oppose",
+          "correct": false
+        },
+        {
+          "text": "ignore",
+          "correct": false
+        },
+        {
+          "text": "conceal",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

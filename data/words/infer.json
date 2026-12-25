@@ -1,0 +1,118 @@
+{
+  "id": "en-infer",
+  "headword": "infer",
+  "ipa": "/ɪnˈfɝ/",
+  "examTags": [
+    "SAT",
+    "TOEFL"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "defEn": "to work out something from evidence rather than from a direct statement",
+      "meaningTh": "อนุมาน สรุปจากหลักฐาน",
+      "example": "From the wet umbrellas, we can infer that it is raining outside.",
+      "collocations": [
+        "infer from",
+        "infer a meaning",
+        "reasonably infer"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "in- (เข้าไปใน) + ferre (แบก นำ) = นำข้อสรุปเข้ามาจากหลักฐาน",
+    "morphemes": [
+      {
+        "rootId": "la-in",
+        "type": "prefix",
+        "surfaceForm": "in-",
+        "sourceLanguage": "Latin",
+        "meaning": "into, in"
+      },
+      {
+        "rootId": null,
+        "type": "root",
+        "surfaceForm": "-fer",
+        "sourceLanguage": "Latin",
+        "meaning": "to bear, carry"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Proto-Indo-European",
+        "form": "*bʰer-",
+        "gloss": "to bear, carry",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "ferō",
+        "gloss": "bear, carry",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "inferō",
+        "gloss": "literally \"carry forward, bear in\"",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "English",
+        "form": "infer",
+        "gloss": "to conclude from a premise",
+        "period": null,
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "จากการ \"แบกเข้าไป\" ทางกายภาพ เป็นอุปมาของการนำข้อสรุปมาจากข้อมูล",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: infer",
+        "url": "https://en.wiktionary.org/wiki/infer",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: in",
+        "url": "https://en.wiktionary.org/wiki/in",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-infer-q1",
+      "type": "context",
+      "text": "The author never says when the letter was written, but readers can ____ the date from the events it mentions.",
+      "options": [
+        {
+          "text": "infer",
+          "correct": true
+        },
+        {
+          "text": "forget",
+          "correct": false
+        },
+        {
+          "text": "invent",
+          "correct": false
+        },
+        {
+          "text": "erase",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

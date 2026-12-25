@@ -1,0 +1,119 @@
+{
+  "id": "en-conspicuous",
+  "headword": "conspicuous",
+  "ipa": "/kənˈspɪk.ju.əs/",
+  "examTags": [
+    "SAT",
+    "CUAAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "defEn": "very easy to see or notice",
+      "meaningTh": "เห็นได้ชัด สะดุดตา",
+      "example": "The bright red door was conspicuous among the plain grey houses.",
+      "collocations": [
+        "conspicuous absence",
+        "highly conspicuous",
+        "conspicuous consumption"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "con- + specere (มอง) = มองแล้วสังเกตเห็นทันที จึงแปลว่าเด่นสะดุดตา",
+    "morphemes": [
+      {
+        "rootId": "la-com",
+        "type": "prefix",
+        "surfaceForm": "con-",
+        "sourceLanguage": "Latin",
+        "meaning": "together; thoroughly"
+      },
+      {
+        "rootId": "la-specere",
+        "type": "root",
+        "surfaceForm": "-spic-",
+        "sourceLanguage": "Latin",
+        "meaning": "to look at"
+      },
+      {
+        "rootId": null,
+        "type": "suffix",
+        "surfaceForm": "-uous",
+        "sourceLanguage": "Latin",
+        "meaning": "adjective ending"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Proto-Indo-European",
+        "form": "*speḱ-",
+        "gloss": "root behind Latin specere",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "conspicere",
+        "gloss": "to notice",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Latin",
+        "form": "conspicuus",
+        "gloss": "visible, striking",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "English",
+        "form": "conspicuous",
+        "gloss": "easy to notice",
+        "period": null,
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "จาก \"มองเห็นได้\" เน้นขึ้นเป็น \"เด่นจนต้องสังเกต\"",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: conspicuous",
+        "url": "https://en.wiktionary.org/wiki/conspicuous",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-conspicuous-q1",
+      "type": "context",
+      "text": "Against the white snow, the black fox was ____, and every hiker on the ridge pointed at it.",
+      "options": [
+        {
+          "text": "conspicuous",
+          "correct": true
+        },
+        {
+          "text": "invisible",
+          "correct": false
+        },
+        {
+          "text": "camouflaged",
+          "correct": false
+        },
+        {
+          "text": "ordinary",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

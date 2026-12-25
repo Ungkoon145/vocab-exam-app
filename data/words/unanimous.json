@@ -1,0 +1,118 @@
+{
+  "id": "en-unanimous",
+  "headword": "unanimous",
+  "ipa": "/juˈnænəməs/",
+  "examTags": [
+    "SAT",
+    "IELTS"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "defEn": "agreed by everyone in a group",
+      "meaningTh": "เป็นเอกฉันท์",
+      "example": "The jury reached a unanimous decision after two hours.",
+      "collocations": [
+        "unanimous decision",
+        "unanimous vote",
+        "unanimous support"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "unus (หนึ่ง) + animus (ใจ) = ใจเดียวกัน จึงแปลว่าเป็นเอกฉันท์",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "root",
+        "surfaceForm": "un-",
+        "sourceLanguage": "Latin",
+        "meaning": "one"
+      },
+      {
+        "rootId": "la-animus",
+        "type": "root",
+        "surfaceForm": "-anim-",
+        "sourceLanguage": "Latin",
+        "meaning": "mind"
+      },
+      {
+        "rootId": null,
+        "type": "suffix",
+        "surfaceForm": "-ous",
+        "sourceLanguage": "Latin",
+        "meaning": "adjective ending"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Latin",
+        "form": "animus",
+        "gloss": "mind",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "ūnanimus",
+        "gloss": "of one mind",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "English",
+        "form": "unanimous",
+        "gloss": "agreed by all",
+        "period": null,
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "จาก \"มีใจเดียวกัน\" ใช้เจาะจงกับการลงความเห็นที่ทุกคนเห็นตรงกัน",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: unanimous",
+        "url": "https://en.wiktionary.org/wiki/unanimous",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: animus",
+        "url": "https://en.wiktionary.org/wiki/animus",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-unanimous-q1",
+      "type": "context",
+      "text": "Not one council member objected; the vote to build the library was ____.",
+      "options": [
+        {
+          "text": "unanimous",
+          "correct": true
+        },
+        {
+          "text": "divided",
+          "correct": false
+        },
+        {
+          "text": "secret",
+          "correct": false
+        },
+        {
+          "text": "delayed",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

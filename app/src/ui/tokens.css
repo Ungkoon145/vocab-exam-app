@@ -52,7 +52,7 @@
   --route-proto-italic: #3C4FB0;
   --route-latin: #C21E6B;
   --route-greek: #0E8A8F;
-  --route-old-french: #2444D1;
+  --route-old-french: #2444D1; --route-german: #11883E;
   --route-arrival: var(--accent);
 
   --grid-dot: #E8D7AF; /* faint coordinate-grid dot — barely-there, not noise */
@@ -95,7 +95,7 @@
   --route-proto-italic: #8FA0FF;
   --route-latin: #F074AC;
   --route-greek: #4FD4D8;
-  --route-old-french: #7E95FF;
+  --route-old-french: #7E95FF; --route-german: #6BD693;
   --route-arrival: var(--accent);
 
   --grid-dot: #272A50;
@@ -165,7 +165,7 @@
     --route-proto-italic: #8FA0FF;
     --route-latin: #F074AC;
     --route-greek: #4FD4D8;
-    --route-old-french: #7E95FF;
+    --route-old-french: #7E95FF; --route-german: #6BD693;
     --route-arrival: var(--accent);
 
     --grid-dot: #272A50;

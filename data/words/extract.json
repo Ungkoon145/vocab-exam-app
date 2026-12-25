@@ -1,0 +1,124 @@
+{
+  "id": "en-extract",
+  "headword": "extract",
+  "ipa": "/ɪkˈstɹækt/",
+  "examTags": [
+    "TOEFL",
+    "TBAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "defEn": "to take something out, often with effort or a special process",
+      "meaningTh": "สกัด ดึงออก",
+      "example": "Engineers extract oil from deep beneath the sea.",
+      "collocations": [
+        "extract oil",
+        "extract information",
+        "extract DNA"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "ex- (ออก) + trahere (ดึง) = ดึงออกมา",
+    "morphemes": [
+      {
+        "rootId": "la-ex",
+        "type": "prefix",
+        "surfaceForm": "ex-",
+        "sourceLanguage": "Latin",
+        "meaning": "out of"
+      },
+      {
+        "rootId": "la-trahere",
+        "type": "root",
+        "surfaceForm": "-tract",
+        "sourceLanguage": "Latin",
+        "meaning": "to drag, pull"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Latin",
+        "form": "trahō",
+        "gloss": "to drag",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "extrahō",
+        "gloss": "to drag out",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Latin",
+        "form": "extractum",
+        "gloss": "drawn out",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "English",
+        "form": "extract",
+        "gloss": "to take out",
+        "period": null,
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "ความหมายหลักยังเป็น \"ดึงออก\" แต่กว้างขึ้นใช้กับข้อมูลและสารเคมีได้",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: extract",
+        "url": "https://en.wiktionary.org/wiki/extract",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: ex",
+        "url": "https://en.wiktionary.org/wiki/ex",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: traho",
+        "url": "https://en.wiktionary.org/wiki/traho",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-extract-q1",
+      "type": "context",
+      "text": "Chemists use a solvent to ____ the oil from the crushed seeds, leaving the dry shells behind.",
+      "options": [
+        {
+          "text": "extract",
+          "correct": true
+        },
+        {
+          "text": "insert",
+          "correct": false
+        },
+        {
+          "text": "bury",
+          "correct": false
+        },
+        {
+          "text": "replace",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

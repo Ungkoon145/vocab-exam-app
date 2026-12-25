@@ -1,0 +1,123 @@
+{
+  "id": "en-precede",
+  "headword": "precede",
+  "ipa": "/pɹɪˈsid/",
+  "examTags": [
+    "TOEFL",
+    "SAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "defEn": "to come or happen before something",
+      "meaningTh": "เกิดขึ้นก่อน มาก่อน",
+      "example": "Dark clouds usually precede a storm.",
+      "collocations": [
+        "precede an event",
+        "immediately precede",
+        "precede the main course"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "prae- (ก่อน) + cedere (ไป) = ไปก่อน",
+    "morphemes": [
+      {
+        "rootId": "la-prae",
+        "type": "prefix",
+        "surfaceForm": "pre-",
+        "sourceLanguage": "Latin",
+        "meaning": "before"
+      },
+      {
+        "rootId": "la-cedere",
+        "type": "root",
+        "surfaceForm": "-cede",
+        "sourceLanguage": "Latin",
+        "meaning": "to go, yield"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Latin",
+        "form": "praecēdō",
+        "gloss": "to go before",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Middle French",
+        "form": "précéder",
+        "gloss": "to precede",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "English",
+        "form": "precede",
+        "gloss": "to come before",
+        "period": null,
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "จาก \"เดินนำหน้า\" กว้างขึ้นเป็น \"เกิดก่อนในลำดับเวลา\"",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: precede",
+        "url": "https://en.wiktionary.org/wiki/precede",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: praecedo",
+        "url": "https://en.wiktionary.org/wiki/praecedo",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: prae-",
+        "url": "https://en.wiktionary.org/wiki/prae-",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: cedo",
+        "url": "https://en.wiktionary.org/wiki/cedo",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-precede-q1",
+      "type": "context",
+      "text": "A short introduction will ____ the main lecture, so latecomers should miss nothing important.",
+      "options": [
+        {
+          "text": "precede",
+          "correct": true
+        },
+        {
+          "text": "replace",
+          "correct": false
+        },
+        {
+          "text": "follow",
+          "correct": false
+        },
+        {
+          "text": "cancel",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

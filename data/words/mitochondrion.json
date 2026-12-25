@@ -1,0 +1,87 @@
+{
+  "id": "en-mitochondrion",
+  "headword": "mitochondrion",
+  "ipa": "/ˌmaɪtəˈkɑndɹiən/",
+  "examTags": [
+    "TBAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "defEn": "a part of a cell that releases energy through respiration",
+      "meaningTh": "ไมโทคอนเดรียน ออร์แกเนลล์ที่สร้างพลังงานให้เซลล์",
+      "example": "Each mitochondrion releases energy that the cell can use.",
+      "collocations": [
+        "mitochondrion membrane",
+        "damaged mitochondrion",
+        "inside the mitochondrion"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "mitos (เส้นด้าย) + chondrion (เม็ดเล็กๆ) = เม็ดคล้ายเส้นด้าย ตั้งชื่อตามรูปร่าง",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "root",
+        "surfaceForm": "mito-",
+        "sourceLanguage": "Ancient Greek",
+        "meaning": "thread"
+      },
+      {
+        "rootId": null,
+        "type": "root",
+        "surfaceForm": "-chondrion",
+        "sourceLanguage": "Ancient Greek",
+        "meaning": "small grain"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Ancient Greek",
+        "form": "μίτος",
+        "gloss": "thread",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Ancient Greek",
+        "form": "χονδρίον",
+        "gloss": "diminutive of chondros, \"grain, morsel\"",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "German",
+        "form": "Mitochondrium",
+        "gloss": "coined by Carl Benda",
+        "period": "1898",
+        "relation": "compound"
+      },
+      {
+        "language": "English",
+        "form": "mitochondrion",
+        "gloss": "energy-releasing organelle",
+        "period": null,
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "ชื่อบอกรูปร่าง (เส้นด้ายกับเม็ด) ไม่ได้บอกหน้าที่ของออร์แกเนลล์",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: mitochondrion",
+        "url": "https://en.wiktionary.org/wiki/mitochondrion",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [],
+  "mnemonicTh": null,
+  "irregularPlural": "mitochondria",
+  "status": "draft"
+}

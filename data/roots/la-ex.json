@@ -1,0 +1,49 @@
+{
+  "id": "la-ex",
+  "form": "ex-",
+  "sourceLanguage": "Latin",
+  "meaning": "out, out of",
+  "meaningTh": "ออก",
+  "variants": [
+    "e-",
+    "ex-"
+  ],
+  "family": [
+    {
+      "word": "eloquent",
+      "relationTh": "e- (ออก) + loqui (พูด) = พูดออกมาได้ดี จึงหมายถึงมีวาทศิลป์"
+    },
+    {
+      "word": "extract",
+      "relationTh": "ex- (ออก) + trahere (ดึง) = ดึงออกมา"
+    }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    {
+      "name": "Wiktionary: ex",
+      "url": "https://en.wiktionary.org/wiki/ex",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: ex-",
+      "url": "https://en.wiktionary.org/wiki/ex-",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: extract",
+      "url": "https://en.wiktionary.org/wiki/extract",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: eloquor",
+      "url": "https://en.wiktionary.org/wiki/eloquor",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    }
+  ]
+}

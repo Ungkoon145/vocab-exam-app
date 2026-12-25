@@ -1,0 +1,124 @@
+{
+  "id": "en-distribute",
+  "headword": "distribute",
+  "ipa": "/dɪˈstɹɪbjut/",
+  "examTags": [
+    "IELTS",
+    "TOEFL"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "defEn": "to give or spread something to many people or places",
+      "meaningTh": "แจกจ่าย กระจาย",
+      "example": "Volunteers distribute food to families every Friday.",
+      "collocations": [
+        "distribute food",
+        "evenly distributed",
+        "distribute leaflets"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "dis- (แยก) + tribuere (ให้) = ให้แยกกันไป จึงแปลว่าแจกจ่าย",
+    "morphemes": [
+      {
+        "rootId": "la-dis",
+        "type": "prefix",
+        "surfaceForm": "dis-",
+        "sourceLanguage": "Latin",
+        "meaning": "apart"
+      },
+      {
+        "rootId": "la-tribuere",
+        "type": "root",
+        "surfaceForm": "-tribute",
+        "sourceLanguage": "Latin",
+        "meaning": "to give, impart"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Latin",
+        "form": "tribuere",
+        "gloss": "to give, impart",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Latin",
+        "form": "distribuere",
+        "gloss": "to divide, distribute",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Latin",
+        "form": "distributus",
+        "gloss": "divided",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "English",
+        "form": "distribute",
+        "gloss": "to share out",
+        "period": null,
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "ความหมายแทบไม่เปลี่ยน คือแบ่งแล้วให้ไปหลายที่",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: distribute",
+        "url": "https://en.wiktionary.org/wiki/distribute",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: dis-",
+        "url": "https://en.wiktionary.org/wiki/dis-",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: tribuo",
+        "url": "https://en.wiktionary.org/wiki/tribuo",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-distribute-q1",
+      "type": "context",
+      "text": "After the earthquake, charities worked to ____ blankets and clean water to every village.",
+      "options": [
+        {
+          "text": "distribute",
+          "correct": true
+        },
+        {
+          "text": "withhold",
+          "correct": false
+        },
+        {
+          "text": "borrow",
+          "correct": false
+        },
+        {
+          "text": "admire",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

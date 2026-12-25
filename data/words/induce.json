@@ -1,0 +1,125 @@
+{
+  "id": "en-induce",
+  "headword": "induce",
+  "ipa": "/ɪnˈduːs/",
+  "examTags": [
+    "TOEFL",
+    "TBAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "defEn": "to cause something to happen",
+      "meaningTh": "ทำให้เกิด ชักนำ เหนี่ยวนำ",
+      "example": "A moving magnet can induce an electric current in a wire.",
+      "collocations": [
+        "induce sleep",
+        "induce a current",
+        "induce a reaction"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "in- (เข้าไป) + ducere (นำ) = นำเข้าไปสู่ จึงแปลว่าชักนำให้เกิด",
+    "morphemes": [
+      {
+        "rootId": "la-in",
+        "type": "prefix",
+        "surfaceForm": "in-",
+        "sourceLanguage": "Latin",
+        "meaning": "into, in"
+      },
+      {
+        "rootId": null,
+        "type": "root",
+        "surfaceForm": "-duce",
+        "sourceLanguage": "Latin",
+        "meaning": "to lead"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Proto-Indo-European",
+        "form": "*dewk-",
+        "gloss": "root behind Latin ducere",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "dūcō",
+        "gloss": "lead, conduct",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "indūcere",
+        "gloss": "lead in, bring in, introduce",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Middle English",
+        "form": "enducen",
+        "gloss": "to induce",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "English",
+        "form": "induce",
+        "gloss": "to bring about",
+        "period": null,
+        "relation": "inherited"
+      }
+    ],
+    "semanticShiftTh": "จาก \"นำเข้าไป\" เป็นการทำให้ผลหรือสภาวะเกิดขึ้น",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: induce",
+        "url": "https://en.wiktionary.org/wiki/induce",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: in",
+        "url": "https://en.wiktionary.org/wiki/in",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-induce-q1",
+      "type": "context",
+      "text": "The warm milk and soft music were meant to ____ sleep, and within minutes the baby was dreaming.",
+      "options": [
+        {
+          "text": "induce",
+          "correct": true
+        },
+        {
+          "text": "interrupt",
+          "correct": false
+        },
+        {
+          "text": "forbid",
+          "correct": false
+        },
+        {
+          "text": "measure",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

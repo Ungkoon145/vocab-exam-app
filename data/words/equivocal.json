@@ -1,0 +1,147 @@
+{
+  "id": "en-equivocal",
+  "headword": "equivocal",
+  "ipa": "/ɪˈkwɪvək(ə)l/",
+  "examTags": [
+    "CUAAT",
+    "SAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "defEn": "unclear because it can be understood in more than one way",
+      "meaningTh": "กำกวม ตีความได้หลายทาง",
+      "example": "The test results were equivocal, so the doctor ordered another scan.",
+      "collocations": [
+        "equivocal answer",
+        "equivocal evidence",
+        "remain equivocal"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "aequus (เท่ากัน) + vocare (เรียก) = เรียกได้เท่ากันสองทาง จึงแปลว่ากำกวม",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "root",
+        "surfaceForm": "equi-",
+        "sourceLanguage": "Latin",
+        "meaning": "equal"
+      },
+      {
+        "rootId": "la-vocare",
+        "type": "root",
+        "surfaceForm": "-voc-",
+        "sourceLanguage": "Latin",
+        "meaning": "to call"
+      },
+      {
+        "rootId": null,
+        "type": "suffix",
+        "surfaceForm": "-al",
+        "sourceLanguage": "Latin",
+        "meaning": "adjective ending"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Latin",
+        "form": "aequus",
+        "gloss": "equal",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Late Latin",
+        "form": "aequivocus",
+        "gloss": "built from \"equal\" and \"having meaning\"",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "English",
+        "form": "equivocal",
+        "gloss": "open to more than one reading",
+        "period": null,
+        "relation": "derived"
+      }
+    ],
+    "semanticShiftTh": "จาก \"มีความหมายเท่ากันหลายทาง\" เป็น \"ไม่ชัดเจน\"",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: equivocal",
+        "url": "https://en.wiktionary.org/wiki/equivocal",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: aequivocus",
+        "url": "https://en.wiktionary.org/wiki/aequivocus",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: voco",
+        "url": "https://en.wiktionary.org/wiki/voco",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-equivocal-q1",
+      "type": "context",
+      "text": "The senator's ____ reply left both supporters and opponents of the bill convinced that he agreed with them.",
+      "options": [
+        {
+          "text": "equivocal",
+          "correct": true
+        },
+        {
+          "text": "unambiguous",
+          "correct": false
+        },
+        {
+          "text": "blunt",
+          "correct": false
+        },
+        {
+          "text": "hostile",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "en-equivocal-q2",
+      "type": "two-blank",
+      "text": "Reporters wanted a ____ answer, but the spokesperson's ____ statement could be read as either a yes or a no.",
+      "options": [
+        {
+          "text": "definite … equivocal",
+          "correct": true
+        },
+        {
+          "text": "vague … equivocal",
+          "correct": false
+        },
+        {
+          "text": "definite … straightforward",
+          "correct": false
+        },
+        {
+          "text": "lengthy … precise",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

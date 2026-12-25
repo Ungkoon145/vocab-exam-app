@@ -1,0 +1,43 @@
+{
+  "id": "la-specere",
+  "form": "speciō (I look at); specere (infinitive)",
+  "sourceLanguage": "Latin",
+  "meaning": "to look at, watch",
+  "meaningTh": "มอง",
+  "variants": [
+    "-spic-",
+    "-spect-"
+  ],
+  "family": [
+    {
+      "word": "conspicuous",
+      "relationTh": "con- + specere (มอง) = มองแล้วสังเกตเห็นทันที จึงแปลว่าเด่นสะดุดตา"
+    },
+    {
+      "word": "perspective",
+      "relationTh": "per- (ทะลุ) + specere (มอง) = มองทะลุ จึงเป็นมุมมอง"
+    }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    {
+      "name": "Wiktionary: conspicuous",
+      "url": "https://en.wiktionary.org/wiki/conspicuous",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: specio",
+      "url": "https://en.wiktionary.org/wiki/specio",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: perspective",
+      "url": "https://en.wiktionary.org/wiki/perspective",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    }
+  ]
+}

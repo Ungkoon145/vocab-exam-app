@@ -3,6 +3,7 @@
   "form": "sub-",
   "sourceLanguage": "Latin",
   "meaning": "under, beneath, up to",
+  "meaningTh": "ใต้ ข้างล่าง",
   "variants": ["sub-", "sup-", "suc-", "suf-", "sug-", "sum-", "sur-", "sus-"],
   "family": [
     { "word": "suggest", "relationTh": "sub- (กลายเป็น sug-) + gero/gerere (นำพา) ผ่าน suggero → suggestus = เสนอแนะ" },

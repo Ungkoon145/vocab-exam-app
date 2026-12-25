@@ -1,0 +1,132 @@
+{
+  "id": "en-superfluous",
+  "headword": "superfluous",
+  "ipa": "/suˈpɝflu.əs/",
+  "examTags": [
+    "SAT",
+    "CUAAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "defEn": "more than is needed; unnecessary",
+      "meaningTh": "เกินความจำเป็น",
+      "example": "The editor removed every superfluous word from the essay.",
+      "collocations": [
+        "superfluous detail",
+        "superfluous information",
+        "seem superfluous"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "super- (เหนือ เกิน) + fluere (ไหล) = ไหลล้น จึงแปลว่าเกินจำเป็น",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "prefix",
+        "surfaceForm": "super-",
+        "sourceLanguage": "Latin",
+        "meaning": "above, over"
+      },
+      {
+        "rootId": "la-fluere",
+        "type": "root",
+        "surfaceForm": "-flu-",
+        "sourceLanguage": "Latin",
+        "meaning": "to flow"
+      },
+      {
+        "rootId": null,
+        "type": "suffix",
+        "surfaceForm": "-ous",
+        "sourceLanguage": "Latin",
+        "meaning": "adjective ending"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Latin",
+        "form": "fluō",
+        "gloss": "flow",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "superfluō",
+        "gloss": "overflow",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Latin",
+        "form": "superfluus",
+        "gloss": "superfluous",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Middle English",
+        "form": "superfluous",
+        "gloss": "superfluous",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "English",
+        "form": "superfluous",
+        "gloss": "more than enough",
+        "period": null,
+        "relation": "inherited"
+      }
+    ],
+    "semanticShiftTh": "จากน้ำที่ \"ไหลล้น\" เป็นอุปมาของสิ่งที่มีมากเกินไป",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: superfluous",
+        "url": "https://en.wiktionary.org/wiki/superfluous",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: fluo",
+        "url": "https://en.wiktionary.org/wiki/fluo",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-superfluous-q1",
+      "type": "context",
+      "text": "The instructions were already perfectly clear, so the extra page of explanation was ____.",
+      "options": [
+        {
+          "text": "superfluous",
+          "correct": true
+        },
+        {
+          "text": "essential",
+          "correct": false
+        },
+        {
+          "text": "urgent",
+          "correct": false
+        },
+        {
+          "text": "missing",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

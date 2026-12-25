@@ -50,6 +50,7 @@
       { "name": "Lewis & Short (via CLD/BBAW): circumsto — hyphenated circum-sto; defines circumstantia", "url": "https://cld.bbaw.de/lemma/lat/circumsto", "license": "CC BY 4.0", "retrievedAt": "2026-12-25" }
     ]
   },
+  "questions": [{"id": "en-substantial-q1", "type": "context", "text": "The charity received a ____ amount of money, enough to build three new schools.", "options": [{"text": "substantial", "correct": true}, {"text": "tiny", "correct": false}, {"text": "trivial", "correct": false}, {"text": "negative", "correct": false}]}],
   "mnemonicTh": null,
   "irregularPlural": null,
   "status": "draft"

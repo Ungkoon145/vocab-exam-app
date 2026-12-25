@@ -1,0 +1,42 @@
+{
+  "id": "la-sequi",
+  "form": "sequor (I follow); sequī (infinitive)",
+  "sourceLanguage": "Latin",
+  "meaning": "to follow",
+  "meaningTh": "ตาม",
+  "variants": [
+    "-sequ-"
+  ],
+  "family": [
+    {
+      "word": "consequence",
+      "relationTh": "con- + sequi (ตาม) = สิ่งที่ตามมา จึงแปลว่าผลลัพธ์"
+    },
+    {
+      "word": "obsequious",
+      "relationTh": "ob- (ไปทาง) + sequi (ตาม) = คอยตามใจ จึงแปลว่าประจบ"
+    }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    {
+      "name": "Wiktionary: sequor",
+      "url": "https://en.wiktionary.org/wiki/sequor",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: consequor",
+      "url": "https://en.wiktionary.org/wiki/consequor",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: obsequious",
+      "url": "https://en.wiktionary.org/wiki/obsequious",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    }
+  ]
+}

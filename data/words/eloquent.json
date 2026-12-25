@@ -1,0 +1,148 @@
+{
+  "id": "en-eloquent",
+  "headword": "eloquent",
+  "ipa": "/ˈɛl.əˌkwənt/",
+  "examTags": [
+    "SAT",
+    "CUAAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "defEn": "able to express ideas clearly and movingly in speech or writing",
+      "meaningTh": "พูดหรือเขียนได้คล่องแคล่วจับใจ",
+      "example": "Her eloquent speech persuaded even the most doubtful members of the committee.",
+      "collocations": [
+        "eloquent speech",
+        "eloquent speaker",
+        "eloquent plea"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "e- (ออก) + loqui (พูด) = พูดออกมาได้ดี จึงหมายถึงมีวาทศิลป์",
+    "morphemes": [
+      {
+        "rootId": "la-ex",
+        "type": "prefix",
+        "surfaceForm": "e-",
+        "sourceLanguage": "Latin",
+        "meaning": "out"
+      },
+      {
+        "rootId": "la-loqui",
+        "type": "root",
+        "surfaceForm": "-loqu-",
+        "sourceLanguage": "Latin",
+        "meaning": "to speak"
+      },
+      {
+        "rootId": null,
+        "type": "suffix",
+        "surfaceForm": "-ent",
+        "sourceLanguage": "Latin",
+        "meaning": "present-participle ending"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Latin",
+        "form": "eloquor",
+        "gloss": "to speak out",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Latin",
+        "form": "eloquens",
+        "gloss": "speaking; having the faculty of speech",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Old French",
+        "form": "eloquent",
+        "gloss": "eloquent",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "English",
+        "form": "eloquent",
+        "gloss": "fluent and persuasive",
+        "period": null,
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "จาก \"พูดออกมา\" แคบลงเป็นการพูดที่ไพเราะและโน้มน้าวใจ",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: eloquent",
+        "url": "https://en.wiktionary.org/wiki/eloquent",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: ex",
+        "url": "https://en.wiktionary.org/wiki/ex",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-eloquent-q1",
+      "type": "context",
+      "text": "The lawyer was so ____ that jurors who had entered the courtroom unconvinced left repeating her phrases.",
+      "options": [
+        {
+          "text": "eloquent",
+          "correct": true
+        },
+        {
+          "text": "inarticulate",
+          "correct": false
+        },
+        {
+          "text": "hesitant",
+          "correct": false
+        },
+        {
+          "text": "obscure",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "en-eloquent-q2",
+      "type": "two-blank",
+      "text": "The speech was so ____ that it ____ even listeners who had arrived determined to disagree.",
+      "options": [
+        {
+          "text": "eloquent … persuaded",
+          "correct": true
+        },
+        {
+          "text": "dull … persuaded",
+          "correct": false
+        },
+        {
+          "text": "eloquent … bored",
+          "correct": false
+        },
+        {
+          "text": "confusing … convinced",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

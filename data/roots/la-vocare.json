@@ -1,0 +1,53 @@
+{
+  "id": "la-vocare",
+  "form": "vocō (I call); vocāre (infinitive)",
+  "sourceLanguage": "Latin",
+  "meaning": "to call",
+  "meaningTh": "เรียก",
+  "variants": [
+    "-voc-",
+    "-voke"
+  ],
+  "family": [
+    {
+      "word": "advocate",
+      "relationTh": "ad- (ไปหา) + vocare (เรียก) = เรียกมาช่วยพูดแทน จึงกลายเป็นสนับสนุน"
+    },
+    {
+      "word": "provoke",
+      "relationTh": "pro- (ข้างหน้า) + vocare (เรียก) = เรียกออกมา จึงแปลว่ากระตุ้นหรือยั่วยุ"
+    },
+    {
+      "word": "equivocal",
+      "relationTh": "aequus (เท่ากัน) + vocare (เรียก) = เรียกได้เท่ากันสองทาง จึงแปลว่ากำกวม"
+    }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    {
+      "name": "Wiktionary: voco",
+      "url": "https://en.wiktionary.org/wiki/voco",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: advoco",
+      "url": "https://en.wiktionary.org/wiki/advoco",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: provoco",
+      "url": "https://en.wiktionary.org/wiki/provoco",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: aequivocus",
+      "url": "https://en.wiktionary.org/wiki/aequivocus",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    }
+  ]
+}

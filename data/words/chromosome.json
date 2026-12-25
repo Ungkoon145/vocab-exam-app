@@ -1,0 +1,87 @@
+{
+  "id": "en-chromosome",
+  "headword": "chromosome",
+  "ipa": "/ˈkɹoʊməˌsoʊm/",
+  "examTags": [
+    "TBAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "defEn": "a thread-like structure in a cell that carries genes",
+      "meaningTh": "โครโมโซม",
+      "example": "Humans normally have 23 pairs of chromosomes, and each chromosome carries many genes.",
+      "collocations": [
+        "sex chromosome",
+        "chromosome number",
+        "pair of chromosomes"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "chroma (สี) + soma (ร่างกาย) = ร่างที่ติดสี เพราะย้อมสีแล้วเห็นใต้กล้องจุลทรรศน์",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "root",
+        "surfaceForm": "chromo-",
+        "sourceLanguage": "Ancient Greek",
+        "meaning": "colour"
+      },
+      {
+        "rootId": null,
+        "type": "root",
+        "surfaceForm": "-some",
+        "sourceLanguage": "Ancient Greek",
+        "meaning": "body"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Ancient Greek",
+        "form": "χρῶμα",
+        "gloss": "colour",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Ancient Greek",
+        "form": "σῶμα",
+        "gloss": "body",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "German",
+        "form": "Chromosom",
+        "gloss": "chromosome",
+        "period": "19th century",
+        "relation": "compound"
+      },
+      {
+        "language": "English",
+        "form": "chromosome",
+        "gloss": "gene-carrying structure",
+        "period": "19th century",
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "ตั้งชื่อตามการติดสีย้อม ไม่ได้ตั้งตามหน้าที่ทางพันธุกรรม",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: chromosome",
+        "url": "https://en.wiktionary.org/wiki/chromosome",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

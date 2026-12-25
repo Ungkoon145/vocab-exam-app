@@ -1,0 +1,61 @@
+{
+  "id": "la-in",
+  "form": "in-",
+  "sourceLanguage": "Latin",
+  "meaning": "into, in",
+  "meaningTh": "เข้าไป ใน",
+  "variants": [
+    "in-"
+  ],
+  "family": [
+    {
+      "word": "infer",
+      "relationTh": "in- (เข้าไปใน) + ferre (แบก นำ) = นำข้อสรุปเข้ามาจากหลักฐาน"
+    },
+    {
+      "word": "induce",
+      "relationTh": "in- (เข้าไป) + ducere (นำ) = นำเข้าไปสู่ จึงแปลว่าชักนำให้เกิด"
+    },
+    {
+      "word": "inhibit",
+      "relationTh": "in- + habere (ถือ จับไว้) = จับรั้งไว้ จึงแปลว่ายับยั้ง"
+    },
+    {
+      "word": "influence",
+      "relationTh": "in- (เข้าไป) + fluere (ไหล) = ไหลเข้าไป จึงแปลว่ามีผลต่อ"
+    }
+  ],
+  "falseFamily": [
+    {
+      "word": "incredulous",
+      "reasonTh": "in- ในคำนี้แปลว่า \"ไม่\" เป็นคนละคำกับ in- ที่แปลว่า \"เข้าไปใน\" แม้สะกดเหมือนกัน"
+    }
+  ],
+  "confidence": "attested",
+  "sources": [
+    {
+      "name": "Wiktionary: in",
+      "url": "https://en.wiktionary.org/wiki/in",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: in-",
+      "url": "https://en.wiktionary.org/wiki/in-",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: infer",
+      "url": "https://en.wiktionary.org/wiki/infer",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: induce",
+      "url": "https://en.wiktionary.org/wiki/induce",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    }
+  ]
+}

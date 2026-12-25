@@ -1,0 +1,80 @@
+{
+  "id": "en-homeostasis",
+  "headword": "homeostasis",
+  "ipa": "/ˌhoʊ.mi.oʊˈsteɪ.sɪs/",
+  "examTags": [
+    "TBAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "defEn": "the way a living thing keeps its internal conditions steady",
+      "meaningTh": "ภาวะธำรงดุล การรักษาสมดุลภายในร่างกาย",
+      "example": "Sweating helps the body maintain homeostasis on hot days.",
+      "collocations": [
+        "maintain homeostasis",
+        "disrupt homeostasis",
+        "homeostasis of temperature"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "homoios (คล้าย เหมือนเดิม) + stasis (การยืน สภาวะ) = คงสภาวะให้เหมือนเดิม",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "root",
+        "surfaceForm": "homeo-",
+        "sourceLanguage": "Ancient Greek",
+        "meaning": "similar, the same"
+      },
+      {
+        "rootId": null,
+        "type": "root",
+        "surfaceForm": "-stasis",
+        "sourceLanguage": "Ancient Greek",
+        "meaning": "standing, state"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Ancient Greek",
+        "form": "ὅμοιος",
+        "gloss": "similar, the same",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Ancient Greek",
+        "form": "στάσις",
+        "gloss": "standing, state",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "English",
+        "form": "homeostasis",
+        "gloss": "coined by Walter Bradford Cannon",
+        "period": null,
+        "relation": "compound"
+      }
+    ],
+    "semanticShiftTh": "เป็นศัพท์ที่สร้างขึ้นใหม่จากส่วนคำกรีก เพื่ออธิบายการรักษาสมดุลของร่างกาย",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: homeostasis",
+        "url": "https://en.wiktionary.org/wiki/homeostasis",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

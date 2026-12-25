@@ -1,0 +1,49 @@
+{
+  "id": "grc-syn",
+  "form": "σύν (sýn)",
+  "sourceLanguage": "Ancient Greek",
+  "meaning": "with, together",
+  "meaningTh": "ด้วยกัน ร่วมกับ",
+  "variants": [
+    "syn-",
+    "sym-"
+  ],
+  "family": [
+    {
+      "word": "photosynthesis",
+      "relationTh": "photo- (แสง) + synthesis (การประกอบเข้าด้วยกัน) = สร้างสารโดยใช้แสง"
+    },
+    {
+      "word": "symbiosis",
+      "relationTh": "syn- (ด้วยกัน) + bios (ชีวิต) = ใช้ชีวิตอยู่ร่วมกัน"
+    }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    {
+      "name": "Wiktionary: σύν",
+      "url": "https://en.wiktionary.org/wiki/%CF%83%CF%8D%CE%BD",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: συν-",
+      "url": "https://en.wiktionary.org/wiki/%CF%83%CF%85%CE%BD-",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: sym-",
+      "url": "https://en.wiktionary.org/wiki/sym-",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: synthesis",
+      "url": "https://en.wiktionary.org/wiki/synthesis",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    }
+  ]
+}

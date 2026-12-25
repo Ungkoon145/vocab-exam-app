@@ -1,0 +1,42 @@
+{
+  "id": "la-tribuere",
+  "form": "tribuō (I give); tribuere (infinitive)",
+  "sourceLanguage": "Latin",
+  "meaning": "to give, bestow",
+  "meaningTh": "ให้ มอบ",
+  "variants": [
+    "-tribute"
+  ],
+  "family": [
+    {
+      "word": "contribute",
+      "relationTh": "con- (ร่วมกัน) + tribuere (ให้) = ให้ร่วมกัน จึงแปลว่ามีส่วนช่วย"
+    },
+    {
+      "word": "distribute",
+      "relationTh": "dis- (แยก) + tribuere (ให้) = ให้แยกกันไป จึงแปลว่าแจกจ่าย"
+    }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    {
+      "name": "Wiktionary: tribuo",
+      "url": "https://en.wiktionary.org/wiki/tribuo",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: contribute",
+      "url": "https://en.wiktionary.org/wiki/contribute",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: distribute",
+      "url": "https://en.wiktionary.org/wiki/distribute",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    }
+  ]
+}

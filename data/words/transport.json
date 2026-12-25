@@ -1,0 +1,119 @@
+{
+  "id": "en-transport",
+  "headword": "transport",
+  "ipa": "/tɹænsˈpɔɹt/",
+  "examTags": [
+    "IELTS",
+    "TBAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "verb",
+      "defEn": "to move people or things from one place to another",
+      "meaningTh": "ขนส่ง ลำเลียง",
+      "example": "Red blood cells transport oxygen around the body.",
+      "collocations": [
+        "transport goods",
+        "transport oxygen",
+        "public transport"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "trans- (ข้าม) + portare (แบก) = แบกข้ามไป จึงแปลว่าขนส่ง",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "prefix",
+        "surfaceForm": "trans-",
+        "sourceLanguage": "Latin",
+        "meaning": "across, over"
+      },
+      {
+        "rootId": null,
+        "type": "root",
+        "surfaceForm": "-port",
+        "sourceLanguage": "Latin",
+        "meaning": "to carry"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Latin",
+        "form": "portō",
+        "gloss": "to bear, carry, convey, take",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Latin",
+        "form": "trānsportāre",
+        "gloss": "to carry over, take across",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Old French",
+        "form": "transporter",
+        "gloss": "carry or convey across",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "Middle English",
+        "form": "transporten",
+        "gloss": "to transport",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "English",
+        "form": "transport",
+        "gloss": "to carry from place to place",
+        "period": null,
+        "relation": "inherited"
+      }
+    ],
+    "semanticShiftTh": "ความหมายแทบไม่เปลี่ยนจาก \"แบกข้ามไป\"",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: transport",
+        "url": "https://en.wiktionary.org/wiki/transport",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-transport-q1",
+      "type": "context",
+      "text": "Refrigerated trucks ____ fresh fish from the coast to restaurants hundreds of kilometres away.",
+      "options": [
+        {
+          "text": "transport",
+          "correct": true
+        },
+        {
+          "text": "imagine",
+          "correct": false
+        },
+        {
+          "text": "catch",
+          "correct": false
+        },
+        {
+          "text": "abandon",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

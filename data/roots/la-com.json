@@ -3,6 +3,7 @@
   "form": "com- (preposition cum, \"with\")",
   "sourceLanguage": "Latin",
   "meaning": "together, with",
+  "meaningTh": "ร่วมกัน ด้วยกัน",
   "variants": ["com-", "co-", "con-", "col-", "cor-"],
   "family": [
     { "word": "collect", "relationTh": "com- (กลายเป็น col- หน้า l) + legere (รวบรวม) ผ่าน colligere = เก็บรวบรวมเข้าด้วยกัน" },

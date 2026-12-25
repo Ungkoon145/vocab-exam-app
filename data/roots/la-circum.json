@@ -1,0 +1,42 @@
+{
+  "id": "la-circum",
+  "form": "circum-",
+  "sourceLanguage": "Latin",
+  "meaning": "around",
+  "meaningTh": "รอบ",
+  "variants": [
+    "circum-"
+  ],
+  "family": [
+    {
+      "word": "circumstance",
+      "relationTh": "circum- (รอบ) + stare (ยืน) = สิ่งที่ยืนล้อมรอบ จึงแปลว่าสภาพแวดล้อมของเรื่อง"
+    },
+    {
+      "word": "circumlocution",
+      "relationTh": "circum- (รอบ) + loqui (พูด) = พูดวนรอบๆ จึงแปลว่าพูดอ้อมค้อม"
+    }
+  ],
+  "falseFamily": [],
+  "confidence": "attested",
+  "sources": [
+    {
+      "name": "Wiktionary: circum",
+      "url": "https://en.wiktionary.org/wiki/circum",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: circumsto",
+      "url": "https://en.wiktionary.org/wiki/circumsto",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    },
+    {
+      "name": "Wiktionary: circumlocution",
+      "url": "https://en.wiktionary.org/wiki/circumlocution",
+      "license": "CC BY-SA 4.0",
+      "retrievedAt": "2026-12-25"
+    }
+  ]
+}

@@ -3,6 +3,7 @@
   "form": "loquor (I speak); loquī (infinitive)",
   "sourceLanguage": "Latin",
   "meaning": "to speak, talk",
+  "meaningTh": "พูด",
   "variants": ["loquor", "loqui", "loquax/loquac- (adjective stem, \"talkative\")"],
   "family": [
     { "word": "eloquent", "relationTh": "e- (ออกมา, รูปกลายของ ex-) + loquor = พูดออกมาอย่างคล่องแคล่วมีศิลปะ" },

@@ -1,0 +1,141 @@
+{
+  "id": "en-magnanimous",
+  "headword": "magnanimous",
+  "ipa": "/mæɡˈnæn.ɪ.məs/",
+  "examTags": [
+    "CUAAT",
+    "SAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "defEn": "generous and forgiving, especially toward a rival",
+      "meaningTh": "ใจกว้าง มีน้ำใจให้อภัย",
+      "example": "In a magnanimous gesture, the winner praised her opponent.",
+      "collocations": [
+        "magnanimous gesture",
+        "magnanimous in victory",
+        "magnanimous offer"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "magnus (ใหญ่) + animus (ใจ) = ใจใหญ่ จึงแปลว่าใจกว้าง",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "root",
+        "surfaceForm": "magn-",
+        "sourceLanguage": "Latin",
+        "meaning": "great"
+      },
+      {
+        "rootId": "la-animus",
+        "type": "root",
+        "surfaceForm": "-anim-",
+        "sourceLanguage": "Latin",
+        "meaning": "soul, mind"
+      },
+      {
+        "rootId": null,
+        "type": "suffix",
+        "surfaceForm": "-ous",
+        "sourceLanguage": "Latin",
+        "meaning": "adjective ending"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Latin",
+        "form": "animus",
+        "gloss": "soul, mind",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Latin",
+        "form": "magnanimus",
+        "gloss": "great-minded",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "English",
+        "form": "magnanimous",
+        "gloss": "generous in spirit",
+        "period": null,
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "จาก \"มีจิตใจยิ่งใหญ่\" เน้นไปที่ความใจกว้างและการให้อภัย",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: magnanimous",
+        "url": "https://en.wiktionary.org/wiki/magnanimous",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      },
+      {
+        "name": "Wiktionary: animus",
+        "url": "https://en.wiktionary.org/wiki/animus",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-magnanimous-q1",
+      "type": "context",
+      "text": "The champion was ____ in victory, helping her defeated rival to his feet and praising his courage.",
+      "options": [
+        {
+          "text": "magnanimous",
+          "correct": true
+        },
+        {
+          "text": "vindictive",
+          "correct": false
+        },
+        {
+          "text": "petty",
+          "correct": false
+        },
+        {
+          "text": "resentful",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "en-magnanimous-q2",
+      "type": "two-blank",
+      "text": "Although he had every reason to be ____, the former prisoner was ____ and forgave his jailers.",
+      "options": [
+        {
+          "text": "bitter … magnanimous",
+          "correct": true
+        },
+        {
+          "text": "grateful … magnanimous",
+          "correct": false
+        },
+        {
+          "text": "bitter … vengeful",
+          "correct": false
+        },
+        {
+          "text": "cheerful … resentful",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

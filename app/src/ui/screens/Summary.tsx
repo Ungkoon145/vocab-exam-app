@@ -1,22 +1,27 @@
-import type { WordEntry } from '../../content/types';
+import type { RootEntry, WordEntry } from '../../content/types';
+import { shortForm } from '../roots';
 
 export function Summary({
   words,
+  roots,
   results,
+  onOpenRoot,
   onDone,
 }: {
   words: WordEntry[];
+  roots: RootEntry[];
+  onOpenRoot: (id: string) => void;
   results: { wordId: string; grade: string }[];
   onDone: () => void;
 }) {
   const missed = results.filter((r) => r.grade === 'again');
-  const missedWords = missed
-    .map((r) => words.find((w) => w.id === r.wordId))
+  const missedWords = [...new Set(missed.map((r) => r.wordId))]
+    .map((id) => words.find((w) => w.id === id))
     .filter((w): w is WordEntry => !!w);
 
   const rootsSeen = new Map<string, number>();
-  for (const r of results) {
-    const w = words.find((x) => x.id === r.wordId);
+  for (const id of new Set(results.map((r) => r.wordId))) {
+    const w = words.find((x) => x.id === id);
     for (const m of w?.etymology.morphemes ?? []) {
       if (!m.rootId) continue;
       rootsSeen.set(m.rootId, (rootsSeen.get(m.rootId) ?? 0) + 1);
@@ -45,9 +50,14 @@ export function Summary({
         <div className="card-panel" style={{ marginBottom: 'var(--space-5)' }}>
           <h3 lang="th" style={{ fontSize: 15, marginBottom: 'var(--space-2)' }}>รากที่เจอบ่อยวันนี้</h3>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--space-2)' }}>
-            {[...rootsSeen.entries()].sort((a, b) => b[1] - a[1]).map(([rootId, n]) => (
-              <span key={rootId} className="chip">{rootId} ×{n}</span>
-            ))}
+            {[...rootsSeen.entries()].sort((a, b) => b[1] - a[1]).slice(0, 6).map(([rootId, n]) => {
+              const root = roots.find((r) => r.id === rootId);
+              return root && (
+                <button key={rootId} className="chip chip-link" onClick={() => onOpenRoot(rootId)}>
+                  <span lang="en">{shortForm(root)}</span> <span lang="th">{root.meaningTh}</span> ×{n}
+                </button>
+              );
+            })}
           </div>
         </div>
       )}

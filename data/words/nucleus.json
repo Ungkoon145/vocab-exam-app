@@ -1,0 +1,67 @@
+{
+  "id": "en-nucleus",
+  "headword": "nucleus",
+  "ipa": "/ˈnuː.kli.əs/",
+  "examTags": [
+    "TBAT",
+    "TOEFL"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "defEn": "the central part of an atom, or the part of a cell that holds its DNA",
+      "meaningTh": "นิวเคลียส แกนกลางของอะตอมหรือเซลล์",
+      "example": "The nucleus of an atom contains protons and neutrons.",
+      "collocations": [
+        "atomic nucleus",
+        "cell nucleus",
+        "nucleus of an atom"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "nucleus ในละตินแปลว่า \"เมล็ดใน แก่น\" จึงใช้เรียกส่วนกลาง คำนี้ไม่ควรแยกส่วนในภาษาอังกฤษ",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "root",
+        "surfaceForm": "nucleus",
+        "sourceLanguage": "Latin",
+        "meaning": "kernel, core"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Latin",
+        "form": "nucleus",
+        "gloss": "kernel, core",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "English",
+        "form": "nucleus",
+        "gloss": "head of a comet; kernel of a seed; later the centre of an atom",
+        "period": "1704",
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "จากแก่นของเมล็ด เป็นอุปมาของส่วนกลางของดาวหาง อะตอม และเซลล์",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: nucleus",
+        "url": "https://en.wiktionary.org/wiki/nucleus",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [],
+  "mnemonicTh": null,
+  "irregularPlural": "nuclei",
+  "status": "draft"
+}

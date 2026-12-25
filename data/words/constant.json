@@ -1,0 +1,126 @@
+{
+  "id": "en-constant",
+  "headword": "constant",
+  "ipa": "/ˈkɑnstənt/",
+  "examTags": [
+    "IELTS",
+    "TBAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "adjective",
+      "defEn": "happening all the time or staying the same",
+      "meaningTh": "คงที่ สม่ำเสมอ",
+      "example": "The machine keeps the room at a constant temperature.",
+      "collocations": [
+        "constant speed",
+        "constant temperature",
+        "constant noise"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "con- + stare (ยืน) = ยืนมั่นคง จึงแปลว่าคงที่",
+    "morphemes": [
+      {
+        "rootId": "la-com",
+        "type": "prefix",
+        "surfaceForm": "con-",
+        "sourceLanguage": "Latin",
+        "meaning": "together; thoroughly"
+      },
+      {
+        "rootId": "la-stare",
+        "type": "root",
+        "surfaceForm": "-sta-",
+        "sourceLanguage": "Latin",
+        "meaning": "to stand"
+      },
+      {
+        "rootId": null,
+        "type": "suffix",
+        "surfaceForm": "-ant",
+        "sourceLanguage": "Latin",
+        "meaning": "present-participle ending"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Latin",
+        "form": "cōnstāre",
+        "gloss": "to stand firm",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "Latin",
+        "form": "constantem",
+        "gloss": "standing firm",
+        "period": null,
+        "relation": "derived"
+      },
+      {
+        "language": "Old French",
+        "form": "constant",
+        "gloss": "constant",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "Middle English",
+        "form": "constant",
+        "gloss": "constant",
+        "period": null,
+        "relation": "borrowed"
+      },
+      {
+        "language": "English",
+        "form": "constant",
+        "gloss": "unchanging",
+        "period": null,
+        "relation": "inherited"
+      }
+    ],
+    "semanticShiftTh": "จาก \"ยืนหยัดมั่นคง\" เป็น \"ไม่เปลี่ยนแปลง\"",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: constant",
+        "url": "https://en.wiktionary.org/wiki/constant",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-constant-q1",
+      "type": "context",
+      "text": "The car travelled at a ____ speed of 60 km/h, never slowing down or speeding up.",
+      "options": [
+        {
+          "text": "constant",
+          "correct": true
+        },
+        {
+          "text": "varying",
+          "correct": false
+        },
+        {
+          "text": "sudden",
+          "correct": false
+        },
+        {
+          "text": "musical",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}

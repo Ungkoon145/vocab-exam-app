@@ -1,0 +1,111 @@
+{
+  "id": "en-soliloquy",
+  "headword": "soliloquy",
+  "ipa": "/səˈlɪləkwi/",
+  "examTags": [
+    "CUAAT"
+  ],
+  "senses": [
+    {
+      "partOfSpeech": "noun",
+      "defEn": "a speech in a play in which a character speaks thoughts aloud while alone",
+      "meaningTh": "บทพูดคนเดียวของตัวละคร",
+      "example": "In a famous soliloquy, Hamlet wonders whether to live or die.",
+      "collocations": [
+        "deliver a soliloquy",
+        "famous soliloquy",
+        "dramatic soliloquy"
+      ]
+    }
+  ],
+  "etymology": {
+    "summaryTh": "solus (คนเดียว) + loqui (พูด) = พูดคนเดียว",
+    "morphemes": [
+      {
+        "rootId": null,
+        "type": "root",
+        "surfaceForm": "soli-",
+        "sourceLanguage": "Latin",
+        "meaning": "only, sole"
+      },
+      {
+        "rootId": "la-loqui",
+        "type": "root",
+        "surfaceForm": "-loqu-",
+        "sourceLanguage": "Latin",
+        "meaning": "to speak"
+      },
+      {
+        "rootId": null,
+        "type": "suffix",
+        "surfaceForm": "-y",
+        "sourceLanguage": "Latin",
+        "meaning": "noun ending"
+      }
+    ],
+    "journey": [
+      {
+        "language": "Latin",
+        "form": "loquor",
+        "gloss": "to speak",
+        "period": null,
+        "relation": "inherited"
+      },
+      {
+        "language": "Late Latin",
+        "form": "sōliloquium",
+        "gloss": "used in a title by St. Augustine of Hippo",
+        "period": null,
+        "relation": "compound"
+      },
+      {
+        "language": "English",
+        "form": "soliloquy",
+        "gloss": "a speech made alone",
+        "period": "c. 1595-1605",
+        "relation": "borrowed"
+      }
+    ],
+    "semanticShiftTh": "จากการพูดกับตัวเอง แคบลงเป็นศัพท์การละคร",
+    "family": [],
+    "cognates": [],
+    "falseFamily": [],
+    "confidence": "attested",
+    "sources": [
+      {
+        "name": "Wiktionary: soliloquy",
+        "url": "https://en.wiktionary.org/wiki/soliloquy",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-25"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "en-soliloquy-q1",
+      "type": "context",
+      "text": "Alone on the stage, the prince reveals his secret doubts to the audience in a moving ____.",
+      "options": [
+        {
+          "text": "soliloquy",
+          "correct": true
+        },
+        {
+          "text": "dialogue",
+          "correct": false
+        },
+        {
+          "text": "costume",
+          "correct": false
+        },
+        {
+          "text": "rehearsal",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "mnemonicTh": null,
+  "irregularPlural": null,
+  "status": "draft"
+}
