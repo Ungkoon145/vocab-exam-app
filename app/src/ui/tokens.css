@@ -56,6 +56,9 @@
   --route-arrival: var(--accent);
 
   --grid-dot: #E8D7AF; /* faint coordinate-grid dot — barely-there, not noise */
+  --map-sea: #BFE0E8;
+  --map-land: #FBEFCF;
+  --map-border: #B08F4A;
 }
 
 [data-theme='dark'] {
@@ -96,6 +99,9 @@
   --route-arrival: var(--accent);
 
   --grid-dot: #272A50;
+  --map-sea: #14264A;
+  --map-land: #33365F;
+  --map-border: #6D71A6;
 }
 
 :root {
@@ -163,6 +169,9 @@
     --route-arrival: var(--accent);
 
     --grid-dot: #272A50;
+    --map-sea: #14264A;
+    --map-land: #33365F;
+    --map-border: #6D71A6;
   }
 }
 

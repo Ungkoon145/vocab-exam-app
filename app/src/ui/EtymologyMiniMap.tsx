@@ -1,101 +1,95 @@
-import { REGION_POINTS } from './etymologyMap';
+import { COUNTRIES, MAP_H, MAP_LABELS, MAP_SEAS, MAP_W, STEPPE_ZONE } from './mapData';
+import { distinctStops, viewFor, type MapRegion } from './etymologyMap';
 
-type Point = { x: number; y: number; label: string };
+type XY = { x: number; y: number };
 
-/**
- * A small, self-drawn, fully offline schematic map of Europe & the eastern
- * Mediterranean — every etymology stage in this dataset originates there,
- * so a focused regional map reads far better on a phone than a full world
- * map with everything crammed into one corner. Landmasses are deliberately
- * stylized blobs (not traced from a real GIS dataset): good enough to say
- * "roughly here", nothing more, no network/API/tiles involved so it works
- * with the app fully offline from first load.
- */
-function Landmasses() {
-  const fill = 'var(--surface-200)';
-  const stroke = 'var(--ink-dim)';
-  return (
-    <g fill={fill} stroke={stroke} strokeWidth="1.5">
-      {/* Britain & Ireland */}
-      <path d="M 455 115 Q 470 105 485 112 Q 495 125 488 145 Q 480 162 462 158 Q 448 150 448 132 Z" />
-      <path d="M 430 135 Q 440 130 444 142 Q 442 155 430 152 Q 424 142 430 135 Z" />
-      {/* Scandinavia */}
-      <path d="M 510 60 Q 535 55 548 80 Q 552 110 535 130 Q 515 120 505 95 Z" />
-      {/* Western Europe (Iberia + France) */}
-      <path d="M 400 160 Q 440 140 475 150 Q 500 165 495 195 Q 470 225 430 220 Q 395 205 400 160 Z" />
-      {/* Italy (simplified boot) */}
-      <path d="M 500 175 Q 512 172 516 190 Q 522 215 512 235 Q 505 238 500 225 Q 495 200 500 175 Z" />
-      {/* Balkans / Greece */}
-      <path d="M 520 195 Q 545 188 558 205 Q 560 222 545 228 Q 525 222 520 195 Z" />
-      {/* Central / Eastern Europe */}
-      <path d="M 495 130 Q 540 125 560 150 Q 565 170 545 180 Q 505 175 495 130 Z" />
-      {/* Pontic–Caspian steppe (south Russia / Ukraine) */}
-      <path d="M 545 130 Q 595 120 625 145 Q 630 175 600 185 Q 560 175 545 130 Z" />
-      {/* North Africa coast, for Mediterranean framing only */}
-      <path d="M 420 235 Q 480 230 530 240 Q 540 255 500 260 Q 440 258 420 235 Z" opacity="0.6" />
-    </g>
-  );
+/** A gently bowed leg, so a there-and-back route doesn't overlap itself. */
+function bend(a: XY, b: XY): XY {
+  return { x: (a.x + b.x) / 2 + (b.y - a.y) * 0.16, y: (a.y + b.y) / 2 - (b.x - a.x) * 0.16 };
 }
 
-export function EtymologyMiniMap({
-  current,
-  trail,
-}: {
-  current: { point: Point; color: string };
-  trail: { point: Point; color: string }[];
-}) {
-  const visited = trail.filter((t) => t.point !== current.point);
+function leg(a: XY, b: XY): string {
+  const m = bend(a, b);
+  return `M${a.x},${a.y}Q${m.x},${m.y} ${b.x},${b.y}`;
+}
+
+/** Points along a leg, so labels can keep clear of the line. */
+function alongLeg(a: XY, b: XY): XY[] {
+  const m = bend(a, b);
+  return Array.from({ length: 41 }, (_, i) => {
+    const t = i / 40;
+    const q = (p0: number, p1: number, p2: number) => (1 - t) ** 2 * p0 + 2 * (1 - t) * t * p1 + t ** 2 * p2;
+    return { x: q(a.x, m.x, b.x), y: q(a.y, m.y, b.y) };
+  });
+}
+
+function coords(lat: number, lon: number): string {
+  return `${Math.abs(lat).toFixed(1)}°${lat >= 0 ? 'N' : 'S'} ${Math.abs(lon).toFixed(1)}°${lon >= 0 ? 'E' : 'W'}`;
+}
+
+/**
+ * Real map of Europe & the Mediterranean, zoomed to the word's journey so
+ * far. Shapes are bundled (mapData.ts), so it works fully offline.
+ */
+export function EtymologyMiniMap({ current, trail }: { current: MapRegion; trail: MapRegion[] }) {
+  const { point, color } = current;
+  const stops = distinctStops(trail);
+  const earlier = stops.slice(0, -1).filter((s) => s.point.x !== point.x || s.point.y !== point.y);
+  const view = viewFor(stops.map((s) => s.point), MAP_W, MAP_H);
+  const u = view.w / 320; // ≈ one CSS pixel at phone width, whatever the zoom
+
+  // Context labels give way to the route, pins, the pin's own name, and the frame.
+  const route = stops.slice(1).flatMap((s, i) => alongLeg(stops[i].point, s.point));
+  const pinName = { x: point.x, y: point.y - 17 * u };
+  const fits = (l: XY & { text: string }) => {
+    const half = l.text.length * 3 * u;
+    return (
+      l.x - half > view.x && l.x + half < view.x + view.w && l.y - 12 * u > view.y && l.y + 6 * u < view.y + view.h &&
+      [pinName, ...stops.map((s) => s.point)].every((p) => Math.abs(p.x - l.x) > half + 22 * u || Math.abs(p.y - l.y) > 15 * u) &&
+      route.every((p) => Math.abs(p.x - l.x) > half + 3 * u || Math.abs(p.y - (l.y - 4 * u)) > 9 * u)
+    );
+  };
 
   return (
-    <div
-      className="reveal-enter"
-      style={{
-        marginTop: 'var(--space-2)',
-        border: '1px solid var(--divider)',
-        borderRadius: 'var(--radius-md)',
-        overflow: 'hidden',
-        background: 'var(--surface-100)',
-      }}
-    >
-      <svg viewBox="0 0 650 280" style={{ width: '100%', height: 'auto', display: 'block' }} role="img" aria-label={`แผนที่โดยประมาณ: ${current.point.label}`}>
-        {/* faint coordinate grid, consistent with the app's map-paper motif */}
-        <defs>
-          <pattern id="mini-grid" width="26" height="26" patternUnits="userSpaceOnUse">
-            <circle cx="1" cy="1" r="1" fill="var(--grid-dot)" />
-          </pattern>
-        </defs>
-        <rect width="650" height="280" fill="url(#mini-grid)" />
-        <Landmasses />
+    <div className="etym-map reveal-enter">
+      <svg viewBox={`${view.x} ${view.y} ${view.w} ${view.h}`} role="img" aria-label={`แผนที่โดยประมาณ: ${point.label}`}>
+        <g className="etym-map-land">
+          {COUNTRIES.map((c, i) => <path key={i} d={c.d} />)}
+        </g>
+        {point.country
+          ? COUNTRIES.filter((c) => c.id === point.country).map((c) => (
+              <path key={c.id} className="etym-map-here" d={c.d} style={{ fill: color, stroke: color }} />
+            ))
+          : <path className="etym-map-here etym-map-zone" d={STEPPE_ZONE} style={{ fill: color, stroke: color }} />}
 
-        {/* route line connecting earlier stops to this one, in order */}
-        {trail.length > 1 && (
-          <polyline
-            points={trail.map((t) => `${t.point.x},${t.point.y}`).join(' ')}
-            fill="none"
-            stroke="var(--ink-dim)"
-            strokeWidth="1.5"
-            strokeDasharray="4 4"
-            opacity="0.6"
+        <g className="etym-map-text" fontSize={10.5 * u} strokeWidth={3 * u}>
+          {MAP_SEAS.filter(fits).map((l) => <text key={l.text} className="is-sea" x={l.x} y={l.y}>{l.text}</text>)}
+          {MAP_LABELS.filter(fits).map((l) => <text key={l.text} x={l.x} y={l.y}>{l.text}</text>)}
+        </g>
+
+        {stops.slice(1).map((s, i) => (
+          <path
+            key={i}
+            className={`etym-map-leg${i === stops.length - 2 ? ' is-latest' : ''}`}
+            d={leg(stops[i].point, s.point)}
+            pathLength={1}
+            strokeWidth={2.5 * u}
+            style={{ stroke: s.color }}
           />
-        )}
-
-        {/* earlier stops: small, dim */}
-        {visited.map((v, i) => (
-          <circle key={i} cx={v.point.x} cy={v.point.y} r="5" fill={v.color} opacity="0.45" stroke="var(--surface-100)" strokeWidth="1.5" />
         ))}
 
-        {/* current stop: large, highlighted, with a drop-in pulse */}
-        <circle cx={current.point.x} cy={current.point.y} r="10" fill={current.color} opacity="0.25">
-          <animate attributeName="r" values="10;16;10" dur="1.8s" repeatCount="indefinite" />
-          <animate attributeName="opacity" values="0.3;0;0.3" dur="1.8s" repeatCount="indefinite" />
-        </circle>
-        <circle cx={current.point.x} cy={current.point.y} r="7" fill={current.color} stroke="var(--surface-100)" strokeWidth="2" />
+        {earlier.map((s, i) => (
+          <circle key={i} cx={s.point.x} cy={s.point.y} r={4.5 * u} strokeWidth={1.5 * u} className="etym-map-stop" style={{ fill: s.color }} />
+        ))}
+
+        <circle className="etym-map-pulse" cx={point.x} cy={point.y} r={16 * u} style={{ fill: color }} />
+        <circle className="etym-map-stop" cx={point.x} cy={point.y} r={7 * u} strokeWidth={2 * u} style={{ fill: color }} />
+        <text className="etym-map-name" x={pinName.x} y={pinName.y} fontSize={13 * u} strokeWidth={3.5 * u}>{point.name}</text>
       </svg>
-      <p lang="th" className="body-sm" style={{ color: 'var(--ink-dim)', padding: 'var(--space-3) var(--space-4)', margin: 0 }}>
-        ตำแหน่งโดยประมาณ: {current.point.label}
+      <p lang="th" className="body-sm">
+        ตำแหน่งโดยประมาณ: {point.label}
+        {point.country && <span className="etym-map-coords">{coords(point.lat, point.lon)}</span>}
       </p>
     </div>
   );
 }
-
-export { REGION_POINTS };
