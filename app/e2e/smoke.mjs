@@ -50,7 +50,7 @@ const answerCard = async (label) => {
 check('first day offers 15 new words, not the whole bank', await page.getByText('1 / 15', { exact: true }).isVisible());
 await answerCard('ลืมแล้ว');
 check('"again" adds the word back to the queue', await page.getByText('2 / 16', { exact: true }).isVisible());
-await page.getByLabel('ย้อนกลับไปตอบคำก่อนหน้าใหม่').click();
+await page.getByRole('button', { name: 'ย้อนกลับ' }).click();
 check('undo returns to the previous card and queue', await page.getByText('1 / 15', { exact: true }).isVisible());
 for (let i = 0; i < 14; i++) await answerCard('จำได้');
 await answerCard('ลืมแล้ว');
@@ -77,20 +77,6 @@ for (const exam of ['SAT', 'TOEFL iBT', 'IELTS', 'TBAT', 'CU-AAT']) {
   check(`practice round finishes: ${exam}`, await page.getByText('ข้อที่ตอบถูก').isVisible());
   await page.getByText('เสร็จสิ้น').click();
 }
-
-// Word -> root -> another word -> back, then leave through the tab bar.
-await page.getByText('คลังคำ').click();
-await page.getByLabel('ค้นหาคำ').fill('eloquent');
-await page.getByRole('button', { name: /eloquent/ }).click();
-await page.getByRole('button', { name: /-loqu-/ }).click();
-check('word part opens its root page', await page.getByRole('heading', { name: 'loquor' }).isVisible());
-await page.getByRole('button', { name: /^soliloquy/ }).click();
-await page.getByText('เปิดหน้าคำนี้').click();
-check('root page opens a related word', await page.getByRole('heading', { name: 'soliloquy' }).isVisible());
-await page.getByText('← กลับ').click();
-check('back returns to the root page', await page.getByRole('heading', { name: 'loquor' }).isVisible());
-await page.getByRole('navigation').getByText('วันนี้').click();
-check('tab bar leaves a detail page', await page.getByRole('heading', { name: 'วันนี้' }).isVisible());
 
 // Reload mid-state: data must have persisted (IndexedDB survives reload).
 await page.reload({ waitUntil: 'networkidle' });

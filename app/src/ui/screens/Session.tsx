@@ -1,9 +1,8 @@
-import { useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import type { WordEntry } from '../../content/types';
 import { recordReview, undoReview, type ReviewReceipt } from '../../storage/reviews';
 import { systemClock } from '../../domain/clock';
 import type { Grade } from '../../domain/srs';
-import { queueAfter, queueBefore } from '../../domain/queue';
 import { EXAM_LABEL } from '../exams';
 
 export function Session({
@@ -23,11 +22,18 @@ export function Session({
 }) {
   const [index, setIndex] = useState(0);
   const [revealed, setRevealed] = useState(false);
-  const [history, setHistory] = useState<{ receipt: ReviewReceipt | null; grade: Grade }[]>([]);
+  const [history, setHistory] = useState<{ grade: Grade; receipt: ReviewReceipt | null }[]>([]);
+  const undoing = useRef(false);
   const [stamping, setStamping] = useState<Grade | null>(null);
 
-  const [queue, setQueue] = useState(() => wordIds.filter((id) => words.some((w) => w.id === id)));
-  const current = words.find((w) => w.id === queue[index]);
+  // Words graded "again", re-queued at the end of this session.
+  const [requeued, setRequeued] = useState<string[]>([]);
+
+  const queue = useMemo(
+    () => [...wordIds, ...requeued].map((id) => words.find((w) => w.id === id)).filter((w): w is WordEntry => !!w),
+    [wordIds, requeued, words],
+  );
+  const current = queue[index];
 
   if (!current) {
     return (
@@ -39,7 +45,7 @@ export function Session({
   }
 
   async function grade(g: Grade) {
-    if (stamping || !current) return; // one stamp at a time — ignore a double tap mid-animation
+    if (stamping || undoing.current) return; // one stamp at a time — ignore a double tap mid-animation
     setStamping(g);
 
     const STAMP_HOLD_MS = 260; // long enough to read the color, short enough to not feel laggy
@@ -48,13 +54,12 @@ export function Session({
       new Promise((resolve) => setTimeout(resolve, STAMP_HOLD_MS)),
     ]);
     onAnswer(current.id, g);
-    setHistory((h) => [...h, { receipt, grade: g }]);
+    setHistory((h) => [...h, { grade: g, receipt }]);
 
     // "again" cards rejoin the end of this session's queue immediately,
     // rather than silently vanishing until tomorrow.
-    const nextQueue = queueAfter(queue, current.id, g);
-    setQueue(nextQueue);
-    const isLast = index >= nextQueue.length - 1;
+    if (g === 'again') setRequeued((r) => [...r, current.id]);
+    const isLast = index >= queue.length - 1 && g !== 'again';
 
     setRevealed(false);
     setStamping(null);
@@ -66,11 +71,16 @@ export function Session({
   }
 
   async function undo() {
-    const last = history.at(-1);
-    if (!last || stamping) return;
-    if (last.receipt) await undoReview(last.receipt);
+    const last = history[history.length - 1];
+    if (!last || stamping || undoing.current) return;
+    undoing.current = true;
+    try {
+      if (last.receipt) await undoReview(last.receipt);
+    } finally {
+      undoing.current = false;
+    }
     onUndo();
-    setQueue((q) => queueBefore(q, last.grade));
+    if (last.grade === 'again') setRequeued((r) => r.slice(0, -1));
     setHistory((h) => h.slice(0, -1));
     setIndex((i) => Math.max(0, i - 1));
     setRevealed(false);
@@ -85,7 +95,7 @@ export function Session({
           ✕
         </button>
         <span className="thai-body" style={{ color: 'var(--ink-dim)' }}>{index + 1} / {queue.length}</span>
-        <button className="btn" style={{ minWidth: 44, padding: '0 var(--space-3)' }} onClick={undo} disabled={history.length === 0} aria-label="ย้อนกลับไปตอบคำก่อนหน้าใหม่">
+        <button className="btn" style={{ minWidth: 44, padding: '0 var(--space-3)' }} onClick={undo} disabled={history.length === 0 || !!stamping} aria-label="ย้อนกลับ">
           ↺
         </button>
       </div>

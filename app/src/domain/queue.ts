@@ -1,6 +1,5 @@
-// Pure study-queue rules: what to study today, and what happens to the
-// session queue after each answer. No I/O — see storage/reviews.ts for that.
-import { isDue, type CardSrsState, type Grade } from './srs';
+// Pure rule for what to study today. No I/O — see storage/reviews.ts for that.
+import { isDue, type CardSrsState } from './srs';
 
 export interface PlanInput {
   words: { id: string; examTags: string[] }[];
@@ -29,14 +28,4 @@ export function planToday({ words, cards, logs, examFields, dailyGoal, today, no
     .slice(0, Math.max(0, dailyGoal - startedToday))
     .map((w) => w.id);
   return { due, fresh };
-}
-
-/** "Again" puts the word back at the end of this session. */
-export function queueAfter(queue: string[], wordId: string, grade: Grade): string[] {
-  return grade === 'again' ? [...queue, wordId] : queue;
-}
-
-/** Reverses queueAfter. */
-export function queueBefore(queue: string[], grade: Grade): string[] {
-  return grade === 'again' ? queue.slice(0, -1) : queue;
 }

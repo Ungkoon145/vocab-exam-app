@@ -63,7 +63,9 @@ export function useAppState(): AppState {
     setSessionResults((prev) => [...prev, { wordId, grade }]);
   }, []);
 
-  const undoSessionResult = useCallback(() => setSessionResults((prev) => prev.slice(0, -1)), []);
+  const undoSessionResult = useCallback(() => {
+    setSessionResults((prev) => prev.slice(0, -1));
+  }, []);
 
   const endSession = useCallback(() => {
     setScreen('summary');

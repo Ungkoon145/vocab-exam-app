@@ -9,7 +9,7 @@
     "lint": "oxlint",
     "preview": "vite preview --port 4173 --strictPort",
     "test": "vitest run",
-    "test:e2e": "node e2e/smoke.mjs",
+    "test:e2e": "node e2e/smoke.mjs && node e2e/navigation.mjs && node e2e/undo.mjs && node e2e/roots.mjs",
     "bundle-content": "node ../scripts/bundle-content.mjs",
     "build-map": "node scripts/build-map.mjs"
   },

@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { planToday, queueAfter, queueBefore } from './queue';
+import { planToday } from './queue';
 import { initialSrsState } from './srs';
 
 const now = new Date('2026-01-02T05:00:00.000Z');
@@ -29,17 +29,5 @@ describe('planToday', () => {
       { wordId: 'w1', localDay: '2026-01-01', gradedAt: '2026-01-01T04:00:00.000Z' },
     ];
     expect(planToday({ ...base, logs }).fresh).toHaveLength(14);
-  });
-});
-
-describe('session queue', () => {
-  it('"again" on the last card brings it back instead of running off the end', () => {
-    const q = queueAfter(['a', 'b'], 'b', 'again');
-    expect(q[2]).toBe('b');
-    expect(queueBefore(q, 'again')).toEqual(['a', 'b']);
-  });
-  it('other grades leave the queue alone', () => {
-    expect(queueAfter(['a'], 'a', 'good')).toEqual(['a']);
-    expect(queueBefore(['a'], 'good')).toEqual(['a']);
   });
 });

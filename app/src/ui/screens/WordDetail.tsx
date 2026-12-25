@@ -1,14 +1,14 @@
 import { useState } from 'react';
 import type { WordEntry } from '../../content/types';
 import { EtymologyMiniMap } from '../EtymologyMiniMap';
-import { regionFor } from '../etymologyMap';
+import { regionFor, routeColor } from '../etymologyMap';
 import { Sources } from '../Sources';
 
 const CONFIDENCE_LABEL: Record<string, string> = {
   attested: 'ยืนยันแล้ว', reconstructed: 'สร้างใหม่ตามหลักภาษาศาสตร์', disputed: 'ยังเป็นที่ถกเถียง', unknown: 'ไม่ทราบแน่ชัด',
 };
 
-export function WordDetail({ word, onBack, onOpenRoot }: { word: WordEntry; onBack: () => void; onOpenRoot: (id: string) => void }) {
+export function WordDetail({ word, onBack, onOpenRoot }: { word: WordEntry; onBack: () => void; onOpenRoot: (rootId: string) => void }) {
   const etym = word.etymology;
   const sense = word.senses[0];
   const [expanded, setExpanded] = useState<number | null>(null);
@@ -32,15 +32,16 @@ export function WordDetail({ word, onBack, onOpenRoot }: { word: WordEntry; onBa
       {/* Layer 1: morpheme chips + one-line Thai summary */}
       <section style={{ marginTop: 'var(--space-6)' }}>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--space-2)', marginBottom: 'var(--space-3)' }}>
-          {etym.morphemes.map((m, i) => (
-            m.rootId ? (
-              <button key={i} className="chip chip-link" onClick={() => onOpenRoot(m.rootId!)} aria-label={`${m.surfaceForm} ${m.meaning} เปิดหน้าราก`}>
-                <strong lang="en">{m.surfaceForm}</strong> <span lang="en">{m.meaning}</span> <span aria-hidden="true">›</span>
+          {etym.morphemes.map((m, i) => {
+            const { rootId } = m;
+            return rootId ? (
+              <button key={i} className="chip chip-link" aria-label={`${m.surfaceForm} ดูหน้าราก`} onClick={() => onOpenRoot(rootId)}>
+                <span lang="en">{m.surfaceForm}</span> <span aria-hidden="true">›</span>
               </button>
             ) : (
-              <span key={i} className="chip chip-tall"><strong lang="en">{m.surfaceForm}</strong> <span lang="en">{m.meaning}</span></span>
-            )
-          ))}
+              <span key={i} className="chip" lang="en">{m.surfaceForm}</span>
+            );
+          })}
         </div>
         <p lang="th" className="thai-body card-panel">{etym.summaryTh}</p>
       </section>
@@ -52,7 +53,7 @@ export function WordDetail({ word, onBack, onOpenRoot }: { word: WordEntry; onBa
         <h3 lang="th" style={{ fontSize: 15, marginBottom: 'var(--space-4)' }}>เส้นทางการเดินทางของคำ</h3>
         <ol style={{ listStyle: 'none', margin: 0, padding: 0 }}>
           {etym.journey.map((step, i) => {
-            const color = regions[i]?.color ?? 'var(--ink-dim)';
+            const color = routeColor(step.language);
             const isLast = i === etym.journey.length - 1;
             const region = regions[i];
             const isExpanded = expanded === i;
